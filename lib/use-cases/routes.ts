@@ -34,6 +34,15 @@ export const useCaseBases: UseCaseBase[] = [
     related: ["cross-car-beam", "seat-structure", "body-in-white"],
   },
   {
+    id: "excavator-cab",
+    navLabels: { en: "Excavator Cabs", de: "Baggerkabinen" },
+    product: "weld-inspector",
+    slugs: { en: "excavator-cab-weld-inspection", de: "schweissnahtpruefung-baggerkabine" },
+    heroImage: "/images/excavator-cab-weld-inspection.svg",
+    gallery: ["/images/interface-weld-inspector-robot-mounted.jpg", "/images/weld-seam-measure-mm.jpg"],
+    related: ["body-in-white", "cross-car-beam", "seat-structure"],
+  },
+  {
     id: "body-in-white",
     navLabels: { en: "Body in White", de: "Karosserie" },
     product: "weld-inspector",
@@ -41,7 +50,7 @@ export const useCaseBases: UseCaseBase[] = [
     heroImage: "/images/vehicle-body-inspection-audi-light-tunnel.png",
     gallery: ["/images/auto-scanner-inspection-station.jpeg", "/images/weld-seam-detection.png"],
     imageCredit: "Audi AG",
-    related: ["cross-car-beam", "seat-structure", "dimensional-measurement"],
+    related: ["excavator-cab", "cross-car-beam", "dimensional-measurement"],
   },
   {
     id: "presence-check",

@@ -196,6 +196,72 @@ export const useCasesEn: Record<UseCaseId, UseCaseContent> = {
     ctaTitle: "You manufacture bumper beams and want to secure every seam?",
   },
 
+  "excavator-cab": {
+    cardTitle: "Weld Seam Inspection for Excavator Cabs",
+    cardTeaser:
+      "Around 600 MAG weld seams per cab, inspected and documented automatically. Already implemented at one of the world's largest manufacturers.",
+    metaTitle: "Excavator Cab Weld Inspection | IUNA AI",
+    metaDescription:
+      "Automatically inspect and document around 600 MAG weld seams on cabs for construction and agricultural machinery, with cameras and AI. Request a consultation.",
+    serviceType: "Weld seam inspection of operator cabs for construction machinery with AI vision",
+    h1: "Automated weld seam inspection for excavator cabs",
+    intro:
+      "The cab of an excavator protects the operator if the machine rolls over or material falls onto it. Its welded steel frame therefore has to hold, and it consists of several hundred MAG weld seams. The IUNA Weld Inspector inspects these seams automatically, evaluates every single one and documents the result per cab. We have already implemented cab projects at one of the world's largest manufacturers.",
+    heroAlt:
+      "Excavator cab weld inspection: schematic of a cab frame with a robot-guided camera and marked weld seams",
+    galleryAlts: [
+      "User interface of the IUNA Weld Inspector with a robot-mounted camera",
+      "Measurement of a weld seam in millimetres by the IUNA Weld Inspector",
+    ],
+    challengeTitle: "The challenge: hundreds of seams on one large assembly",
+    challenge: [
+      "A cab is large, spatially complex and has seams on all sides, inside and outside. With around 600 seams per cab, a complete visual inspection by operators is hard to sustain: it takes long, it is tiring, and individual seams are easily overlooked.",
+      "At the same time the requirements are high. Cabs have to pass roll-over and falling-object tests (ROPS and FOPS), and manufacturers want proof that every seam has been inspected.",
+    ],
+    solutionTitle: "The solution: cameras cover the whole cab, AI evaluates every seam",
+    solution: [
+      "Industrial cameras capture all seams of the cab from defined positions. Depending on the part and the cycle time, a robot guides the camera around the cab, or statically mounted cameras cover several areas at once. One image capture takes around 0.5 seconds and can contain several seams.",
+      "The AI detects and classifies defects such as pores, cracks, burn-through and spatter. Rule-based algorithms check that every seam is present and measure its length and position in millimetres. In regular operation, detection accuracy is typically above 99 percent.",
+      "The principle is not limited to excavators. It applies equally to cabs of wheel loaders, tractors and other construction and agricultural machinery, and to similar large welded assemblies.",
+    ],
+    steps: [
+      "The welded cab enters the inspection station and is positioned.",
+      "The cameras capture all seams, each capture takes around 0.5 seconds.",
+      "The IUNA AI server evaluates each of the roughly 600 seams as OK or NG.",
+      "The result is sent to the PLC and stored per cab.",
+      "The 3D view shows the rework operator which seams are affected and why.",
+    ],
+    benefits: [
+      "100% inspection of all seams, even with several hundred seams per part.",
+      "No more overlooked or missing seams on safety-relevant structures.",
+      "Complete documentation per cab as proof for customers and auditors.",
+      "Targeted rework on the affected seam instead of a full re-inspection.",
+      "Experience from cab projects at one of the world's largest manufacturers.",
+    ],
+    faq: [
+      {
+        question: "How many weld seams can be inspected on a cab?",
+        answer:
+          "In implemented projects, around 600 MAG weld seams per cab are inspected. The number of seams is not limited; it only determines the number of image captures and therefore the inspection time.",
+      },
+      {
+        question: "Does the inspection also work for other cabs and large welded assemblies?",
+        answer:
+          "Yes. The system is suitable for cabs of excavators, wheel loaders and tractors as well as for other large welded steel assemblies such as frames and booms.",
+      },
+      {
+        question: "How long does the inspection of a cab take?",
+        answer:
+          "The inspection time is the robot's travel time plus around 0.5 seconds per image capture. Because one capture can contain several seams, far fewer captures than seams are needed.",
+      },
+      {
+        question: "How many parts does the AI need for training?",
+        answer: "That depends on the use case. In most cases around 10 OK and 10 NG parts are sufficient.",
+      },
+    ],
+    ctaTitle: "You manufacture cabs or large welded assemblies?",
+  },
+
   "body-in-white": {
     cardTitle: "Weld Seam Inspection on Vehicle Bodies",
     cardTeaser:

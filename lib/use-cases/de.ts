@@ -198,6 +198,73 @@ export const useCasesDe: Record<UseCaseId, UseCaseContent> = {
     ctaTitle: "Sie fertigen Stoßfängerquerträger und wollen jede Naht absichern?",
   },
 
+  "excavator-cab": {
+    cardTitle: "Schweißnahtprüfung an Baggerkabinen",
+    cardTeaser:
+      "Rund 600 MAG-Schweißnähte pro Kabine, automatisch geprüft und dokumentiert. Bereits umgesetzt bei einem der größten Hersteller der Welt.",
+    metaTitle: "Schweißnahtprüfung Baggerkabine | IUNA AI",
+    metaDescription:
+      "Rund 600 MAG-Schweißnähte an Kabinen für Bau- und Landmaschinen automatisch prüfen und dokumentieren, mit Kameras und KI. Jetzt Beratung anfragen.",
+    serviceType: "Schweißnahtprüfung an Fahrerkabinen für Baumaschinen mit KI-Bildverarbeitung",
+    h1: "Automatische Schweißnahtprüfung für Baggerkabinen",
+    intro:
+      "Die Kabine eines Baggers schützt den Fahrer, wenn die Maschine kippt oder Material herabfällt. Ihr geschweißter Stahlrahmen muss deshalb halten, und er besteht aus mehreren hundert MAG-Schweißnähten. Der IUNA Weld Inspector prüft diese Nähte automatisch, bewertet jede einzelne und dokumentiert das Ergebnis pro Kabine. Kabinenprojekte haben wir bereits bei einem der größten Hersteller der Welt umgesetzt.",
+    heroAlt:
+      "Schweißnahtprüfung Baggerkabine: schematische Darstellung eines Kabinenrahmens mit robotergeführter Kamera und markierten Schweißnähten",
+    galleryAlts: [
+      "Bedienoberfläche des IUNA Weld Inspector mit robotergeführter Kamera",
+      "Vermessung einer Schweißnaht in Millimetern durch den IUNA Weld Inspector",
+    ],
+    challengeTitle: "Die Herausforderung: hunderte Nähte an einer großen Baugruppe",
+    challenge: [
+      "Eine Kabine ist groß, räumlich komplex und hat Nähte auf allen Seiten, innen wie außen. Bei rund 600 Nähten pro Kabine ist eine vollständige Sichtprüfung durch Werker kaum durchzuhalten: Sie dauert lange, ermüdet, und einzelne Nähte werden leicht übersehen.",
+      "Gleichzeitig sind die Anforderungen hoch. Kabinen müssen Überroll- und Steinschlagprüfungen (ROPS und FOPS) bestehen, und Hersteller wollen nachweisen können, dass jede Naht geprüft wurde.",
+    ],
+    solutionTitle: "Die Lösung: Kameras erfassen die ganze Kabine, die KI bewertet jede Naht",
+    solution: [
+      "Industriekameras nehmen alle Nähte der Kabine aus definierten Positionen auf. Je nach Bauteil und Taktzeit führt ein Roboter die Kamera um die Kabine, oder fest montierte Kameras erfassen mehrere Bereiche gleichzeitig. Eine Bildaufnahme dauert rund 0,5 Sekunden und kann mehrere Nähte enthalten.",
+      "Die KI erkennt und klassifiziert Fehler wie Poren, Risse, Durchbrand und Spritzer. Regelbasierte Algorithmen prüfen, ob jede Naht vorhanden ist, und messen Länge und Lage in Millimetern. Im Regelbetrieb liegt die Erkennungsgenauigkeit üblicherweise bei über 99 Prozent.",
+      "Das Prinzip ist nicht auf Bagger beschränkt. Es gilt genauso für Kabinen von Radladern, Traktoren und anderen Bau- und Landmaschinen sowie für ähnliche große Schweißbaugruppen.",
+    ],
+    steps: [
+      "Die geschweißte Kabine fährt in die Prüfstation und wird positioniert.",
+      "Die Kameras nehmen alle Nähte auf, jede Aufnahme dauert rund 0,5 Sekunden.",
+      "Der IUNA AI Server bewertet jede der rund 600 Nähte als OK oder NG.",
+      "Das Ergebnis geht an die SPS und wird pro Kabine gespeichert.",
+      "Die 3D-Ansicht zeigt dem Nacharbeiter, welche Nähte betroffen sind und warum.",
+    ],
+    benefits: [
+      "100 % Prüfung aller Nähte, auch bei mehreren hundert Nähten pro Bauteil.",
+      "Keine übersehenen oder fehlenden Nähte mehr an sicherheitsrelevanten Strukturen.",
+      "Lückenlose Dokumentation pro Kabine als Nachweis gegenüber Kunden und Auditoren.",
+      "Nacharbeit gezielt an der betroffenen Naht statt erneuter Komplettprüfung.",
+      "Erfahrung aus Kabinenprojekten bei einem der größten Hersteller der Welt.",
+    ],
+    faq: [
+      {
+        question: "Wie viele Schweißnähte lassen sich an einer Kabine prüfen?",
+        answer:
+          "In umgesetzten Projekten werden rund 600 MAG-Schweißnähte pro Kabine geprüft. Die Zahl der Nähte ist nicht begrenzt, sie bestimmt nur die Zahl der Bildaufnahmen und damit die Prüfzeit.",
+      },
+      {
+        question: "Funktioniert die Prüfung auch für andere Kabinen und große Schweißbaugruppen?",
+        answer:
+          "Ja. Das System eignet sich für Kabinen von Baggern, Radladern und Traktoren ebenso wie für andere große Schweißbaugruppen aus Stahl, etwa Rahmen und Ausleger.",
+      },
+      {
+        question: "Wie lange dauert die Prüfung einer Kabine?",
+        answer:
+          "Die Prüfzeit ergibt sich aus der Bewegungszeit des Roboters plus rund 0,5 Sekunden pro Bildaufnahme. Weil eine Aufnahme mehrere Nähte enthalten kann, sind deutlich weniger Aufnahmen als Nähte nötig.",
+      },
+      {
+        question: "Wie viele Teile braucht die KI zum Einlernen?",
+        answer:
+          "Das hängt vom Anwendungsfall ab. Meist reichen etwa 10 i. O.- und 10 n. i. O.-Teile aus.",
+      },
+    ],
+    ctaTitle: "Sie fertigen Kabinen oder große Schweißbaugruppen?",
+  },
+
   "body-in-white": {
     cardTitle: "Schweißnahtprüfung an der Karosserie",
     cardTeaser:

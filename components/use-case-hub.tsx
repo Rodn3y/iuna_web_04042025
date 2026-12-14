@@ -13,9 +13,9 @@ export const hubCopy = {
   en: {
     metaTitle: "AI Vision Inspection: Use Cases in Manufacturing | IUNA AI",
     metaDescription:
-      "8 real-world examples: weld seam inspection on seat structures, cross car beams, bumper beams and car bodies, plus presence check, OCR and measurement.",
+      "9 real-world examples: weld seam inspection on seat structures, cross car beams, bumper beams, cabs and car bodies, plus presence check and OCR.",
     h1: "Use cases for AI vision inspection in manufacturing",
-    lead: "Eight examples from production: what is inspected, how the system is set up and what it delivers.",
+    lead: "Nine examples from production: what is inspected, how the system is set up and what it delivers.",
     heroAlt: "AI vision systems inspecting parts in automotive manufacturing",
     intro: [
       "IUNA AI vision systems inspect weld seams and assemblies directly in the production line. Each use case below has its own page with the challenge, the setup, the inspection process and answers to frequent questions.",
@@ -34,9 +34,9 @@ export const hubCopy = {
   de: {
     metaTitle: "KI-Bildverarbeitung: Anwendungsfälle in der Fertigung | IUNA AI",
     metaDescription:
-      "8 Praxisbeispiele: Schweißnahtprüfung an Sitzstruktur, Cockpitträger, Stoßfängerquerträger und Karosserie sowie Anwesenheitskontrolle, OCR und Maßprüfung.",
+      "9 Praxisbeispiele: Schweißnahtprüfung an Sitzstruktur, Cockpitträger, Stoßfängerquerträger, Kabine und Karosserie sowie Anwesenheitskontrolle und OCR.",
     h1: "Anwendungsfälle für KI-Bildverarbeitung in der Fertigung",
-    lead: "Acht Beispiele aus der Produktion: was geprüft wird, wie das System aufgebaut ist und was es bringt.",
+    lead: "Neun Beispiele aus der Produktion: was geprüft wird, wie das System aufgebaut ist und was es bringt.",
     heroAlt: "KI-Bildverarbeitung prüft Bauteile in der Automobilfertigung",
     intro: [
       "Die Vision-Systeme von IUNA AI prüfen Schweißnähte und Baugruppen direkt in der Produktionslinie. Jeder Anwendungsfall hat eine eigene Seite mit Herausforderung, Aufbau, Prüfablauf und Antworten auf häufige Fragen.",
@@ -158,7 +158,7 @@ export function UseCaseHub({ locale }: { locale: Locale }) {
               </Link>
               .
             </p>
-            <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
               {useCases
                 .filter((useCase) => useCase.product === group.product)
                 .map((useCase) => (

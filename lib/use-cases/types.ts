@@ -4,6 +4,7 @@ export type UseCaseId =
   | "seat-structure"
   | "cross-car-beam"
   | "bumper-beam"
+  | "excavator-cab"
   | "body-in-white"
   | "presence-check"
   | "ocr"

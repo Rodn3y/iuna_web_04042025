@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="t">
+  <title id="t">Schematic: a robot-guided camera inspects the weld seams of a welded cab frame</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#111827"/>
+      <stop offset="1" stop-color="#030712"/>
+    </linearGradient>
+    <linearGradient id="cone" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.02"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <g stroke="#1f2937" stroke-width="1">
+    <path d="M0 770H1600M0 830H1600M200 770L80 900M500 770L440 900M800 770V900M1100 770L1160 900M1400 770L1520 900"/>
+  </g>
+
+  <!-- cab frame: back face -->
+  <g fill="none" stroke="#6b7280" stroke-width="16" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M560 210L900 210L900 660L500 660L500 330Z"/>
+    <path d="M500 480H900"/>
+  </g>
+  <!-- depth members -->
+  <g fill="none" stroke="#9ca3af" stroke-width="16" stroke-linecap="round">
+    <path d="M560 210L460 270M900 210L800 270M900 660L800 720M500 660L400 720M500 330L400 390"/>
+  </g>
+  <!-- cab frame: front face -->
+  <g fill="none" stroke="#e5e7eb" stroke-width="20" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M460 270L800 270L800 720L400 720L400 390Z"/>
+    <path d="M400 540H800"/>
+    <path d="M610 270V540"/>
+  </g>
+  <!-- floor plate -->
+  <path d="M400 720L800 720L900 660L500 660Z" fill="#4b5563" opacity="0.55"/>
+
+  <!-- weld seams OK -->
+  <g fill="none" stroke="#22c55e" stroke-width="9" stroke-linecap="round">
+    <path d="M446 262L474 278M786 262L814 278M386 382L414 398M386 712L414 728M786 712L814 728"/>
+    <path d="M596 270H624M596 540H624M400 526V554M800 526V554"/>
+    <path d="M886 202L914 218M886 652L914 668M546 202L574 218"/>
+  </g>
+  <!-- weld seam NOK -->
+  <path d="M800 400V470" fill="none" stroke="#ef4444" stroke-width="9" stroke-linecap="round" stroke-dasharray="20 14"/>
+  <circle cx="800" cy="435" r="56" fill="none" stroke="#ef4444" stroke-width="3"/>
+
+  <!-- view cone -->
+  <path d="M1080 420L860 350L860 520Z" fill="url(#cone)"/>
+  <!-- robot -->
+  <g>
+    <rect x="1280" y="720" width="180" height="50" rx="6" fill="#4b5563"/>
+    <rect x="1330" y="640" width="80" height="84" rx="8" fill="#cc0000"/>
+    <path d="M1370 650L1290 430" stroke="#cc0000" stroke-width="44" stroke-linecap="round"/>
+    <path d="M1290 430L1140 420" stroke="#cc0000" stroke-width="34" stroke-linecap="round"/>
+    <circle cx="1370" cy="650" r="30" fill="#1f2937"/>
+    <circle cx="1290" cy="430" r="26" fill="#1f2937"/>
+    <!-- camera -->
+    <rect x="1080" y="392" width="76" height="56" rx="6" fill="#d1d5db"/>
+    <rect x="1062" y="406" width="20" height="28" rx="3" fill="#6b7280"/>
+    <circle cx="1140" cy="406" r="4" fill="#cc0000"/>
+  </g>
+
+  <g font-family="Inter,Arial,Helvetica,sans-serif" font-weight="700">
+    <path d="M840 395L930 330" stroke="#ef4444" stroke-width="3"/>
+    <rect x="930" y="290" width="84" height="44" rx="6" fill="#ef4444"/>
+    <text x="972" y="321" font-size="24" fill="#fff" text-anchor="middle">NOK</text>
+    <path d="M300 300L440 268" stroke="#22c55e" stroke-width="3"/>
+    <rect x="236" y="280" width="64" height="44" rx="6" fill="#22c55e"/>
+    <text x="268" y="311" font-size="24" fill="#052e16" text-anchor="middle">OK</text>
+  </g>
+</svg>

@@ -80,7 +80,7 @@ export const useCasesDe: Record<UseCaseId, UseCaseContent> = {
     heroAlt: "Schweißnahtprüfung Cockpitträger: robotergeführte Kamera prüft die Schweißnähte eines Cross Car Beam",
     galleryAlts: [
       "Rendering der Schweißnahtprüfung am Cockpitträger mit Industrieroboter und Kamera",
-      "Bedienoberfläche des IUNA Weld Inspector bei robotergeführter Kamera",
+      "Schnittstellenanbindung des IUNA Weld Inspector an die Kunden-SPS bei robotergeführter Kamera",
     ],
     challengeTitle: "Die Herausforderung: komplexe Geometrie und kurze Taktzeiten",
     challenge: [
@@ -147,7 +147,7 @@ export const useCasesDe: Record<UseCaseId, UseCaseContent> = {
       "Schweißnahtprüfung Stoßfängerquerträger: schematische Darstellung mit statischen Kameras über Querträger und Crashboxen",
     galleryAlts: [
       "Vermessung einer Schweißnaht in Millimetern durch den IUNA Weld Inspector",
-      "Bedienoberfläche des IUNA Weld Inspector bei vollständig statischem Kamera-Setup",
+      "Schnittstellenanbindung des IUNA Weld Inspector an die Kunden-SPS bei statischem Kamera-Setup",
     ],
     challengeTitle: "Die Herausforderung: crashrelevante Nähte an gekrümmten Bauteilen",
     challenge: [
@@ -212,7 +212,7 @@ export const useCasesDe: Record<UseCaseId, UseCaseContent> = {
     heroAlt:
       "Schweißnahtprüfung Baggerkabine: schematische Darstellung eines Kabinenrahmens mit robotergeführter Kamera und markierten Schweißnähten",
     galleryAlts: [
-      "Bedienoberfläche des IUNA Weld Inspector mit robotergeführter Kamera",
+      "Schnittstellenanbindung des IUNA Weld Inspector an die Kunden-SPS bei robotergeführter Kamera",
       "Vermessung einer Schweißnaht in Millimetern durch den IUNA Weld Inspector",
     ],
     challengeTitle: "Die Herausforderung: hunderte Nähte an einer großen Baugruppe",

@@ -79,7 +79,7 @@ export const useCasesEn: Record<UseCaseId, UseCaseContent> = {
     heroAlt: "Cross car beam weld inspection: a robot-mounted camera inspects the weld seams of a CCB",
     galleryAlts: [
       "Rendering of cross car beam weld inspection with an industrial robot and camera",
-      "IUNA Weld Inspector user interface with a robot-mounted camera",
+      "Interface connection of the IUNA Weld Inspector to the customer PLC with a robot-mounted camera",
     ],
     challengeTitle: "The challenge: complex geometry and short cycle times",
     challenge: [
@@ -145,7 +145,7 @@ export const useCasesEn: Record<UseCaseId, UseCaseContent> = {
     heroAlt: "Bumper beam weld inspection: schematic view with static cameras above the bumper beam and crash boxes",
     galleryAlts: [
       "Measurement of a weld seam in millimeters by the IUNA Weld Inspector",
-      "IUNA Weld Inspector user interface with a fully static camera setup",
+      "Interface connection of the IUNA Weld Inspector to the customer PLC with a static camera setup",
     ],
     challengeTitle: "The challenge: crash-relevant seams on curved parts",
     challenge: [
@@ -210,7 +210,7 @@ export const useCasesEn: Record<UseCaseId, UseCaseContent> = {
     heroAlt:
       "Excavator cab weld inspection: schematic of a cab frame with a robot-guided camera and marked weld seams",
     galleryAlts: [
-      "User interface of the IUNA Weld Inspector with a robot-mounted camera",
+      "Interface connection of the IUNA Weld Inspector to the customer PLC with a robot-mounted camera",
       "Measurement of a weld seam in millimetres by the IUNA Weld Inspector",
     ],
     challengeTitle: "The challenge: hundreds of seams on one large assembly",

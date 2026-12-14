@@ -4,12 +4,12 @@ import { ArrowRight, Check, ChevronRight, X } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { CapabilityRequest } from "@/components/capability-request"
 import { JsonLd } from "@/components/json-ld"
+import { WeldScope } from "@/components/weld-scope"
 import { YouTubeLite } from "@/components/youtube-lite"
 import type { Locale } from "@/lib/seo"
 import { SITE_URL, absoluteUrl } from "@/lib/site"
 import { getUseCaseById, type UseCase } from "@/lib/use-cases"
 import { productNames, useCaseUi } from "@/lib/use-cases/ui"
-import { coveredIrregularities, notCovered, scopeCopy } from "@/lib/use-cases/weld-scope"
 
 function Paragraphs({ items }: { items: string[] }) {
   return (
@@ -18,63 +18,6 @@ function Paragraphs({ items }: { items: string[] }) {
         <p key={text}>{text}</p>
       ))}
     </div>
-  )
-}
-
-function WeldScope({ locale }: { locale: Locale }) {
-  const copy = scopeCopy[locale]
-  return (
-    <section className="bg-white py-20">
-      <div className="container px-4 sm:px-6 lg:px-8">
-        <h2 className="text-3xl font-bold tracking-tight text-gray-900">{copy.title}</h2>
-        <p className="mt-6 max-w-4xl text-lg text-gray-600">{copy.intro}</p>
-        <div className="mt-8 overflow-x-auto rounded-lg border border-gray-200">
-          <table className="w-full min-w-[640px] text-left text-sm">
-            <thead className="bg-gray-900 text-white">
-              <tr>
-                <th scope="col" className="px-4 py-3 font-semibold">{copy.colIso}</th>
-                <th scope="col" className="px-4 py-3 font-semibold">{copy.colName}</th>
-                <th scope="col" className="px-4 py-3 font-semibold">{copy.colLimit}</th>
-              </tr>
-            </thead>
-            <tbody className="divide-y divide-gray-200">
-              {coveredIrregularities.map((item) => (
-                <tr key={item.name.en} className="even:bg-gray-50">
-                  <td className="whitespace-nowrap px-4 py-3 text-gray-500">{item.iso ?? copy.noIso}</td>
-                  <td className="px-4 py-3 font-medium text-gray-900">{item.name[locale]}</td>
-                  <td className="px-4 py-3 text-gray-600">{item.limit?.[locale] ?? "–"}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-        <div className="mt-10 grid gap-10 md:grid-cols-2">
-          <div>
-            <h3 className="text-xl font-semibold text-gray-900">{copy.assumptionsTitle}</h3>
-            <ul className="mt-4 space-y-3">
-              {copy.assumptions.map((text) => (
-                <li key={text} className="flex items-start">
-                  <Check className="mt-1 h-4 w-4 flex-shrink-0 text-primary" />
-                  <span className="ml-3 text-gray-600">{text}</span>
-                </li>
-              ))}
-            </ul>
-          </div>
-          <div>
-            <h3 className="text-xl font-semibold text-gray-900">{copy.notCoveredTitle}</h3>
-            <p className="mt-4 text-gray-600">{copy.notCoveredIntro}</p>
-            <ul className="mt-4 space-y-3">
-              {notCovered[locale].map((text) => (
-                <li key={text} className="flex items-start">
-                  <X className="mt-1 h-4 w-4 flex-shrink-0 text-gray-400" />
-                  <span className="ml-3 text-gray-600">{text}</span>
-                </li>
-              ))}
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
   )
 }
 
@@ -248,6 +191,12 @@ export function UseCasePage({ useCase, locale }: { useCase: UseCase; locale: Loc
 
       {useCase.product === "weld-inspector" && <WeldScope locale={locale} />}
 
+      <CapabilityRequest
+        locale={locale}
+        page={useCase.cardTitle}
+        variant={useCase.product === "weld-inspector" ? "weld" : "assembly"}
+      />
+
       {/* Video and gallery */}
       {(useCase.youtubeId || useCase.gallery.length > 0) && (
         <section className={`${useCase.product === "weld-inspector" ? "bg-gray-50" : "bg-white"} py-20`}>
@@ -284,12 +233,6 @@ export function UseCasePage({ useCase, locale }: { useCase: UseCase; locale: Loc
           </div>
         </section>
       )}
-
-      <CapabilityRequest
-        locale={locale}
-        page={useCase.cardTitle}
-        variant={useCase.product === "weld-inspector" ? "weld" : "assembly"}
-      />
 
       {/* FAQ */}
       <section className={`${useCase.product === "weld-inspector" ? "bg-white" : "bg-gray-50"} py-20`}>

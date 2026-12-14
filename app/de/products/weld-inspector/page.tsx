@@ -5,6 +5,7 @@ import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { BudgetQuoteHeroButtons } from "@/components/budget-quote"
 import { CapabilityRequest } from "@/components/capability-request"
+import { WeldScope } from "@/components/weld-scope"
 import {
   Check,
   ChevronLeft,
@@ -1125,6 +1126,9 @@ export default function WeldSeamScannerPage() {
           </div>
         </div>
       </section>
+
+      {/* Inspection scope according to ISO 5817 */}
+      <WeldScope locale="de" />
 
       {/* Capability document and budget quote */}
       <CapabilityRequest locale="de" page="Weld Inspector" variant="weld" />

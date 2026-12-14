@@ -122,6 +122,7 @@ export const scopeCopy: Record<
     yes: string
     noIso: string
     assumptionsTitle: string
+    assumptionsNote: string
     assumptions: string[]
     notCoveredTitle: string
     notCoveredIntro: string
@@ -137,7 +138,9 @@ export const scopeCopy: Record<
     colChecked: "Inspected automatically",
     yes: "Yes",
     noIso: "Additional check (not in ISO)",
-    assumptionsTitle: "Requirements for the image acquisition",
+    assumptionsTitle: "Ideal conditions for the image acquisition",
+    assumptionsNote:
+      "These are ideal conditions. Seams that do not meet them can still be checked for presence, but small defects may be poorly visible or not visible there and may go undetected.",
     assumptions: [
       "Viewing angle for butt welds: 90° ± 15°",
       "Viewing angle for fillet welds: 45° ± 15°",
@@ -157,7 +160,9 @@ export const scopeCopy: Record<
     colChecked: "Automatisch geprüft",
     yes: "Ja",
     noIso: "Zusatzprüfung (nicht in ISO)",
-    assumptionsTitle: "Voraussetzungen für die Bildaufnahme",
+    assumptionsTitle: "Idealbedingungen für die Bildaufnahme",
+    assumptionsNote:
+      "Das sind die Idealbedingungen. Nähte, die sie nicht erfüllen, prüfen wir trotzdem auf Anwesenheit. Kleine Fehler können dort aber schlecht oder gar nicht sichtbar sein und unerkannt bleiben.",
     assumptions: [
       "Blickwinkel bei Stumpfnähten: 90° ± 15°",
       "Blickwinkel bei Kehlnähten: 45° ± 15°",

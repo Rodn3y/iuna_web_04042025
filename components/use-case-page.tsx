@@ -66,6 +66,7 @@ function WeldScope({ locale }: { locale: Locale }) {
                 </li>
               ))}
             </ul>
+            <p className="mt-4 text-sm text-gray-600">{copy.assumptionsNote}</p>
           </div>
           <div>
             <h3 className="text-xl font-semibold text-gray-900">{copy.notCoveredTitle}</h3>

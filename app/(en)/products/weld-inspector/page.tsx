@@ -369,9 +369,6 @@ export default function WeldSeamScannerPage() {
         </div>
       </section>
 
-      {/* Capability document and budget quote */}
-      <CapabilityRequest locale="en" page="Weld Inspector" variant="weld" />
-
       <section className="bg-gray-50 py-20">
         <div className="container px-4 sm:px-6 lg:px-8">
           {/* Section Header */}
@@ -1074,6 +1071,9 @@ export default function WeldSeamScannerPage() {
           </div>
         </div>
       </section>
+
+      {/* Capability document and budget quote */}
+      <CapabilityRequest locale="en" page="Weld Inspector" variant="weld" />
 
       {/* Implementation Process */}
       <section className="bg-gray-50 py-20">

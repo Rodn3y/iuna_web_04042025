@@ -265,10 +265,10 @@ export const useCasesEn: Record<UseCaseId, UseCaseContent> = {
   "body-in-white": {
     cardTitle: "Weld Seam Inspection on Vehicle Bodies",
     cardTeaser:
-      "Presence, length and defects of every seam are checked automatically across several body shop stations.",
+      "Presence, length and defects of every seam are checked automatically across several stations, in series production with more than 200 cameras.",
     metaTitle: "Body in White Weld Inspection with AI | IUNA AI",
     metaDescription:
-      "Detect pores, cracks and burn-through on the body in white automatically, across several stations, for MIG and MAG. Experience from projects with Audi.",
+      "Detect pores, cracks and burn-through on the body in white automatically, across several stations, for MIG and MAG. Reference: more than 200 cameras at Audi.",
     serviceType: "AI weld seam inspection in the body shop",
     h1: "AI Weld Seam Inspection for Body in White",
     intro:
@@ -285,12 +285,17 @@ export const useCasesEn: Record<UseCaseId, UseCaseContent> = {
     ],
     solutionTitle: "The solution: inspection at every relevant station",
     solution: [
-      "IUNA AI helped build automated body inspection as a development partner of Audi AG, from the first Auto Scanner to today's version in the body shop. The Weld Inspector can be used at several stations along the line, so every single seam can be inspected where it is produced. Cameras are mounted statically or guided by a robot.",
+      "IUNA AI helped build automated body inspection as a development partner of Audi AG, from the first Auto Scanner to today's version in the body shop. In this project, more than 200 industrial cameras are in use in total, spread across several stations in the production process. Every single seam is inspected where it is produced. Cameras are mounted statically or guided by a robot.",
       "The software checks three things: seam presence, seam length and weld defects such as pores, cracks and burn-through. MIG and MAG processes are supported. Defects are detected automatically and classified by type. In regular operation, detection accuracy is typically above 99 percent.",
     ],
+    reference: {
+      lead: "Our camera partner Basler describes the project in detail:",
+      label: "Basler customer story: weld seam inspection with more than 200 cameras",
+      url: "https://www.baslerweb.com/en/use-cases/iuna-ai-systems/",
+    },
     steps: [
       "The body reaches an inspection station, for example a light tunnel.",
-      "Several cameras capture the defined seams.",
+      "The cameras of the station capture the defined seams.",
       "The AI evaluates every seam and compares it with the target position and target length.",
       "Results are sent to the control system and to the quality database.",
       "Operators see in the user interface which seam needs rework and where.",
@@ -300,7 +305,7 @@ export const useCasesEn: Record<UseCaseId, UseCaseContent> = {
       "Defects are detected at the station where they occur, not at the end of the line.",
       "Uniform evaluation according to ISO 5817 and ISO 17637 across all shifts.",
       "Documentation per vehicle for audits and traceability.",
-      "Proven in series production at a premium OEM.",
+      "Proven in series production at a premium OEM with more than 200 cameras.",
     ],
     faq: [
       {

@@ -191,6 +191,19 @@ export function UseCasePage({ useCase, locale }: { useCase: UseCase; locale: Loc
           <div>
             <h2 className="text-3xl font-bold tracking-tight text-gray-900">{useCase.solutionTitle}</h2>
             <Paragraphs items={useCase.solution} />
+            {useCase.reference && (
+              <p className="mt-6 text-gray-600">
+                {useCase.reference.lead}{" "}
+                <a
+                  href={useCase.reference.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-semibold text-primary hover:underline"
+                >
+                  {useCase.reference.label}
+                </a>
+              </p>
+            )}
           </div>
         </div>
       </section>

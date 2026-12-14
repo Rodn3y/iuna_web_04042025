@@ -268,10 +268,10 @@ export const useCasesDe: Record<UseCaseId, UseCaseContent> = {
   "body-in-white": {
     cardTitle: "Schweißnahtprüfung an der Karosserie",
     cardTeaser:
-      "Vorhandensein, Länge und Fehler jeder Naht werden über mehrere Stationen im Karosseriebau automatisch geprüft.",
+      "Vorhandensein, Länge und Fehler jeder Naht werden über mehrere Stationen automatisch geprüft, in der Serie mit über 200 Kameras.",
     metaTitle: "Schweißnahtprüfung Karosserie | IUNA AI",
     metaDescription:
-      "Poren, Risse und Durchbrände an der Rohkarosserie automatisch erkennen, über mehrere Stationen, für MIG und MAG. Erfahrung aus Projekten mit Audi.",
+      "Poren, Risse und Durchbrände an der Rohkarosserie automatisch erkennen, über mehrere Stationen, für MIG und MAG. Referenz: über 200 Kameras bei Audi.",
     serviceType: "Schweißnahtprüfung im Karosseriebau mit KI-Bildverarbeitung",
     h1: "KI-Schweißnahtprüfung im Karosseriebau",
     intro:
@@ -288,12 +288,17 @@ export const useCasesDe: Record<UseCaseId, UseCaseContent> = {
     ],
     solutionTitle: "Die Lösung: Prüfung an jeder relevanten Station",
     solution: [
-      "IUNA AI hat die automatische Karosserieprüfung als Entwicklungspartner der Audi AG mit aufgebaut, vom ersten Auto Scanner bis zur heutigen Version im Karosseriebau. Der Weld Inspector lässt sich an mehreren Stationen der Linie einsetzen. Jede einzelne Naht kann dort geprüft werden, wo sie entsteht. Die Kameras sind statisch montiert oder robotergeführt.",
+      "IUNA AI hat die automatische Karosserieprüfung als Entwicklungspartner der Audi AG mit aufgebaut, vom ersten Auto Scanner bis zur heutigen Version im Karosseriebau. In diesem Projekt sind insgesamt über 200 Industriekameras im Einsatz, verteilt über mehrere Stationen im Fertigungsprozess. Jede einzelne Naht wird dort geprüft, wo sie entsteht. Die Kameras sind statisch montiert oder robotergeführt.",
       "Die Software prüft drei Dinge: Vorhandensein der Naht, Nahtlänge und Schweißfehler wie Poren, Risse und Durchbrände. Unterstützt werden MIG- und MAG-Verfahren. Fehler werden automatisch erkannt und nach Fehlerart klassifiziert. Im Regelbetrieb liegt die Erkennungsgenauigkeit üblicherweise bei über 99 Prozent.",
     ],
+    reference: {
+      lead: "Unser Kamerapartner Basler beschreibt das Projekt ausführlich:",
+      label: "Basler Customer Story: Schweißnahtprüfung mit über 200 Kameras",
+      url: "https://www.baslerweb.com/de-de/use-cases/iuna-ai-systems/",
+    },
     steps: [
       "Die Karosserie erreicht eine Prüfstation, zum Beispiel einen Lichttunnel.",
-      "Mehrere Kameras nehmen die definierten Nähte auf.",
+      "Die Kameras der Station nehmen die definierten Nähte auf.",
       "Die KI bewertet jede Naht und vergleicht sie mit Soll-Position und Soll-Länge.",
       "Ergebnisse gehen an die Steuerung und in die Qualitätsdatenbank.",
       "Werker sehen in der Bedienoberfläche, welche Naht wo nachgearbeitet werden muss.",
@@ -303,7 +308,7 @@ export const useCasesDe: Record<UseCaseId, UseCaseContent> = {
       "Fehler werden an der Station erkannt, an der sie entstehen, nicht erst am Bandende.",
       "Einheitliche Bewertung nach DIN EN ISO 5817 und DIN EN ISO 17637 über alle Schichten.",
       "Dokumentation pro Fahrzeug für Audits und Rückverfolgbarkeit.",
-      "Erprobt in der Serienfertigung eines Premium-OEM.",
+      "Erprobt in der Serienfertigung eines Premium-OEM mit über 200 Kameras.",
     ],
     faq: [
       {

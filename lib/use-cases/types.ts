@@ -48,6 +48,8 @@ export interface UseCaseContent {
   steps: string[]
   benefits: string[]
   examples?: string
+  /** External article that documents the project, linked below the solution text. */
+  reference?: { lead: string; label: string; url: string }
   faq: { question: string; answer: string }[]
   ctaTitle: string
 }

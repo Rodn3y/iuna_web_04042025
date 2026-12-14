@@ -24,7 +24,7 @@ export const useCasesEn: Record<UseCaseId, UseCaseContent> = {
     ],
     solutionTitle: "The solution: static camera, robot handling, AI evaluation",
     solution: [
-      "In this application the industrial camera is mounted statically. A handling robot moves the seat structure through all required inspection positions so that every MAG weld seam is captured at the best angle. One image capture takes about 0.5 seconds and can cover several seams at once.",
+      "In this application the industrial camera is mounted statically. A handling robot moves the seat structure through all required inspection positions so that every MAG weld seam is captured at the best angle. One image capture takes about 0.5 seconds and can cover several seams at once. We built the inspection cell shown here together with our partner AWL.",
       "The software combines deep learning models with rule-based algorithms. The AI detects and classifies defects such as pores, cracks, burn-through, spatter and asymmetry. The rule-based algorithms measure seam length and width in millimeters and check whether the seam is symmetrical to the part edge. Evaluation follows recognized standards such as ISO 5817 and ISO 6520-1. In regular operation, detection accuracy is typically above 99 percent.",
     ],
     steps: [

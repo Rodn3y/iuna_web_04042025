@@ -24,7 +24,7 @@ export const useCasesDe: Record<UseCaseId, UseCaseContent> = {
     ],
     solutionTitle: "Die Lösung: statische Kamera, Roboter-Handling, KI-Auswertung",
     solution: [
-      "In dieser Anwendung ist die Industriekamera fest montiert. Ein Handling-Roboter führt die Sitzstruktur nacheinander in alle nötigen Prüfpositionen, sodass jede MAG-Schweißnaht optimal im Bild liegt. Eine Bildaufnahme dauert rund 0,5 Sekunden und kann mehrere Nähte gleichzeitig erfassen.",
+      "In dieser Anwendung ist die Industriekamera fest montiert. Ein Handling-Roboter führt die Sitzstruktur nacheinander in alle nötigen Prüfpositionen, sodass jede MAG-Schweißnaht optimal im Bild liegt. Eine Bildaufnahme dauert rund 0,5 Sekunden und kann mehrere Nähte gleichzeitig erfassen. Die gezeigte Prüfzelle haben wir gemeinsam mit unserem Partner AWL aufgebaut.",
       "Die Software kombiniert Deep-Learning-Modelle mit regelbasierten Algorithmen. Die KI erkennt und klassifiziert Fehler wie Poren, Risse, Durchbrand, Spritzer und Asymmetrie. Die regelbasierten Algorithmen messen Länge und Breite der Naht in Millimetern und prüfen, ob die Naht symmetrisch zur Bauteilkante liegt. Bewertet wird nach anerkannten Normen wie DIN EN ISO 5817 und DIN EN ISO 6520-1. Im Regelbetrieb liegt die Erkennungsgenauigkeit üblicherweise bei über 99 Prozent.",
     ],
     steps: [

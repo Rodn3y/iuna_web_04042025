@@ -23,6 +23,8 @@ export interface UseCaseBase {
   heroImage: string
   /** Extra images shown in the gallery, in the same order as `galleryAlts` in the content. */
   gallery: string[]
+  /** Image source per gallery image, same order as `gallery`; null where no credit is needed. */
+  galleryCredits?: (string | null)[]
   /** How the hero image is fitted: photos cover the area, renderings are contained. */
   imageFit?: "cover" | "contain"
   imageCredit?: string

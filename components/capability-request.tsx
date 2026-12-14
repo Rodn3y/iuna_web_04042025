@@ -6,6 +6,7 @@ import dynamic from "next/dynamic"
 import Link from "next/link"
 import { CheckCircle2, FileText } from "lucide-react"
 import { Button } from "@/components/ui/button"
+import { BudgetQuote } from "@/components/budget-quote"
 import type { Locale } from "@/lib/seo"
 
 // Loaded only once the visitor starts filling in the form, so the use case pages
@@ -198,6 +199,8 @@ export function CapabilityRequest({ locale, page, variant }: CapabilityRequestPr
             </form>
           )}
         </div>
+
+        {variant === "weld" && <BudgetQuote locale={locale} page={page} tone="dark" className="lg:col-span-2" />}
       </div>
     </section>
   )

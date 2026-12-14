@@ -256,7 +256,8 @@ export const useCasesEn: Record<UseCaseId, UseCaseContent> = {
       },
       {
         question: "How many parts does the AI need for training?",
-        answer: "That depends on the use case. In most cases around 10 OK and 10 NG parts are sufficient.",
+        answer: 
+          "Our foundation model detects most irregularities on your parts right away, without any training. For customer-specific training we recommend, where possible, about 10 real welds with defects per relevant defect class. The more, the better.",
       },
     ],
     ctaTitle: "You manufacture cabs or large welded assemblies?",

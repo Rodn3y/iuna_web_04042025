@@ -3,6 +3,8 @@
 import Image from "next/image"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
+import { BudgetQuoteHeroButtons } from "@/components/budget-quote"
+import { CapabilityRequest } from "@/components/capability-request"
 import {
   Check,
   ChevronLeft,
@@ -69,7 +71,7 @@ export default function WeldSeamScannerPage() {
   return (
     <main className="flex min-h-screen flex-col">
       {/* Hero Section */}
-      <section className="relative h-[60vh] w-full">
+      <section className="relative min-h-[60vh] w-full">
         <div className="absolute inset-0 z-0">
           <Image
             src="/images/automotive-head.jpg"
@@ -79,7 +81,7 @@ export default function WeldSeamScannerPage() {
             priority
           />
         </div>
-        <div className="container relative z-10 flex h-full flex-col items-start justify-center px-4 pt-24 md:pt-0 sm:px-6 lg:px-8">
+        <div className="container relative z-10 flex min-h-[60vh] flex-col items-start justify-center px-4 pb-12 pt-32 sm:px-6 lg:px-8">
           <h1 className="max-w-4xl text-3xl font-bold tracking-tight text-white sm:text-4xl md:text-5xl lg:text-6xl">
             IUNA Weld Inspector: Automatisierte KI-Schweißnahtprüfung
           </h1>
@@ -88,6 +90,7 @@ export default function WeldSeamScannerPage() {
             Komplettlösung aus industrieller Bildgebungshardware und KI-Software zur Automatisierung manueller
             Sichtprüfungen.
           </h2>
+          <BudgetQuoteHeroButtons locale="de" />
         </div>
       </section>
 
@@ -1122,6 +1125,9 @@ export default function WeldSeamScannerPage() {
           </div>
         </div>
       </section>
+
+      {/* Capability document and budget quote */}
+      <CapabilityRequest locale="de" page="Weld Inspector" variant="weld" />
 
       {/* Implementation Process - Duplicated, ensure it's intended */}
       <section className="bg-gray-50 py-20">

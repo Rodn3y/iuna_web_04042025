@@ -259,7 +259,7 @@ export const useCasesDe: Record<UseCaseId, UseCaseContent> = {
       {
         question: "Wie viele Teile braucht die KI zum Einlernen?",
         answer:
-          "Das hängt vom Anwendungsfall ab. Meist reichen etwa 10 i. O.- und 10 n. i. O.-Teile aus.",
+          "Die meisten Unregelmäßigkeiten erkennt unser Foundation-Modell an Ihren Teilen sofort, ganz ohne Einlernen. Für das kundenspezifische Einlernen empfehlen wir, wenn möglich, etwa 10 reale Schweißnähte mit Fehlern je relevanter Fehlerklasse. Je mehr, desto besser.",
       },
     ],
     ctaTitle: "Sie fertigen Kabinen oder große Schweißbaugruppen?",

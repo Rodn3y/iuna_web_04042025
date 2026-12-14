@@ -1,0 +1,149 @@
+import type { Locale } from "@/lib/seo"
+
+/**
+ * Inspection scope of the IUNA Weld Inspector, based on the evaluation sheet
+ * "Evaluation of welding standard DIN EN ISO 5817 / ISO 10042" that IUNA shares with customers
+ * (as of 15.05.2026). Limit values are the assumed values for quality levels C and D.
+ */
+
+interface ScopeItem {
+  /** Reference number according to ISO 6520-1, if the irregularity is part of the standard. */
+  iso?: string
+  name: Record<Locale, string>
+  limit?: Record<Locale, string>
+}
+
+const toleranceZone: Record<Locale, string> = {
+  en: "Depends on the tolerance zone",
+  de: "Abhängig von der Toleranzzone",
+}
+const maxOneMm: Record<Locale, string> = { en: "d ≤ 1 mm", de: "d ≤ 1 mm" }
+
+export const coveredIrregularities: ScopeItem[] = [
+  {
+    iso: "100",
+    name: { en: "Crack", de: "Riss" },
+    limit: {
+      en: "Only cracks with a fracture area of ≤ 1 mm² permitted",
+      de: "Nur Risse mit einer Bruchfläche ≤ 1 mm² zulässig",
+    },
+  },
+  { iso: "104", name: { en: "End crater crack", de: "Endkraterriss" } },
+  {
+    iso: "2017",
+    name: { en: "Surface pore", de: "Oberflächenpore" },
+    limit: {
+      en: "Locally max. 5 pores with d ≤ 1.0 mm within 20 mm",
+      de: "Örtlich max. 5 Poren mit d ≤ 1,0 mm auf 20 mm Länge",
+    },
+  },
+  {
+    iso: "2024 / 2025",
+    name: { en: "End crater pipe, open end crater pipe", de: "Endkraterlunker, offener Endkraterlunker" },
+    limit: maxOneMm,
+  },
+  { iso: "401", name: { en: "Lack of fusion (visible at the surface)", de: "Bindefehler (an der Oberfläche sichtbar)" }, limit: toleranceZone },
+  {
+    iso: "5011 / 5012",
+    name: { en: "Undercut, continuous or intermittent", de: "Einbrandkerbe, durchlaufend oder nicht durchlaufend" },
+    limit: {
+      en: "Clearly visible, deeper undercuts that cast a shadow",
+      de: "Deutlich sichtbare, tiefere Kerben mit Schattenwurf",
+    },
+  },
+  { iso: "506", name: { en: "Overlap", de: "Schweißgutüberlauf" }, limit: toleranceZone },
+  { iso: "510", name: { en: "Burn-through", de: "Durchbrand" }, limit: maxOneMm },
+  {
+    iso: "512",
+    name: { en: "Excessive asymmetry of fillet weld", de: "Übermäßige Ungleichschenkligkeit bei Kehlnähten" },
+    limit: toleranceZone,
+  },
+  {
+    iso: "5213 / 5214",
+    name: { en: "Fillet weld throat too small or too large", de: "Kehlnahtdicke zu klein oder zu groß" },
+    limit: toleranceZone,
+  },
+  { iso: "601", name: { en: "Stray arc", de: "Zündstelle" } },
+  { iso: "602", name: { en: "Spatter", de: "Schweißspritzer" }, limit: maxOneMm },
+  { name: { en: "Missing weld", de: "Fehlende Naht" } },
+  { name: { en: "Weld interruption", de: "Nahtunterbrechung" }, limit: toleranceZone },
+  { name: { en: "Weld length", de: "Nahtlänge" } },
+  {
+    name: { en: "Weld position and contour (tolerance zone)", de: "Nahtlage und Nahtkontur (Toleranzzone)" },
+    limit: {
+      en: "Detected weld contour must stay between the inner and outer tolerance boundary",
+      de: "Erkannte Nahtkontur muss zwischen innerer und äußerer Toleranzgrenze liegen",
+    },
+  },
+  { name: { en: "Weld offset from the component", de: "Naht nicht symmetrisch zum Bauteil (Versatz)" } },
+]
+
+export const notCovered: Record<Locale, string[]> = {
+  en: [
+    "Internal irregularities such as internal cracks, pores, inclusions, lack of fusion inside the weld and insufficient penetration",
+    "Excess weld metal and incorrect weld toe (ISO 6520-1: 502, 503, 505)",
+    "Root-side irregularities such as excessive penetration, root concavity and root porosity (504, 515, 516)",
+    "Sagging and incompletely filled groove (509, 511)",
+    "Linear misalignment and incorrect root gap in fillet welds (507, 617)",
+  ],
+  de: [
+    "Innere Unregelmäßigkeiten wie innere Risse, Poren, Einschlüsse, Bindefehler im Nahtinneren und ungenügende Durchschweißung",
+    "Nahtüberhöhung und schroffer Nahtübergang (ISO 6520-1: 502, 503, 505)",
+    "Wurzelseitige Unregelmäßigkeiten wie Wurzelüberhöhung, Wurzelrückfall und Wurzelporosität (504, 515, 516)",
+    "Verlaufenes Schweißgut und Decklagenunterwölbung (509, 511)",
+    "Kantenversatz und schlechte Passung bei Kehlnähten (507, 617)",
+  ],
+}
+
+export const scopeCopy: Record<
+  Locale,
+  {
+    title: string
+    intro: string
+    colIso: string
+    colName: string
+    colLimit: string
+    noIso: string
+    assumptionsTitle: string
+    assumptions: string[]
+    notCoveredTitle: string
+    notCoveredIntro: string
+  }
+> = {
+  en: {
+    title: "Inspection scope according to DIN EN ISO 5817",
+    intro:
+      "The Weld Inspector evaluates the visible weld surface. The table shows which irregularities according to ISO 6520-1 are detected automatically and which limit values we assume for quality levels C and D of DIN EN ISO 5817 (ISO 10042 for aluminium). Limit values are adapted to your weld specification in the project.",
+    colIso: "ISO 6520-1",
+    colName: "Irregularity",
+    colLimit: "Assumed limit value (quality levels C, D)",
+    noIso: "additional",
+    assumptionsTitle: "Requirements for the image acquisition",
+    assumptions: [
+      "Viewing angle for butt welds: 90° ± 15°",
+      "Viewing angle for fillet welds: 45° ± 15°",
+      "Spatial resolution of at least 20 pixels per millimetre",
+    ],
+    notCoveredTitle: "What a camera-based surface inspection does not cover",
+    notCoveredIntro:
+      "A camera sees the surface of the weld. The following irregularities need other methods such as macro sections, ultrasonic or X-ray testing:",
+  },
+  de: {
+    title: "Prüfumfang nach DIN EN ISO 5817",
+    intro:
+      "Der Weld Inspector bewertet die sichtbare Nahtoberfläche. Die Tabelle zeigt, welche Unregelmäßigkeiten nach ISO 6520-1 automatisch erkannt werden und welche Grenzwerte wir für die Bewertungsgruppen C und D der DIN EN ISO 5817 (ISO 10042 bei Aluminium) annehmen. Im Projekt passen wir die Grenzwerte an Ihre Schweißnahtspezifikation an.",
+    colIso: "ISO 6520-1",
+    colName: "Unregelmäßigkeit",
+    colLimit: "Angenommener Grenzwert (Bewertungsgruppen C, D)",
+    noIso: "zusätzlich",
+    assumptionsTitle: "Voraussetzungen für die Bildaufnahme",
+    assumptions: [
+      "Blickwinkel bei Stumpfnähten: 90° ± 15°",
+      "Blickwinkel bei Kehlnähten: 45° ± 15°",
+      "Ortsauflösung von mindestens 20 Pixel pro Millimeter",
+    ],
+    notCoveredTitle: "Was eine kamerabasierte Oberflächenprüfung nicht abdeckt",
+    notCoveredIntro:
+      "Eine Kamera sieht die Oberfläche der Naht. Für die folgenden Unregelmäßigkeiten braucht es andere Verfahren wie Schliffbild, Ultraschall- oder Röntgenprüfung:",
+  },
+}

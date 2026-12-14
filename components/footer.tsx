@@ -4,6 +4,7 @@ import Link from "next/link"
 import Image from "next/image"
 import { Linkedin, Twitter, Youtube, Mail, Phone, MapPin } from "lucide-react"
 import { usePathname } from "next/navigation"
+import { useCaseBases, useCasePath } from "@/lib/use-cases/routes"
 
 export default function Footer() {
   // Client component to get the pathname
@@ -14,6 +15,7 @@ export default function Footer() {
 function FooterContent() {
   const pathname = usePathname()
   const isGerman = pathname.startsWith("/de")
+  const locale = isGerman ? "de" : "en"
 
   // Helper function to get the correct path based on language
   const getLocalizedPath = (path: string) => {
@@ -23,7 +25,7 @@ function FooterContent() {
   return (
     <footer className="bg-black text-white">
       <div className="container px-4 py-16 sm:px-6 lg:px-8">
-        <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-4">
+        <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-5">
           {/* Company Info */}
           <div>
             <Link href={isGerman ? "/de" : "/"} className="inline-block">
@@ -85,6 +87,24 @@ function FooterContent() {
                   {isGerman ? "Weld Inspector" : "Weld Inspector"}
                 </Link>
               </li>
+            </ul>
+          </div>
+
+          {/* Use Cases */}
+          <div>
+            <h3 className="mb-4 text-lg font-semibold">
+              <Link href={getLocalizedPath("/use-cases")} className="hover:text-primary">
+                {isGerman ? "Anwendungsfälle" : "Use Cases"}
+              </Link>
+            </h3>
+            <ul className="space-y-2">
+              {useCaseBases.map((base) => (
+                <li key={base.id}>
+                  <Link href={useCasePath(base, locale)} className="text-gray-400 hover:text-white">
+                    {base.navLabels[locale]}
+                  </Link>
+                </li>
+              ))}
             </ul>
           </div>
 

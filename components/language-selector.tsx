@@ -4,6 +4,7 @@ import { useState } from "react"
 import Link from "next/link"
 import { usePathname } from "next/navigation"
 import { ChevronDown, Globe } from "lucide-react"
+import { translateUseCasePath } from "@/lib/use-cases/routes"
 
 export default function LanguageSelector() {
   const [isOpen, setIsOpen] = useState(false)
@@ -19,6 +20,9 @@ export default function LanguageSelector() {
   if (pathname === "/" && !isGerman) {
     targetPath = "/de"
   }
+
+  // Use case pages have translated slugs
+  targetPath = translateUseCasePath(pathname) ?? targetPath
 
   return (
     <div className="relative">

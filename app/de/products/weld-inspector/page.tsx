@@ -29,6 +29,7 @@ import {
 } from "lucide-react"
 import { useState } from "react"
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion"
+import { UseCaseLinks } from "@/components/use-case-links"
 
 const integrationOptions = [
   {
@@ -1187,6 +1188,8 @@ export default function WeldSeamScannerPage() {
           </div>
         </div>
       </section>
+
+      <UseCaseLinks locale="de" product="weld-inspector" />
 
       {/* CTA Section */}
       <section className="bg-gray-900 py-20">

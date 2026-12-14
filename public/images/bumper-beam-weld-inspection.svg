@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="t">
+  <title id="t">Schematic: static cameras inspect the weld seams of a bumper beam with crash boxes</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#111827"/>
+      <stop offset="1" stop-color="#030712"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e5e7eb"/>
+      <stop offset="1" stop-color="#9ca3af"/>
+    </linearGradient>
+    <linearGradient id="steelDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9ca3af"/>
+      <stop offset="1" stop-color="#6b7280"/>
+    </linearGradient>
+    <linearGradient id="cone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.02"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <g stroke="#1f2937" stroke-width="1">
+    <path d="M0 780H1600M0 830H1600M200 740L80 900M500 740L440 900M800 740V900M1100 740L1160 900M1400 740L1520 900M0 740H1600"/>
+  </g>
+
+  <!-- camera rail -->
+  <rect x="180" y="110" width="1240" height="14" rx="4" fill="#374151"/>
+  <!-- view cones -->
+  <path d="M330 200L170 560H520Z" fill="url(#cone)"/>
+  <path d="M800 200L600 500H1000Z" fill="url(#cone)"/>
+  <path d="M1270 200L1080 560H1430Z" fill="url(#cone)"/>
+  <!-- cameras -->
+  <g id="cam">
+    <rect x="322" y="124" width="16" height="26" fill="#4b5563"/>
+    <rect x="290" y="148" width="80" height="46" rx="6" fill="#d1d5db"/>
+    <rect x="314" y="194" width="32" height="16" rx="3" fill="#6b7280"/>
+    <circle cx="358" cy="160" r="4" fill="#cc0000"/>
+  </g>
+  <use href="#cam" x="470"/>
+  <use href="#cam" x="940"/>
+
+  <!-- crash boxes with mounting plates (behind beam) -->
+  <g>
+    <path d="M300 520L420 520L420 640L300 640Z" fill="url(#steelDark)"/>
+    <path d="M300 520L330 500L450 500L420 520Z" fill="#d1d5db"/>
+    <path d="M420 520L450 500L450 620L420 640Z" fill="#6b7280"/>
+    <rect x="270" y="636" width="200" height="16" rx="2" fill="#9ca3af"/>
+    <path d="M1180 520L1300 520L1300 640L1180 640Z" fill="url(#steelDark)"/>
+    <path d="M1180 520L1210 500L1330 500L1300 520Z" fill="#d1d5db"/>
+    <path d="M1300 520L1330 500L1330 620L1300 640Z" fill="#6b7280"/>
+    <rect x="1150" y="636" width="200" height="16" rx="2" fill="#9ca3af"/>
+  </g>
+
+  <!-- bumper beam: curved hollow profile -->
+  <path d="M150 520Q800 380 1450 520L1450 450Q800 310 150 450Z" fill="url(#steel)"/>
+  <path d="M150 450Q800 310 1450 450L1470 436Q800 296 130 436Z" fill="#f3f4f6"/>
+  <path d="M150 485Q800 345 1450 485" fill="none" stroke="#6b7280" stroke-width="3" opacity="0.6"/>
+
+  <!-- weld seams: OK -->
+  <g fill="none" stroke-linecap="round" stroke-width="9" stroke="#22c55e">
+    <path d="M302 497L418 478"/>
+    <path d="M300 530V630"/>
+    <path d="M420 640H300"/>
+    <path d="M1182 478L1298 497"/>
+    <path d="M1180 640H1300"/>
+    <path d="M700 396L900 396"/>
+  </g>
+  <!-- weld seam: NOK -->
+  <path d="M1300 530V630" fill="none" stroke="#ef4444" stroke-width="9" stroke-linecap="round" stroke-dasharray="26 16"/>
+  <circle cx="1300" cy="580" r="54" fill="none" stroke="#ef4444" stroke-width="3"/>
+  <path d="M1340 545L1400 500" stroke="#ef4444" stroke-width="3"/>
+  <g font-family="Inter,Arial,Helvetica,sans-serif" font-weight="700">
+    <rect x="1400" y="466" width="84" height="44" rx="6" fill="#ef4444"/>
+    <text x="1442" y="497" font-size="24" fill="#fff" text-anchor="middle">NOK</text>
+    <rect x="560" y="330" width="64" height="44" rx="6" fill="#22c55e"/>
+    <text x="592" y="361" font-size="24" fill="#052e16" text-anchor="middle">OK</text>
+    <path d="M624 366L700 394" stroke="#22c55e" stroke-width="3"/>
+  </g>
+</svg>

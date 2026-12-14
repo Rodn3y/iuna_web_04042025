@@ -21,6 +21,7 @@ import {
 import { Button } from "@/components/ui/button"
 import Link from "next/link"
 import { useState } from "react"
+import { UseCaseLinks } from "@/components/use-case-links"
 
 const integrationOptions = [
   {
@@ -795,6 +796,8 @@ export default function AssemblyInspectorPage() {
           </div>
         </div>
       </section>
+
+      <UseCaseLinks locale="de" product="assembly-inspector" />
 
       {/* CTA Section */}
       <section className="bg-primary py-16">

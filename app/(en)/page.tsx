@@ -4,6 +4,7 @@ import { ArrowRight } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import LogoCarousel from "@/components/logo-carousel"
 import { pageMetadata } from "@/lib/seo"
+import { UseCaseLinks } from "@/components/use-case-links"
 
 export const metadata = pageMetadata({
   path: "/",
@@ -286,6 +287,8 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <UseCaseLinks locale="en" />
 
       {/* CTA Section */}
       <section className="bg-primary py-16">

@@ -1,6 +1,6 @@
 "use client"
 
-import { ClipboardList, Download, Mail } from "lucide-react"
+import { ClipboardList, Download, FileText, Mail } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import type { Locale } from "@/lib/seo"
 
@@ -91,14 +91,24 @@ export function BudgetQuote({ locale, page, tone = "light", className = "" }: Bu
   )
 }
 
-/** Hero button that jumps to the budget quote block on the same page. */
-export function BudgetQuoteHeroButton({ locale }: { locale: Locale }) {
+const heroCapabilityLabel = { en: "Get the capability document", de: "Capability-Dokument anfordern" }
+
+/** Hero buttons that jump to the capability document form and the budget quote block on the same page. */
+export function BudgetQuoteHeroButtons({ locale }: { locale: Locale }) {
   return (
-    <Button size="lg" className="mt-8 bg-primary hover:bg-primary/90" asChild>
-      <a href="#budget-quote">
-        <ClipboardList className="mr-2 h-5 w-5" />
-        {heroLabel[locale]}
-      </a>
-    </Button>
+    <div className="mt-8 flex flex-wrap gap-4">
+      <Button size="lg" className="bg-primary hover:bg-primary/90" asChild>
+        <a href="#budget-quote">
+          <ClipboardList className="mr-2 h-5 w-5" />
+          {heroLabel[locale]}
+        </a>
+      </Button>
+      <Button size="lg" variant="outline" className="border-white bg-transparent text-white hover:bg-white hover:text-gray-900" asChild>
+        <a href="#capability-document">
+          <FileText className="mr-2 h-5 w-5" />
+          {heroCapabilityLabel[locale]}
+        </a>
+      </Button>
+    </div>
   )
 }

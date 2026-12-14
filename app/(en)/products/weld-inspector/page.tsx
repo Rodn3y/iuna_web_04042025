@@ -3,7 +3,8 @@
 import Image from "next/image"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
-import { BudgetQuote, BudgetQuoteHeroButton } from "@/components/budget-quote"
+import { BudgetQuoteHeroButtons } from "@/components/budget-quote"
+import { CapabilityRequest } from "@/components/capability-request"
 import {
   Check,
   ChevronLeft,
@@ -88,14 +89,7 @@ export default function WeldSeamScannerPage() {
             Complete solution combining industrial imaging hardware and AI software to automate manual visual
             inspection.
           </h2>
-          <BudgetQuoteHeroButton locale="en" />
-        </div>
-      </section>
-
-      {/* Budget quote questionnaire */}
-      <section className="bg-gray-50 pt-16">
-        <div className="container px-4 sm:px-6 lg:px-8">
-          <BudgetQuote locale="en" page="Weld Inspector" />
+          <BudgetQuoteHeroButtons locale="en" />
         </div>
       </section>
 
@@ -374,6 +368,9 @@ export default function WeldSeamScannerPage() {
           </p>
         </div>
       </section>
+
+      {/* Capability document and budget quote */}
+      <CapabilityRequest locale="en" page="Weld Inspector" variant="weld" />
 
       <section className="bg-gray-50 py-20">
         <div className="container px-4 sm:px-6 lg:px-8">

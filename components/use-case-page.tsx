@@ -55,6 +55,7 @@ function WeldScope({ locale }: { locale: Locale }) {
             </tbody>
           </table>
         </div>
+        <p className="mt-4 max-w-4xl text-sm text-gray-600">{copy.toleranceNote}</p>
         <div className="mt-10 grid gap-10 md:grid-cols-2">
           <div>
             <h3 className="text-xl font-semibold text-gray-900">{copy.assumptionsTitle}</h3>

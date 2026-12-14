@@ -15,8 +15,8 @@ interface ScopeItem {
 }
 
 const toleranceZone: Record<Locale, string> = {
-  en: "Depends on the tolerance zone",
-  de: "Abhängig von der Toleranzzone",
+  en: "Tolerance zone set per weld, from approx. ± 0.5 mm",
+  de: "Toleranzzone je Naht einstellbar, ab ca. ± 0,5 mm",
 }
 const maxOneMm: Record<Locale, string> = { en: "d ≤ 1 mm", de: "d ≤ 1 mm" }
 const crackLimit: Record<Locale, string> = {
@@ -83,8 +83,8 @@ export const coveredIrregularities: ScopeItem[] = [
   {
     name: { en: "Weld position and contour (tolerance zone)", de: "Nahtlage und Nahtkontur (Toleranzzone)" },
     limit: {
-      en: "Detected weld contour must stay between the inner and outer tolerance boundary",
-      de: "Erkannte Nahtkontur muss zwischen innerer und äußerer Toleranzgrenze liegen",
+      en: "Weld contour must stay inside the tolerance zone; zone width from approx. ± 0.5 mm",
+      de: "Nahtkontur muss innerhalb der Toleranzzone liegen; Zonenbreite ab ca. ± 0,5 mm",
     },
   },
   {
@@ -121,6 +121,7 @@ export const scopeCopy: Record<
     colChecked: string
     yes: string
     noIso: string
+    toleranceNote: string
     assumptionsTitle: string
     assumptionsNote: string
     assumptions: string[]
@@ -138,6 +139,8 @@ export const scopeCopy: Record<
     colChecked: "Inspected automatically",
     yes: "Yes",
     noIso: "Additional check (not in ISO)",
+    toleranceNote:
+      "Tolerance zone: for every weld, an inner and an outer boundary are defined around the nominal contour. The system checks whether the detected weld contour stays between them. The width of the zone is set per weld according to your specification. The stated minimum of approx. ± 0.5 mm applies at a resolution of 20 pixels per millimetre.",
     assumptionsTitle: "Ideal conditions for the image acquisition",
     assumptionsNote:
       "These are ideal conditions. Seams that do not meet them can still be checked for presence, but small defects may be poorly visible or not visible there and may go undetected.",
@@ -160,6 +163,8 @@ export const scopeCopy: Record<
     colChecked: "Automatisch geprüft",
     yes: "Ja",
     noIso: "Zusatzprüfung (nicht in ISO)",
+    toleranceNote:
+      "Toleranzzone: Für jede Naht werden eine innere und eine äußere Grenze um die Sollkontur festgelegt. Das System prüft, ob die erkannte Nahtkontur dazwischen liegt. Die Breite der Zone wird je Naht nach Ihrer Spezifikation eingestellt. Der genannte Mindestwert von ca. ± 0,5 mm gilt bei einer Auflösung von 20 Pixel pro Millimeter.",
     assumptionsTitle: "Idealbedingungen für die Bildaufnahme",
     assumptionsNote:
       "Das sind die Idealbedingungen. Nähte, die sie nicht erfüllen, prüfen wir trotzdem auf Anwesenheit. Kleine Fehler können dort aber schlecht oder gar nicht sichtbar sein und unerkannt bleiben.",

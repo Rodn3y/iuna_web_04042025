@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server"
 import { SITE_URL } from "@/lib/site"
+import { useCaseBases, useCasePath } from "@/lib/use-cases/routes"
 
 export const dynamic = "force-static"
 
@@ -23,7 +24,7 @@ const bilingualPaths = [
 
 // Google ignores <lastmod> when it changes on every crawl, so use the date of the
 // last real content change instead of the current date.
-const LAST_MODIFIED = "2026-09-15"
+const LAST_MODIFIED = "2026-12-14"
 
 interface Entry {
   loc: string
@@ -36,6 +37,19 @@ function buildEntries(): Entry[] {
   for (const path of bilingualPaths) {
     const enUrl = `${BASE_URL}${path === "/" ? "" : path}`
     const deUrl = `${BASE_URL}/de${path === "/" ? "" : path}`
+    const alternates = [
+      { hreflang: "en", href: enUrl },
+      { hreflang: "de", href: deUrl },
+      { hreflang: "x-default", href: enUrl },
+    ]
+    entries.push({ loc: enUrl, alternates })
+    entries.push({ loc: deUrl, alternates })
+  }
+
+  // Use case pages have translated slugs, so both URLs are listed explicitly.
+  for (const base of useCaseBases) {
+    const enUrl = `${BASE_URL}${useCasePath(base, "en")}`
+    const deUrl = `${BASE_URL}${useCasePath(base, "de")}`
     const alternates = [
       { hreflang: "en", href: enUrl },
       { hreflang: "de", href: deUrl },

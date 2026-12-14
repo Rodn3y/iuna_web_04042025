@@ -7,6 +7,7 @@ import { Menu, X, ChevronDown, Globe } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { usePathname } from "next/navigation"
 import LanguageSelector from "./language-selector"
+import { translateUseCasePath, useCaseBases, useCasePath } from "@/lib/use-cases/routes"
 
 export default function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
@@ -14,6 +15,7 @@ export default function Navbar() {
 
   // Check if we're on a German page
   const isGerman = pathname.startsWith("/de")
+  const locale = isGerman ? "de" : "en"
 
   // Helper function to get the correct path based on language
   const getLocalizedPath = (path: string) => {
@@ -52,9 +54,33 @@ export default function Navbar() {
             </div>
           </div>
 
-          <Link href={getLocalizedPath("/use-cases")} className={`text-lg font-medium text-white hover:text-primary`}>
-            {isGerman ? "Anwendungsfälle" : "Use Cases"}
-          </Link>
+          <div className="group relative">
+            <Link
+              href={getLocalizedPath("/use-cases")}
+              className={`flex items-center text-lg font-medium text-white hover:text-primary`}
+            >
+              {isGerman ? "Anwendungsfälle" : "Use Cases"} <ChevronDown className="ml-1 h-4 w-4" />
+            </Link>
+            {/* Invisible area to maintain hover state */}
+            <div className="absolute left-0 top-full h-2 w-full"></div>
+            <div className="absolute left-0 top-[calc(100%+8px)] z-50 w-64 rounded-md bg-white p-2 shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus-within:opacity-100 group-focus-within:visible transition-all duration-150">
+              {useCaseBases.map((base) => (
+                <Link
+                  key={base.id}
+                  href={useCasePath(base, locale)}
+                  className="block rounded-md px-3 py-2 text-sm font-medium text-gray-700 hover:bg-gray-100"
+                >
+                  {base.navLabels[locale]}
+                </Link>
+              ))}
+              <Link
+                href={getLocalizedPath("/use-cases")}
+                className="mt-1 block rounded-md border-t border-gray-100 px-3 py-2 text-sm font-semibold text-primary hover:bg-gray-100"
+              >
+                {isGerman ? "Alle Anwendungsfälle" : "All use cases"}
+              </Link>
+            </div>
+          </div>
 
           <Link href={getLocalizedPath("/company")} className={`text-lg font-medium text-white hover:text-primary`}>
             {isGerman ? "Unternehmen" : "Company"}
@@ -87,7 +113,7 @@ export default function Navbar() {
       {/* Mobile Navigation */}
       {isMenuOpen && (
         <div className="container lg:hidden">
-          <div className="divide-y divide-gray-700 rounded-b-lg bg-black px-4 py-2 shadow-lg">
+          <div className="max-h-[calc(100dvh-6rem)] divide-y divide-gray-700 overflow-y-auto rounded-b-lg bg-black px-4 py-2 shadow-lg">
             <div className="py-3">
               <div className="mb-2 px-3 text-xs font-semibold uppercase tracking-wider text-gray-400">
                 {isGerman ? "Produkte" : "Products"}
@@ -116,6 +142,16 @@ export default function Navbar() {
               >
                 {isGerman ? "Anwendungsfälle" : "Use Cases"}
               </Link>
+              {useCaseBases.map((base) => (
+                <Link
+                  key={base.id}
+                  href={useCasePath(base, locale)}
+                  className="block rounded-md py-1.5 pl-6 pr-3 text-sm font-medium text-gray-300 hover:bg-gray-800"
+                  onClick={() => setIsMenuOpen(false)}
+                >
+                  {base.navLabels[locale]}
+                </Link>
+              ))}
               <Link
                 href={getLocalizedPath("/news")}
                 className="block rounded-md px-3 py-2 text-base font-medium text-white hover:bg-gray-800"
@@ -146,7 +182,10 @@ export default function Navbar() {
               {/* Language Selector in Mobile Menu */}
               <div className="block rounded-md px-3 py-2 text-base font-medium text-white">
                 <Link
-                  href={isGerman ? pathname.replace(/^\/de/, "") || "/" : `/de${pathname}`}
+                  href={
+                    translateUseCasePath(pathname) ??
+                    (isGerman ? pathname.replace(/^\/de/, "") || "/" : `/de${pathname === "/" ? "" : pathname}`)
+                  }
                   className="flex items-center gap-2"
                   onClick={() => setIsMenuOpen(false)}
                 >

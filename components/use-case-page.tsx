@@ -226,6 +226,12 @@ export function UseCasePage({ useCase, locale }: { useCase: UseCase; locale: Loc
                       </div>
                       <figcaption className="mt-3 text-sm text-gray-500">
                         {useCase.galleryAlts[index] ?? useCase.heroAlt}
+                        {useCase.galleryCredits?.[index] && (
+                          <span className="italic text-gray-400">
+                            {" "}
+                            ({ui.imageCredit}: {useCase.galleryCredits[index]})
+                          </span>
+                        )}
                       </figcaption>
                     </figure>
                   ))}

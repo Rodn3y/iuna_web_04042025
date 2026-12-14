@@ -2,6 +2,7 @@ import Image from "next/image"
 import Link from "next/link"
 import { ArrowRight, Check, ChevronRight, X } from "lucide-react"
 import { Button } from "@/components/ui/button"
+import { CapabilityRequest } from "@/components/capability-request"
 import { JsonLd } from "@/components/json-ld"
 import { YouTubeLite } from "@/components/youtube-lite"
 import type { Locale } from "@/lib/seo"
@@ -270,6 +271,12 @@ export function UseCasePage({ useCase, locale }: { useCase: UseCase; locale: Loc
           </div>
         </section>
       )}
+
+      <CapabilityRequest
+        locale={locale}
+        page={useCase.cardTitle}
+        variant={useCase.product === "weld-inspector" ? "weld" : "assembly"}
+      />
 
       {/* FAQ */}
       <section className={`${useCase.product === "weld-inspector" ? "bg-white" : "bg-gray-50"} py-20`}>

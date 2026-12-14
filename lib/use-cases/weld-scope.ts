@@ -10,7 +10,8 @@ interface ScopeItem {
   /** Reference number according to ISO 6520-1, if the irregularity is part of the standard. */
   iso?: string
   name: Record<Locale, string>
-  limit?: Record<Locale, string>
+  /** What is checked or which limit applies. Never empty, so no row reads as "not inspected". */
+  limit: Record<Locale, string>
 }
 
 const toleranceZone: Record<Locale, string> = {
@@ -18,17 +19,18 @@ const toleranceZone: Record<Locale, string> = {
   de: "Abhängig von der Toleranzzone",
 }
 const maxOneMm: Record<Locale, string> = { en: "d ≤ 1 mm", de: "d ≤ 1 mm" }
+const crackLimit: Record<Locale, string> = {
+  en: "Only cracks with a fracture area of ≤ 1 mm² permitted",
+  de: "Nur Risse mit einer Bruchfläche ≤ 1 mm² zulässig",
+}
 
 export const coveredIrregularities: ScopeItem[] = [
   {
     iso: "100",
     name: { en: "Crack", de: "Riss" },
-    limit: {
-      en: "Only cracks with a fracture area of ≤ 1 mm² permitted",
-      de: "Nur Risse mit einer Bruchfläche ≤ 1 mm² zulässig",
-    },
+    limit: crackLimit,
   },
-  { iso: "104", name: { en: "End crater crack", de: "Endkraterriss" } },
+  { iso: "104", name: { en: "End crater crack", de: "Endkraterriss" }, limit: crackLimit },
   {
     iso: "2017",
     name: { en: "Surface pore", de: "Oberflächenpore" },
@@ -63,11 +65,21 @@ export const coveredIrregularities: ScopeItem[] = [
     name: { en: "Fillet weld throat too small or too large", de: "Kehlnahtdicke zu klein oder zu groß" },
     limit: toleranceZone,
   },
-  { iso: "601", name: { en: "Stray arc", de: "Zündstelle" } },
+  {
+    iso: "601",
+    name: { en: "Stray arc", de: "Zündstelle" },
+    limit: { en: "Detected; acceptance per weld specification", de: "Wird erkannt; Zulässigkeit nach Schweißnahtspezifikation" },
+  },
   { iso: "602", name: { en: "Spatter", de: "Schweißspritzer" }, limit: maxOneMm },
-  { name: { en: "Missing weld", de: "Fehlende Naht" } },
+  {
+    name: { en: "Missing weld", de: "Fehlende Naht" },
+    limit: { en: "Every specified weld must be present", de: "Jede vorgegebene Naht muss vorhanden sein" },
+  },
   { name: { en: "Weld interruption", de: "Nahtunterbrechung" }, limit: toleranceZone },
-  { name: { en: "Weld length", de: "Nahtlänge" } },
+  {
+    name: { en: "Weld length", de: "Nahtlänge" },
+    limit: { en: "Measured against the specified length and tolerance", de: "Messung gegen Solllänge und Toleranz" },
+  },
   {
     name: { en: "Weld position and contour (tolerance zone)", de: "Nahtlage und Nahtkontur (Toleranzzone)" },
     limit: {
@@ -75,7 +87,10 @@ export const coveredIrregularities: ScopeItem[] = [
       de: "Erkannte Nahtkontur muss zwischen innerer und äußerer Toleranzgrenze liegen",
     },
   },
-  { name: { en: "Weld offset from the component", de: "Naht nicht symmetrisch zum Bauteil (Versatz)" } },
+  {
+    name: { en: "Weld offset from the component", de: "Naht nicht symmetrisch zum Bauteil (Versatz)" },
+    limit: toleranceZone,
+  },
 ]
 
 export const notCovered: Record<Locale, string[]> = {
@@ -103,6 +118,8 @@ export const scopeCopy: Record<
     colIso: string
     colName: string
     colLimit: string
+    colChecked: string
+    yes: string
     noIso: string
     assumptionsTitle: string
     assumptions: string[]
@@ -113,11 +130,13 @@ export const scopeCopy: Record<
   en: {
     title: "Inspection scope according to DIN EN ISO 5817",
     intro:
-      "The Weld Inspector evaluates the visible weld surface. The table shows which irregularities according to ISO 6520-1 are detected automatically and which limit values we assume for quality levels C and D of DIN EN ISO 5817 (ISO 10042 for aluminium). Limit values are adapted to your weld specification in the project.",
-    colIso: "ISO 6520-1",
+      "The Weld Inspector evaluates the visible weld surface. All irregularities in the table are inspected automatically. It lists their order numbers according to ISO 6520-1 and the limit values we assume for quality levels C and D of DIN EN ISO 5817 (ISO 10042 for aluminium). Limit values are adapted to your weld specification in the project.",
+    colIso: "ISO 6520-1 order no.",
     colName: "Irregularity",
     colLimit: "Assumed limit value (quality levels C, D)",
-    noIso: "additional",
+    colChecked: "Inspected automatically",
+    yes: "Yes",
+    noIso: "Additional check (not in ISO)",
     assumptionsTitle: "Requirements for the image acquisition",
     assumptions: [
       "Viewing angle for butt welds: 90° ± 15°",
@@ -131,11 +150,13 @@ export const scopeCopy: Record<
   de: {
     title: "Prüfumfang nach DIN EN ISO 5817",
     intro:
-      "Der Weld Inspector bewertet die sichtbare Nahtoberfläche. Die Tabelle zeigt, welche Unregelmäßigkeiten nach ISO 6520-1 automatisch erkannt werden und welche Grenzwerte wir für die Bewertungsgruppen C und D der DIN EN ISO 5817 (ISO 10042 bei Aluminium) annehmen. Im Projekt passen wir die Grenzwerte an Ihre Schweißnahtspezifikation an.",
-    colIso: "ISO 6520-1",
+      "Der Weld Inspector bewertet die sichtbare Nahtoberfläche. Alle Unregelmäßigkeiten in der Tabelle werden automatisch geprüft. Sie nennt die Ordnungsnummern nach ISO 6520-1 und die Grenzwerte, die wir für die Bewertungsgruppen C und D der DIN EN ISO 5817 (ISO 10042 bei Aluminium) annehmen. Im Projekt passen wir die Grenzwerte an Ihre Schweißnahtspezifikation an.",
+    colIso: "Ordnungsnr. nach ISO 6520-1",
     colName: "Unregelmäßigkeit",
     colLimit: "Angenommener Grenzwert (Bewertungsgruppen C, D)",
-    noIso: "zusätzlich",
+    colChecked: "Automatisch geprüft",
+    yes: "Ja",
+    noIso: "Zusatzprüfung (nicht in ISO)",
     assumptionsTitle: "Voraussetzungen für die Bildaufnahme",
     assumptions: [
       "Blickwinkel bei Stumpfnähten: 90° ± 15°",

@@ -29,20 +29,27 @@ function WeldScope({ locale }: { locale: Locale }) {
         <h2 className="text-3xl font-bold tracking-tight text-gray-900">{copy.title}</h2>
         <p className="mt-6 max-w-4xl text-lg text-gray-600">{copy.intro}</p>
         <div className="mt-8 overflow-x-auto rounded-lg border border-gray-200">
-          <table className="w-full min-w-[640px] text-left text-sm">
+          <table className="w-full min-w-[760px] text-left text-sm">
             <thead className="bg-gray-900 text-white">
               <tr>
                 <th scope="col" className="px-4 py-3 font-semibold">{copy.colIso}</th>
                 <th scope="col" className="px-4 py-3 font-semibold">{copy.colName}</th>
+                <th scope="col" className="px-4 py-3 font-semibold">{copy.colChecked}</th>
                 <th scope="col" className="px-4 py-3 font-semibold">{copy.colLimit}</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-gray-200">
               {coveredIrregularities.map((item) => (
                 <tr key={item.name.en} className="even:bg-gray-50">
-                  <td className="whitespace-nowrap px-4 py-3 text-gray-500">{item.iso ?? copy.noIso}</td>
+                  <td className="px-4 py-3 text-gray-500">{item.iso ?? copy.noIso}</td>
                   <td className="px-4 py-3 font-medium text-gray-900">{item.name[locale]}</td>
-                  <td className="px-4 py-3 text-gray-600">{item.limit?.[locale] ?? "–"}</td>
+                  <td className="whitespace-nowrap px-4 py-3 text-gray-900">
+                    <span className="inline-flex items-center">
+                      <Check className="mr-1.5 h-4 w-4 text-green-600" />
+                      {copy.yes}
+                    </span>
+                  </td>
+                  <td className="px-4 py-3 text-gray-600">{item.limit[locale]}</td>
                 </tr>
               ))}
             </tbody>

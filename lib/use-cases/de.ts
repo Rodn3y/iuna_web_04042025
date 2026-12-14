@@ -278,7 +278,7 @@ export const useCasesDe: Record<UseCaseId, UseCaseContent> = {
       "In einer Rohkarosserie stecken hunderte Fügestellen, darunter viele MIG- und MAG-Schweißnähte an tragenden Strukturen. Fehler wie Poren, Risse oder Durchbrand bleiben ohne Prüfung oft bis zum Kunden unentdeckt. Der IUNA Weld Inspector automatisiert die Schweißnahtprüfung an der Karosserie über mehrere Stationen hinweg. Er prüft, ob jede Naht vorhanden ist, ob sie die richtige Länge hat und ob Schweißfehler vorliegen.",
     heroAlt: "Schweißnahtprüfung Karosserie: Kamerasystem prüft die Schweißnähte einer Fahrzeugkarosserie im Lichttunnel",
     galleryAlts: [
-      "Prüfstation des IUNA Auto Scanner im Karosseriebau",
+      "IUNA Auto Scanner im Karosseriebau: Bedienoberfläche mit Karosserieansichten vor dem Lichttunnel",
       "Automatische Erkennung einer Schweißnaht durch die IUNA Software",
     ],
     challengeTitle: "Die Herausforderung: Qualität über die ganze Karosserie sichern",

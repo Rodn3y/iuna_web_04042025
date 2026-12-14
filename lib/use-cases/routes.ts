@@ -48,7 +48,7 @@ export const useCaseBases: UseCaseBase[] = [
     product: "weld-inspector",
     slugs: { en: "body-in-white-weld-inspection", de: "schweissnahtpruefung-karosserie" },
     heroImage: "/images/vehicle-body-inspection-audi-light-tunnel.png",
-    gallery: ["/images/auto-scanner-inspection-station.jpeg", "/images/weld-seam-detection.png"],
+    gallery: ["/images/auto-scanner-v3-interface.jpeg", "/images/weld-seam-detection.png"],
     imageCredit: "Audi AG",
     related: ["excavator-cab", "cross-car-beam", "dimensional-measurement"],
   },

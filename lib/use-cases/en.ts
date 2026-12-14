@@ -276,7 +276,7 @@ export const useCasesEn: Record<UseCaseId, UseCaseContent> = {
       "A body in white contains hundreds of joints, including many MIG and MAG weld seams on load-bearing structures. Without inspection, defects such as pores, cracks or burn-through often remain undetected until the vehicle reaches the customer. The IUNA Weld Inspector automates body in white weld inspection across several stations. It checks whether every seam is present, whether it has the correct length and whether there are weld defects.",
     heroAlt: "Body in white weld inspection: camera system inspects the weld seams of a vehicle body in a light tunnel",
     galleryAlts: [
-      "Inspection station of the IUNA Auto Scanner in the body shop",
+      "IUNA Auto Scanner in the body shop: user interface with body views in front of the light tunnel",
       "Automatic detection of a weld seam by the IUNA software",
     ],
     challengeTitle: "The challenge: ensuring quality across the entire body",

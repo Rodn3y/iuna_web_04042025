@@ -1,7 +1,11 @@
 /** Verifies a reCAPTCHA token with Google. Shared by the form API routes. */
 export async function verifyRecaptcha(token: string) {
-  // Use the environment variable for the secret key
-  const secretKey = process.env.RECAPTCHA_SECRET_KEY || "6Lc2tAArAAAAAC6EKo4rH1-dMC6j6NHQhqwz2Qyo"
+  // The secret key is configured in the hosting environment and must never be committed.
+  const secretKey = process.env.RECAPTCHA_SECRET_KEY
+  if (!secretKey) {
+    console.error("RECAPTCHA_SECRET_KEY is not set")
+    return false
+  }
 
   try {
     const response = await fetch("https://www.google.com/recaptcha/api/siteverify", {

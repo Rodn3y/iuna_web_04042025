@@ -4,6 +4,7 @@ import { ArrowRight, Check, ChevronRight, X } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { CapabilityRequest } from "@/components/capability-request"
 import { JsonLd } from "@/components/json-ld"
+import { ToleranceZoneSketch } from "@/components/tolerance-zone-sketch"
 import { YouTubeLite } from "@/components/youtube-lite"
 import type { Locale } from "@/lib/seo"
 import { SITE_URL, absoluteUrl } from "@/lib/site"
@@ -55,7 +56,12 @@ function WeldScope({ locale }: { locale: Locale }) {
             </tbody>
           </table>
         </div>
-        <p className="mt-4 max-w-4xl text-sm text-gray-600">{copy.toleranceNote}</p>
+        <div className="mt-8 grid items-center gap-8 rounded-lg border border-gray-200 bg-gray-50 p-6 lg:grid-cols-5">
+          <div className="lg:col-span-3">
+            <ToleranceZoneSketch locale={locale} />
+          </div>
+          <p className="text-sm text-gray-600 lg:col-span-2">{copy.toleranceNote}</p>
+        </div>
         <div className="mt-10 grid gap-10 md:grid-cols-2">
           <div>
             <h3 className="text-xl font-semibold text-gray-900">{copy.assumptionsTitle}</h3>

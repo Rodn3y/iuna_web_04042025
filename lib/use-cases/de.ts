@@ -201,7 +201,7 @@ export const useCasesDe: Record<UseCaseId, UseCaseContent> = {
   "excavator-cab": {
     cardTitle: "Schweißnahtprüfung an Baggerkabinen",
     cardTeaser:
-      "Rund 600 MAG-Schweißnähte pro Kabine, automatisch geprüft und dokumentiert. Bereits umgesetzt bei einem der größten Hersteller der Welt.",
+      "Rund 600 MAG-Schweißnähte pro Kabine, einzeln vom Roboter angefahren und geprüft. Bereits umgesetzt bei einem der größten Hersteller der Welt.",
     metaTitle: "Schweißnahtprüfung Baggerkabine | IUNA AI",
     metaDescription:
       "Rund 600 MAG-Schweißnähte an Kabinen für Bau- und Landmaschinen automatisch prüfen und dokumentieren, mit Kameras und KI. Jetzt Beratung anfragen.",
@@ -220,15 +220,15 @@ export const useCasesDe: Record<UseCaseId, UseCaseContent> = {
       "Eine Kabine ist groß, räumlich komplex und hat Nähte auf allen Seiten, innen wie außen. Bei rund 600 Nähten pro Kabine ist eine vollständige Sichtprüfung durch Werker kaum durchzuhalten: Sie dauert lange, ermüdet, und einzelne Nähte werden leicht übersehen.",
       "Gleichzeitig sind die Anforderungen hoch. Kabinen müssen Überroll- und Steinschlagprüfungen (ROPS und FOPS) bestehen, und Hersteller wollen nachweisen können, dass jede Naht geprüft wurde.",
     ],
-    solutionTitle: "Die Lösung: Kameras erfassen die ganze Kabine, die KI bewertet jede Naht",
+    solutionTitle: "Die Lösung: Ein Roboter fährt jede Naht an, die KI bewertet sie",
     solution: [
-      "Industriekameras nehmen alle Nähte der Kabine aus definierten Positionen auf. Je nach Bauteil und Taktzeit führt ein Roboter die Kamera um die Kabine, oder fest montierte Kameras erfassen mehrere Bereiche gleichzeitig. Eine Bildaufnahme dauert rund 0,5 Sekunden und kann mehrere Nähte enthalten.",
+      "Bei Kabinen führt ein Roboter die Kamera. Die Taktzeit ist hier meist weniger kritisch als in der Automobilfertigung, deshalb kann der Roboter jede Naht einzeln und aus dem optimalen Blickwinkel anfahren. Das Ergebnis ist eine sehr genaue Prüfung jeder einzelnen Naht, die trotzdem deutlich schneller ist als ein laserbasiertes Prüfsystem. Eine Bildaufnahme dauert rund 0,5 Sekunden.",
       "Die KI erkennt und klassifiziert Fehler wie Poren, Risse, Durchbrand und Spritzer. Regelbasierte Algorithmen prüfen, ob jede Naht vorhanden ist, und messen Länge und Lage in Millimetern. Im Regelbetrieb liegt die Erkennungsgenauigkeit üblicherweise bei über 99 Prozent.",
       "Das Prinzip ist nicht auf Bagger beschränkt. Es gilt genauso für Kabinen von Radladern, Traktoren und anderen Bau- und Landmaschinen sowie für ähnliche große Schweißbaugruppen.",
     ],
     steps: [
       "Die geschweißte Kabine fährt in die Prüfstation und wird positioniert.",
-      "Die Kameras nehmen alle Nähte auf, jede Aufnahme dauert rund 0,5 Sekunden.",
+      "Der Roboter fährt mit der Kamera jede Naht an, jede Aufnahme dauert rund 0,5 Sekunden.",
       "Der IUNA AI Server bewertet jede der rund 600 Nähte als OK oder NG.",
       "Das Ergebnis geht an die SPS und wird pro Kabine gespeichert.",
       "Die 3D-Ansicht zeigt dem Nacharbeiter, welche Nähte betroffen sind und warum.",
@@ -237,7 +237,7 @@ export const useCasesDe: Record<UseCaseId, UseCaseContent> = {
       "100 % Prüfung aller Nähte, auch bei mehreren hundert Nähten pro Bauteil.",
       "Keine übersehenen oder fehlenden Nähte mehr an sicherheitsrelevanten Strukturen.",
       "Lückenlose Dokumentation pro Kabine als Nachweis gegenüber Kunden und Auditoren.",
-      "Nacharbeit gezielt an der betroffenen Naht statt erneuter Komplettprüfung.",
+      "Sehr genaue Prüfung jeder Naht und trotzdem deutlich schneller als laserbasierte Systeme.",
       "Erfahrung aus Kabinenprojekten bei einem der größten Hersteller der Welt.",
     ],
     faq: [
@@ -254,7 +254,7 @@ export const useCasesDe: Record<UseCaseId, UseCaseContent> = {
       {
         question: "Wie lange dauert die Prüfung einer Kabine?",
         answer:
-          "Die Prüfzeit ergibt sich aus der Bewegungszeit des Roboters plus rund 0,5 Sekunden pro Bildaufnahme. Weil eine Aufnahme mehrere Nähte enthalten kann, sind deutlich weniger Aufnahmen als Nähte nötig.",
+          "Die Prüfzeit ergibt sich aus der Bewegungszeit des Roboters plus rund 0,5 Sekunden pro Bildaufnahme. Weil die Taktzeit bei Kabinen meist weniger kritisch ist als in der Automobilfertigung, fahren wir jede Naht sehr genau an und sind dennoch deutlich schneller als ein Lasersystem.",
       },
       {
         question: "Wie viele Teile braucht die KI zum Einlernen?",

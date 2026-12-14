@@ -199,7 +199,7 @@ export const useCasesEn: Record<UseCaseId, UseCaseContent> = {
   "excavator-cab": {
     cardTitle: "Weld Seam Inspection for Excavator Cabs",
     cardTeaser:
-      "Around 600 MAG weld seams per cab, inspected and documented automatically. Already implemented at one of the world's largest manufacturers.",
+      "Around 600 MAG weld seams per cab, each approached by a robot and inspected. Already implemented at one of the world's largest manufacturers.",
     metaTitle: "Excavator Cab Weld Inspection | IUNA AI",
     metaDescription:
       "Automatically inspect and document around 600 MAG weld seams on cabs for construction and agricultural machinery, with cameras and AI. Request a consultation.",
@@ -218,15 +218,15 @@ export const useCasesEn: Record<UseCaseId, UseCaseContent> = {
       "A cab is large, spatially complex and has seams on all sides, inside and outside. With around 600 seams per cab, a complete visual inspection by operators is hard to sustain: it takes long, it is tiring, and individual seams are easily overlooked.",
       "At the same time the requirements are high. Cabs have to pass roll-over and falling-object tests (ROPS and FOPS), and manufacturers want proof that every seam has been inspected.",
     ],
-    solutionTitle: "The solution: cameras cover the whole cab, AI evaluates every seam",
+    solutionTitle: "The solution: a robot approaches every seam, AI evaluates it",
     solution: [
-      "Industrial cameras capture all seams of the cab from defined positions. Depending on the part and the cycle time, a robot guides the camera around the cab, or statically mounted cameras cover several areas at once. One image capture takes around 0.5 seconds and can contain several seams.",
+      "For cabs, a robot guides the camera. Cycle time is usually less critical here than in automotive production, so the robot can approach every seam individually and from the best viewing angle. The result is a very precise inspection of every single seam that is still considerably faster than a laser-based inspection system. One image capture takes around 0.5 seconds.",
       "The AI detects and classifies defects such as pores, cracks, burn-through and spatter. Rule-based algorithms check that every seam is present and measure its length and position in millimetres. In regular operation, detection accuracy is typically above 99 percent.",
       "The principle is not limited to excavators. It applies equally to cabs of wheel loaders, tractors and other construction and agricultural machinery, and to similar large welded assemblies.",
     ],
     steps: [
       "The welded cab enters the inspection station and is positioned.",
-      "The cameras capture all seams, each capture takes around 0.5 seconds.",
+      "The robot moves the camera to every seam, each capture takes around 0.5 seconds.",
       "The IUNA AI server evaluates each of the roughly 600 seams as OK or NG.",
       "The result is sent to the PLC and stored per cab.",
       "The 3D view shows the rework operator which seams are affected and why.",
@@ -235,7 +235,7 @@ export const useCasesEn: Record<UseCaseId, UseCaseContent> = {
       "100% inspection of all seams, even with several hundred seams per part.",
       "No more overlooked or missing seams on safety-relevant structures.",
       "Complete documentation per cab as proof for customers and auditors.",
-      "Targeted rework on the affected seam instead of a full re-inspection.",
+      "Very precise inspection of every seam, yet considerably faster than laser-based systems.",
       "Experience from cab projects at one of the world's largest manufacturers.",
     ],
     faq: [
@@ -252,7 +252,7 @@ export const useCasesEn: Record<UseCaseId, UseCaseContent> = {
       {
         question: "How long does the inspection of a cab take?",
         answer:
-          "The inspection time is the robot's travel time plus around 0.5 seconds per image capture. Because one capture can contain several seams, far fewer captures than seams are needed.",
+          "The inspection time is the robot's travel time plus around 0.5 seconds per image capture. Because cycle time is usually less critical for cabs than in automotive production, we approach every seam very precisely and are still considerably faster than a laser system.",
       },
       {
         question: "How many parts does the AI need for training?",

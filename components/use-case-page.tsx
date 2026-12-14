@@ -263,6 +263,12 @@ export function UseCasePage({ useCase, locale }: { useCase: UseCase; locale: Loc
 
       {useCase.product === "weld-inspector" && <WeldScope locale={locale} />}
 
+      <CapabilityRequest
+        locale={locale}
+        page={useCase.cardTitle}
+        variant={useCase.product === "weld-inspector" ? "weld" : "assembly"}
+      />
+
       {/* Video and gallery */}
       {(useCase.youtubeId || useCase.gallery.length > 0) && (
         <section className={`${useCase.product === "weld-inspector" ? "bg-gray-50" : "bg-white"} py-20`}>
@@ -299,12 +305,6 @@ export function UseCasePage({ useCase, locale }: { useCase: UseCase; locale: Loc
           </div>
         </section>
       )}
-
-      <CapabilityRequest
-        locale={locale}
-        page={useCase.cardTitle}
-        variant={useCase.product === "weld-inspector" ? "weld" : "assembly"}
-      />
 
       {/* FAQ */}
       <section className={`${useCase.product === "weld-inspector" ? "bg-white" : "bg-gray-50"} py-20`}>

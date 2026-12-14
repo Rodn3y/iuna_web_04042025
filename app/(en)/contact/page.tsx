@@ -6,6 +6,7 @@ import { useState, useRef, useEffect } from "react"
 import Image from "next/image"
 import { useRouter } from "next/navigation"
 import { Button } from "@/components/ui/button"
+import { BudgetQuote } from "@/components/budget-quote"
 import { Input } from "@/components/ui/input"
 import { Textarea } from "@/components/ui/textarea"
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
@@ -146,6 +147,7 @@ export default function ContactPage() {
       {/* Contact Form and Calendar Section */}
       <section className="py-16 md:py-24 bg-white" id="contact-form">
         <div className="container px-4 sm:px-6 lg:px-8">
+          <BudgetQuote locale="en" page="Contact" className="mx-auto mb-16 max-w-7xl" />
           <div className="mx-auto grid max-w-7xl gap-16 lg:grid-cols-2">
             {/* Contact Form */}
             <div>

@@ -3,6 +3,7 @@
 import Image from "next/image"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
+import { BudgetQuote, BudgetQuoteHeroButton } from "@/components/budget-quote"
 import {
   Check,
   ChevronLeft,
@@ -68,7 +69,7 @@ export default function WeldSeamScannerPage() {
   return (
     <main className="flex min-h-screen flex-col">
       {/* Hero Section */}
-      <section className="relative h-[60vh] w-full">
+      <section className="relative min-h-[60vh] w-full">
         <div className="absolute inset-0 z-0">
           <Image
             src="/images/automotive-head.jpg"
@@ -78,7 +79,7 @@ export default function WeldSeamScannerPage() {
             priority
           />
         </div>
-        <div className="container relative z-10 flex h-full flex-col items-start justify-center px-4 pt-24 md:pt-0 sm:px-6 lg:px-8">
+        <div className="container relative z-10 flex min-h-[60vh] flex-col items-start justify-center px-4 pb-12 pt-32 sm:px-6 lg:px-8">
           <h1 className="max-w-4xl text-3xl font-bold tracking-tight text-white sm:text-4xl md:text-5xl lg:text-6xl">
             IUNA Weld Inspector: Automated AI Weld Seam Inspection
           </h1>
@@ -87,6 +88,14 @@ export default function WeldSeamScannerPage() {
             Complete solution combining industrial imaging hardware and AI software to automate manual visual
             inspection.
           </h2>
+          <BudgetQuoteHeroButton locale="en" />
+        </div>
+      </section>
+
+      {/* Budget quote questionnaire */}
+      <section className="bg-gray-50 pt-16">
+        <div className="container px-4 sm:px-6 lg:px-8">
+          <BudgetQuote locale="en" page="Weld Inspector" />
         </div>
       </section>
 

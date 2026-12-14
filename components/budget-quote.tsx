@@ -1,11 +1,13 @@
 "use client"
 
-import { ClipboardList, Download, Mail } from "lucide-react"
+import { ClipboardList, Download, Mail, ShieldCheck } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import type { Locale } from "@/lib/seo"
 
 /** Pre-project questionnaire for weld inspection. Only available in English for now. */
 export const QUESTIONNAIRE_PATH = "/documents/IUNA_AI_Weld_Inspection_Questionnaire_EN.pdf"
+/** Mutual NDA template as an editable Word file. Only available in English for now. */
+export const NDA_PATH = "/documents/IUNA_AI_Mutual_NDA_EN.docx"
 
 const copy = {
   en: {
@@ -15,6 +17,9 @@ const copy = {
     fileNote: "PDF, 3 pages",
     sendLead: "Send the completed questionnaire to",
     mailSubject: "Weld inspection questionnaire",
+    ndaLead: "No confidential data is needed for the budget quote. Want an NDA before you share drawings or CAD? Send us yours, or",
+    ndaLink: "download our NDA template",
+    ndaNote: "(Word)",
   },
   de: {
     title: "Budgetangebot anfordern",
@@ -23,16 +28,20 @@ const copy = {
     fileNote: "PDF, 3 Seiten, derzeit nur auf Englisch",
     sendLead: "Den ausgefüllten Fragebogen senden Sie an",
     mailSubject: "Fragebogen Schweißnahtprüfung",
+    ndaLead:
+      "Für das Budgetangebot brauchen wir keine vertraulichen Daten. Sie möchten vor dem Versand von Zeichnungen oder CAD eine NDA? Senden Sie uns Ihre, oder",
+    ndaLink: "laden Sie unsere NDA-Vorlage herunter",
+    ndaNote: "(Word, Englisch)",
   },
 }
 
 const heroLabel = { en: "Request a budget quote", de: "Budgetangebot anfordern" }
 
-function trackDownload(page: string) {
+function trackDownload(page: string, file: "questionnaire" | "nda") {
   if (typeof window !== "undefined" && typeof window.gtag === "function") {
     window.gtag("event", "file_download", {
-      file_name: "IUNA_AI_Weld_Inspection_Questionnaire_EN.pdf",
-      form: "budget_quote_questionnaire",
+      file_name: (file === "nda" ? NDA_PATH : QUESTIONNAIRE_PATH).split("/").pop(),
+      form: file === "nda" ? "nda_template" : "budget_quote_questionnaire",
       page,
     })
   }
@@ -73,11 +82,26 @@ export function BudgetQuote({ locale, page, tone = "light", className = "" }: Bu
                 sales@iuna.ai
               </a>
             </p>
+            <p className={`mt-2 flex items-start text-sm ${dark ? "text-gray-400" : "text-gray-500"}`}>
+              <ShieldCheck className="mr-2 mt-0.5 h-4 w-4 flex-shrink-0" />
+              <span>
+                {t.ndaLead}{" "}
+                <a
+                  href={NDA_PATH}
+                  download
+                  onClick={() => trackDownload(page, "nda")}
+                  className={`font-semibold underline ${dark ? "text-white" : "text-gray-900"} hover:text-primary`}
+                >
+                  {t.ndaLink}
+                </a>{" "}
+                {t.ndaNote}.
+              </span>
+            </p>
           </div>
         </div>
         <div className="flex flex-shrink-0 flex-col items-start gap-2 md:items-end">
           <Button size="lg" asChild>
-            <a href={QUESTIONNAIRE_PATH} download onClick={() => trackDownload(page)}>
+            <a href={QUESTIONNAIRE_PATH} download onClick={() => trackDownload(page, "questionnaire")}>
               <Download className="mr-2 h-5 w-5" />
               {t.download}
             </a>

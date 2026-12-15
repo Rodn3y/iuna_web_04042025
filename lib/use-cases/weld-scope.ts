@@ -20,8 +20,8 @@ const toleranceZone: Record<Locale, string> = {
 }
 const maxOneMm: Record<Locale, string> = { en: "d ≤ 1 mm", de: "d ≤ 1 mm" }
 const crackLimit: Record<Locale, string> = {
-  en: "Only cracks with a fracture area of ≤ 1 mm² permitted",
-  de: "Nur Risse mit einer Bruchfläche ≤ 1 mm² zulässig",
+  en: "Not permitted",
+  de: "Nicht zulässig",
 }
 
 export const coveredIrregularities: ScopeItem[] = [

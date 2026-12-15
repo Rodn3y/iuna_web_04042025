@@ -11,7 +11,7 @@ import { YouTubeLite } from "@/components/youtube-lite"
 import type { Locale } from "@/lib/seo"
 import { SITE_URL, absoluteUrl } from "@/lib/site"
 import { getUseCaseById, type UseCase } from "@/lib/use-cases"
-import { productNames, useCaseUi } from "@/lib/use-cases/ui"
+import { productAnchors, productNames, useCaseUi } from "@/lib/use-cases/ui"
 
 function Paragraphs({ items }: { items: string[] }) {
   return (
@@ -84,7 +84,11 @@ export function UseCasePage({ useCase, locale }: { useCase: UseCase; locale: Loc
           </nav>
           <div className="grid items-center gap-12 lg:grid-cols-2">
             <div>
-              <p className="text-sm font-semibold uppercase tracking-wider text-primary">{productName}</p>
+              <p className="text-sm font-semibold uppercase tracking-wider text-primary">
+                <Link href={productPath} className="hover:underline">
+                  {productName}
+                </Link>
+              </p>
               <h1 className="mt-3 text-4xl font-bold tracking-tight sm:text-5xl">{useCase.h1}</h1>
               <div className="mt-6 h-1 w-32 bg-primary"></div>
               <p className="mt-6 text-lg text-gray-300">{useCase.intro}</p>
@@ -275,7 +279,7 @@ export function UseCasePage({ useCase, locale }: { useCase: UseCase; locale: Loc
               {ui.productLead} <span className="font-semibold text-gray-900">{productName}</span>.
             </p>
             <Link href={productPath} className="inline-flex items-center font-semibold text-primary hover:underline">
-              {ui.productLink}: {productName} <ArrowRight className="ml-2 h-4 w-4" />
+              {productAnchors[locale][useCase.product]} <ArrowRight className="ml-2 h-4 w-4" />
             </Link>
           </div>
           <h2 className="mt-16 text-3xl font-bold tracking-tight text-gray-900">{ui.related}</h2>

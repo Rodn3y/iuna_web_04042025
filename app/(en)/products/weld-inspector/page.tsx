@@ -33,6 +33,7 @@ import {
 import { useState } from "react"
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion"
 import { UseCaseLinks } from "@/components/use-case-links"
+import { ProductFaq } from "@/components/product-faq"
 
 const integrationOptions = [
   {
@@ -83,13 +84,13 @@ export default function WeldSeamScannerPage() {
         </div>
         <div className="container relative z-10 flex min-h-[60vh] flex-col items-start justify-center px-4 pb-12 pt-32 sm:px-6 lg:px-8">
           <h1 className="max-w-4xl text-3xl font-bold tracking-tight text-white sm:text-4xl md:text-5xl lg:text-6xl">
-            IUNA Weld Inspector: Automated AI Weld Seam Inspection
+            Automated Weld Inspection with AI: the IUNA Weld Inspector
           </h1>
           <div className="mt-4 h-1 w-32 bg-primary md:mt-6 md:w-48"></div>
-          <h2 className="mt-4 max-w-2xl text-lg text-gray-200 sm:text-xl md:text-2xl font-normal md:mt-6">
-            Complete solution combining industrial imaging hardware and AI software to automate manual visual
-            inspection.
-          </h2>
+          <p className="mt-4 max-w-2xl text-lg text-gray-200 sm:text-xl md:text-2xl font-normal md:mt-6">
+            A turnkey weld inspection system combining industrial camera, lighting, PLC and AI software. It replaces
+            manual visual weld inspection with automated, objective checks of every weld.
+          </p>
           <BudgetQuoteHeroButtons locale="en" />
         </div>
       </section>
@@ -378,8 +379,9 @@ export default function WeldSeamScannerPage() {
               Intelligent Weld Seam Analysis
             </h2>
             <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-              Our software combines deep learning-based AI models with rule-based algorithms, enabling precise detection
-              of defects and accurate measurement of weld seam dimensions in millimeters.
+              As an automated weld inspection system, our software combines deep learning-based AI models with
+              rule-based algorithms, enabling precise detection of defects and accurate measurement of weld seam
+              dimensions in millimeters.
             </p>
           </div>
 
@@ -1087,8 +1089,7 @@ export default function WeldSeamScannerPage() {
               Our proven implementation process ensures a smooth integration
             </h2>
             <p className="mt-4 text-lg text-gray-600">
-              Our proven implementation process ensures a smooth integration of the IUNA AI Weld Inspector into your
-              production environment:
+              From the first sample part to automated weld inspection in series production, in four steps:
             </p>
           </div>
           <div className="grid gap-8 md:grid-cols-4">
@@ -1124,8 +1125,8 @@ export default function WeldSeamScannerPage() {
               </div>
               <h3 className="text-xl font-bold text-gray-900 mb-4">AI Model Teaching & Configuration</h3>
               <p className="text-gray-600">
-                The first image data is used to teach the AI inspection software. Even a small amount of images is
-                sufficient for this.
+                Our foundation model detects most defects right away, without any training. For customer-specific
+                training we recommend, where possible, about 10 real welds with defects per relevant defect class.
               </p>
             </div>
 
@@ -1145,6 +1146,8 @@ export default function WeldSeamScannerPage() {
         </div>
       </section>
 
+      <ProductFaq locale="en" product="weld-inspector" />
+
       <UseCaseLinks locale="en" product="weld-inspector" />
 
       {/* CTA Section */}
@@ -1152,7 +1155,7 @@ export default function WeldSeamScannerPage() {
         <div className="container px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-3xl text-center">
             <h2 className="text-3xl font-bold tracking-tight text-white">
-              Ready to automate your weld seam inspection?
+              Ready to automate your weld inspection?
             </h2>
             <p className="mt-4 text-lg text-gray-300">
               Contact our team to schedule a personalized demonstration of the IUNA AI Weld Inspector.

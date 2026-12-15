@@ -21,7 +21,6 @@ export const useCaseUi = {
     allUseCases: "All use cases",
     readMore: "Learn more",
     productLead: "This use case is implemented with the",
-    productLink: "View product",
     imageCredit: "Image source",
     ctaText:
       "Send us a few sample images or describe your part. We assess your use case and show you in a demo what the inspection looks like on your component.",
@@ -46,7 +45,6 @@ export const useCaseUi = {
     allUseCases: "Alle Anwendungsfälle",
     readMore: "Mehr erfahren",
     productLead: "Dieser Anwendungsfall wird umgesetzt mit dem",
-    productLink: "Zum Produkt",
     imageCredit: "Bildquelle",
     ctaText:
       "Schicken Sie uns ein paar Beispielbilder oder beschreiben Sie Ihr Bauteil. Wir bewerten Ihren Anwendungsfall und zeigen Ihnen in einer Demo, wie die Prüfung an Ihrem Bauteil aussieht.",
@@ -58,4 +56,16 @@ export const useCaseUi = {
 export const productNames: Record<UseCaseProduct, string> = {
   "weld-inspector": "IUNA AI Weld Inspector",
   "assembly-inspector": "IUNA AI Assembly Inspector",
+}
+
+/** Descriptive anchor texts for the links from the use case pages to the product pages. */
+export const productAnchors: Record<Locale, Record<UseCaseProduct, string>> = {
+  en: {
+    "weld-inspector": "Automated weld inspection system: IUNA AI Weld Inspector",
+    "assembly-inspector": "AI vision system for assembly inspection: IUNA AI Assembly Inspector",
+  },
+  de: {
+    "weld-inspector": "Automatisierte Schweißnahtprüfung: IUNA AI Weld Inspector",
+    "assembly-inspector": "KI-Vision-System für die Montageprüfung: IUNA AI Assembly Inspector",
+  },
 }

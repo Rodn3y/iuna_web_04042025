@@ -39,7 +39,7 @@ export const productFaq: Record<"weld-inspector", Record<Locale, { title: string
         {
           question: "Can we test the system on our own parts first?",
           answer:
-            "Yes. Send us sample parts and we prepare a free demo at our site. An optional, paid feasibility study with about 10 good parts and 10 parts with representative defects is also possible.",
+            "Yes. Send us sample parts and we prepare a free demo at our site. An optional, paid feasibility study is also possible. Its scope depends on your product, volume and requirements.",
         },
         {
           question: "Can the system be integrated into existing production lines?",
@@ -79,7 +79,7 @@ export const productFaq: Record<"weld-inspector", Record<Locale, { title: string
         {
           question: "Können wir das System vorab an unseren eigenen Teilen testen?",
           answer:
-            "Ja. Schicken Sie uns Musterteile, wir bereiten bei uns eine kostenlose Demo vor. Optional ist eine kostenpflichtige Machbarkeitsstudie mit etwa 10 Gutteilen und 10 Teilen mit repräsentativen Fehlern möglich.",
+            "Ja. Schicken Sie uns Musterteile, wir bereiten bei uns eine kostenlose Demo vor. Optional ist eine kostenpflichtige Machbarkeitsstudie möglich. Ihr Umfang hängt von Produkt, Stückzahl und Anforderungen ab.",
         },
         {
           question: "Lässt sich das System in bestehende Anlagen integrieren?",

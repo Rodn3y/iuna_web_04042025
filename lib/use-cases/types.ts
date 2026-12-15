@@ -6,6 +6,7 @@ export type UseCaseId =
   | "bumper-beam"
   | "excavator-cab"
   | "body-in-white"
+  | "spot-weld"
   | "presence-check"
   | "ocr"
   | "dimensional-measurement"

@@ -54,6 +54,15 @@ export const useCaseBases: UseCaseBase[] = [
     related: ["excavator-cab", "cross-car-beam", "dimensional-measurement"],
   },
   {
+    id: "spot-weld",
+    navLabels: { en: "Spot Welding", de: "Punktschweißen" },
+    product: "weld-inspector",
+    slugs: { en: "spot-weld-inspection", de: "schweisspunktpruefung" },
+    heroImage: "/images/spot-weld-inspection.svg",
+    gallery: [],
+    related: ["body-in-white", "seat-structure", "cross-car-beam"],
+  },
+  {
     id: "presence-check",
     navLabels: { en: "Presence Check", de: "Anwesenheitskontrolle" },
     product: "assembly-inspector",

@@ -772,7 +772,7 @@ endobj
 /Annots [ 9 0 R 12 0 R 15 0 R 18 0 R 21 0 R 24 0 R 31 0 R 32 0 R 33 0 R 34 0 R 
   35 0 R 36 0 R 39 0 R 42 0 R 45 0 R 48 0 R 51 0 R 52 0 R 53 0 R 54 0 R 
   55 0 R 56 0 R 57 0 R 58 0 R 59 0 R 60 0 R 61 0 R 62 0 R 63 0 R 64 0 R 
-  65 0 R 68 0 R ] /Contents 214 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 213 0 R /Resources <<
+  65 0 R 68 0 R ] /Contents 218 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 217 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ] /XObject <<
 /FormXob.c2a5d9d19ff35116ef8fe7e4d3b464ae 3 0 R
 >>
@@ -818,7 +818,7 @@ endobj
 >> /DA (/Helv 9 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
   /Ff 0 /MK <<
 /BC [ .788235 .803922 .827451 ] /BG [ .94902 .952941 .960784 ]
->> /MaxLen 100 /P 158 0 R /Rect [ 42 754.8898 259.9459 771.8898 ] /Subtype /Widget 
+>> /MaxLen 100 /P 164 0 R /Rect [ 42 754.8898 259.9459 771.8898 ] /Subtype /Widget 
   /T (t_33) /TU (Largest part: L x W x H \(mm\)) /Type /Annot /V ()
 >>
 endobj
@@ -843,57 +843,122 @@ endobj
 >> /DA (/Helv 9 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
   /Ff 0 /MK <<
 /BC [ .788235 .803922 .827451 ] /BG [ .94902 .952941 .960784 ]
->> /MaxLen 100 /P 158 0 R /Rect [ 269.9459 754.8898 553.2756 771.8898 ] /Subtype /Widget 
+>> /MaxLen 100 /P 164 0 R /Rect [ 269.9459 754.8898 553.2756 771.8898 ] /Subtype /Widget 
   /T (t_34) /TU (Smallest part: L x W x H \(mm\), if several variants) /Type /Annot /V ()
 >>
 endobj
 78 0 obj
-<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 6 0 R >>
+<<
+/AP <<
+/D <<
+/Off 28 0 R /Yes 27 0 R
+>> /N <<
+/Off 26 0 R /Yes 25 0 R
+>> /R <<
+/Off 30 0 R /Yes 29 0 R
+>>
+>> /AS /Off /BS <<
+/S /S /W .6
+>> /F 4 /FT /Btn /Ff 2 
+  /H /N /MK <<
+/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
+>> /P 164 0 R /Rect [ 42 723.8898 52 733.8898 ] /Subtype /Widget /T (c_35) 
+  /TU (Part condition at the inspection point \(dirt and soot can cause false rejects\): Clean and dry) /Type /Annot /V /Off
+>>
 endobj
 79 0 obj
 <<
-/BBox [ 0 0 511.2756 17 ] /Filter [ /FlateDecode ] /FormType 1 /Length 138 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 78 0 R>> >> 
-  /Subtype /Form /Type /XObject
+/AP <<
+/D <<
+/Off 28 0 R /Yes 27 0 R
+>> /N <<
+/Off 26 0 R /Yes 25 0 R
+>> /R <<
+/Off 30 0 R /Yes 29 0 R
 >>
-stream
-xúMé;¬@D{übN`Ï];ÎmâP™ $N tHÑéè∑K1˛iÙ<‹≠Kw/›4˚$-€ìWÂ“‹ªxé°Í–ÜÌN‚Q™ÉCj/Ià“ÃóÖÑ'|≥VπÊægTËƒ6(:\8Æ3ËM˘	C.¡±ÛÁ’òˆΩ2’H∂–ôNÎL9x&.endstream
+>> /AS /Off /BS <<
+/S /S /W .6
+>> /F 4 /FT /Btn /Ff 2 
+  /H /N /MK <<
+/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
+>> /P 164 0 R /Rect [ 212.4252 723.8898 222.4252 733.8898 ] /Subtype /Widget /T (c_36) 
+  /TU (Part condition at the inspection point \(dirt and soot can cause false rejects\): Oiled / greasy) /Type /Annot /V /Off
+>>
 endobj
 80 0 obj
 <<
 /AP <<
-/N 79 0 R
->> /BS <<
+/D <<
+/Off 28 0 R /Yes 27 0 R
+>> /N <<
+/Off 26 0 R /Yes 25 0 R
+>> /R <<
+/Off 30 0 R /Yes 29 0 R
+>>
+>> /AS /Off /BS <<
 /S /S /W .6
->> /DA (/Helv 9 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
-  /Ff 0 /MK <<
-/BC [ .788235 .803922 .827451 ] /BG [ .94902 .952941 .960784 ]
->> /MaxLen 100 /P 158 0 R /Rect [ 42 719.8898 553.2756 736.8898 ] /Subtype /Widget 
-  /T (t_35) /TU (Surface condition \(oiled, coated, scale ...\)) /Type /Annot /V ()
+>> /F 4 /FT /Btn /Ff 2 
+  /H /N /MK <<
+/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
+>> /P 164 0 R /Rect [ 382.8504 723.8898 392.8504 733.8898 ] /Subtype /Widget /T (c_37) 
+  /TU (Part condition at the inspection point \(dirt and soot can cause false rejects\): Dust or dirt possible) /Type /Annot /V /Off
 >>
 endobj
 81 0 obj
-<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 6 0 R >>
+<<
+/AP <<
+/D <<
+/Off 28 0 R /Yes 27 0 R
+>> /N <<
+/Off 26 0 R /Yes 25 0 R
+>> /R <<
+/Off 30 0 R /Yes 29 0 R
+>>
+>> /AS /Off /BS <<
+/S /S /W .6
+>> /F 4 /FT /Btn /Ff 2 
+  /H /N /MK <<
+/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
+>> /P 164 0 R /Rect [ 42 708.8898 52 718.8898 ] /Subtype /Widget /T (c_38) 
+  /TU (Part condition at the inspection point \(dirt and soot can cause false rejects\): Little or no soot on the welds) /Type /Annot /V /Off
+>>
 endobj
 82 0 obj
 <<
-/BBox [ 0 0 137.5073 17 ] /Filter [ /FlateDecode ] /FormType 1 /Length 139 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 81 0 R>> >> 
-  /Subtype /Form /Type /XObject
+/AP <<
+/D <<
+/Off 28 0 R /Yes 27 0 R
+>> /N <<
+/Off 26 0 R /Yes 25 0 R
+>> /R <<
+/Off 30 0 R /Yes 29 0 R
 >>
-stream
-xúMé11{øb_`Ï8éùñ∫Í
-/ :$†ÄÁì£∫bwõ—hπ◊.‹ΩÙ™cõDVºÓ$®ªÑ©z6qçÄ^W∫Gf1ßX/√ê%™+N3	7|F÷®5Ó[GB◊’Ú¶›˘ã˝2Åû§\è9Îño–:åÉø–c‹ZØÕt§√2—br&aendstream
+>> /AS /Off /BS <<
+/S /S /W .6
+>> /F 4 /FT /Btn /Ff 2 
+  /H /N /MK <<
+/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
+>> /P 164 0 R /Rect [ 212.4252 708.8898 222.4252 718.8898 ] /Subtype /Widget /T (c_39) 
+  /TU (Part condition at the inspection point \(dirt and soot can cause false rejects\): Some black soot on the welds) /Type /Annot /V /Off
+>>
 endobj
 83 0 obj
 <<
 /AP <<
-/N 82 0 R
->> /BS <<
+/D <<
+/Off 28 0 R /Yes 27 0 R
+>> /N <<
+/Off 26 0 R /Yes 25 0 R
+>> /R <<
+/Off 30 0 R /Yes 29 0 R
+>>
+>> /AS /Off /BS <<
 /S /S /W .6
->> /DA (/Helv 9 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
-  /Ff 0 /MK <<
-/BC [ .788235 .803922 .827451 ] /BG [ .94902 .952941 .960784 ]
->> /MaxLen 100 /P 158 0 R /Rect [ 42 648.8898 179.5073 665.8898 ] /Subtype /Widget 
-  /T (t_36) /TU (Number of weld seams per part) /Type /Annot /V ()
+>> /F 4 /FT /Btn /Ff 2 
+  /H /N /MK <<
+/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
+>> /P 164 0 R /Rect [ 382.8504 708.8898 392.8504 718.8898 ] /Subtype /Widget /T (c_40) 
+  /TU (Part condition at the inspection point \(dirt and soot can cause false rejects\): Heavy soot, welds mostly black) /Type /Annot /V /Off
 >>
 endobj
 84 0 obj
@@ -901,11 +966,11 @@ endobj
 endobj
 85 0 obj
 <<
-/BBox [ 0 0 114.5894 17 ] /Filter [ /FlateDecode ] /FormType 1 /Length 137 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 84 0 R>> >> 
+/BBox [ 0 0 441.2756 14 ] /Filter [ /FlateDecode ] /FormType 1 /Length 138 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 84 0 R>> >> 
   /Subtype /Form /Type /XObject
 >>
 stream
-xúUé;¬@D{übN`lØ˜„ñ•JB‚@áD(‡¯Ÿ•Çbfö—”„G∂pÌ[§6«z'Å@’9∑p+…¥J4h≈z•qmÕR7Ia–¨zVúf.x˜NQMˇà¬> /⁄ù?ÿ/ËI Üo‘XÓ5– ¯_Ë—•ÜÿLG:,mR&endstream
+xúMé1AE{NÒOÄ0;LÎ∆lµÖ∆ƒ®ùâZËÒe¨∂¯‡ÁÒπ[óÓ^∫iˆIZ^wÃîKsÔ‚Æ™Õ„ïnƒ-¢Tá‘^í•ô+N	O¯d≠2ÀyÀ®–  õvÁ/ˆÎzR~¬ê’‡ÿ¯s´	L˚Öôj$[ËHáu¶8¯&+endstream
 endobj
 86 0 obj
 <<
@@ -913,11 +978,11 @@ endobj
 /N 85 0 R
 >> /BS <<
 /S /S /W .6
->> /DA (/Helv 9 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
+>> /DA (/Helv 8 Tf .1 .1 .1 rg) /DV () /F 4 /FT /Tx 
   /Ff 0 /MK <<
 /BC [ .788235 .803922 .827451 ] /BG [ .94902 .952941 .960784 ]
->> /MaxLen 100 /P 158 0 R /Rect [ 189.5073 648.8898 304.0967 665.8898 ] /Subtype /Widget 
-  /T (t_37) /TU (Shortest seam \(mm\)) /Type /Annot /V ()
+>> /MaxLen 100 /P 164 0 R /Rect [ 112 687.8898 553.2756 701.8898 ] /Subtype /Widget 
+  /T (t_41) /TU (Part condition at the inspection point \(dirt and soot can cause false rejects\) other) /Type /Annot /V ()
 >>
 endobj
 87 0 obj
@@ -925,11 +990,12 @@ endobj
 endobj
 88 0 obj
 <<
-/BBox [ 0 0 114.5894 17 ] /Filter [ /FlateDecode ] /FormType 1 /Length 137 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 87 0 R>> >> 
+/BBox [ 0 0 137.5073 17 ] /Filter [ /FlateDecode ] /FormType 1 /Length 139 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 87 0 R>> >> 
   /Subtype /Form /Type /XObject
 >>
 stream
-xúUé;¬@D{übN`lØ˜„ñ•JB‚@áD(‡¯Ÿ•Çbfö—”„G∂pÌ[§6«z'Å@’9∑p+…¥J4h≈z•qmÕR7Ia–¨zVúf.x˜NQMˇà¬> /⁄ù?ÿ/ËI Üo‘XÓ5– ¯_Ë—•ÜÿLG:,mR&endstream
+xúMé11{øb_`Ï8éùñ∫Í
+/ :$†ÄÁì£∫bwõ—hπ◊.‹ΩÙ™cõDVºÓ$®ªÑ©z6qçÄ^W∫Gf1ßX/√ê%™+N3	7|F÷®5Ó[GB◊’Ú¶›˘ã˝2Åû§\è9Îño–:åÉø–c‹ZØÕt§√2—br&aendstream
 endobj
 89 0 obj
 <<
@@ -940,8 +1006,8 @@ endobj
 >> /DA (/Helv 9 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
   /Ff 0 /MK <<
 /BC [ .788235 .803922 .827451 ] /BG [ .94902 .952941 .960784 ]
->> /MaxLen 100 /P 158 0 R /Rect [ 314.0967 648.8898 428.6862 665.8898 ] /Subtype /Widget 
-  /T (t_38) /TU (Longest seam \(mm\)) /Type /Annot /V ()
+>> /MaxLen 100 /P 164 0 R /Rect [ 42 612.8898 179.5073 629.8898 ] /Subtype /Widget 
+  /T (t_42) /TU (Number of weld seams per part) /Type /Annot /V ()
 >>
 endobj
 90 0 obj
@@ -964,108 +1030,61 @@ endobj
 >> /DA (/Helv 9 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
   /Ff 0 /MK <<
 /BC [ .788235 .803922 .827451 ] /BG [ .94902 .952941 .960784 ]
->> /MaxLen 100 /P 158 0 R /Rect [ 438.6862 648.8898 553.2756 665.8898 ] /Subtype /Widget 
-  /T (t_39) /TU (Typical seam length \(mm\)) /Type /Annot /V ()
+>> /MaxLen 100 /P 164 0 R /Rect [ 189.5073 612.8898 304.0967 629.8898 ] /Subtype /Widget 
+  /T (t_43) /TU (Shortest seam \(mm\)) /Type /Annot /V ()
 >>
 endobj
 93 0 obj
-<<
-/AP <<
-/D <<
-/Off 28 0 R /Yes 27 0 R
->> /N <<
-/Off 26 0 R /Yes 25 0 R
->> /R <<
-/Off 30 0 R /Yes 29 0 R
->>
->> /AS /Off /BS <<
-/S /S /W .6
->> /F 4 /FT /Btn /Ff 2 
-  /H /N /MK <<
-/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 158 0 R /Rect [ 42 617.8898 52 627.8898 ] /Subtype /Widget /T (c_40) 
-  /TU (Welding process: MAG) /Type /Annot /V /Off
->>
+<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 6 0 R >>
 endobj
 94 0 obj
 <<
-/AP <<
-/D <<
-/Off 28 0 R /Yes 27 0 R
->> /N <<
-/Off 26 0 R /Yes 25 0 R
->> /R <<
-/Off 30 0 R /Yes 29 0 R
+/BBox [ 0 0 114.5894 17 ] /Filter [ /FlateDecode ] /FormType 1 /Length 137 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 93 0 R>> >> 
+  /Subtype /Form /Type /XObject
 >>
->> /AS /Off /BS <<
-/S /S /W .6
->> /F 4 /FT /Btn /Ff 2 
-  /H /N /MK <<
-/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 158 0 R /Rect [ 127.2126 617.8898 137.2126 627.8898 ] /Subtype /Widget /T (c_41) 
-  /TU (Welding process: MIG) /Type /Annot /V /Off
->>
+stream
+xúUé;¬@D{übN`lØ˜„ñ•JB‚@áD(‡¯Ÿ•Çbfö—”„G∂pÌ[§6«z'Å@’9∑p+…¥J4h≈z•qmÕR7Ia–¨zVúf.x˜NQMˇà¬> /⁄ù?ÿ/ËI Üo‘XÓ5– ¯_Ë—•ÜÿLG:,mR&endstream
 endobj
 95 0 obj
 <<
 /AP <<
-/D <<
-/Off 28 0 R /Yes 27 0 R
->> /N <<
-/Off 26 0 R /Yes 25 0 R
->> /R <<
-/Off 30 0 R /Yes 29 0 R
->>
->> /AS /Off /BS <<
+/N 94 0 R
+>> /BS <<
 /S /S /W .6
->> /F 4 /FT /Btn /Ff 2 
-  /H /N /MK <<
-/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 158 0 R /Rect [ 212.4252 617.8898 222.4252 627.8898 ] /Subtype /Widget /T (c_42) 
-  /TU (Welding process: Laser welding) /Type /Annot /V /Off
+>> /DA (/Helv 9 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
+  /Ff 0 /MK <<
+/BC [ .788235 .803922 .827451 ] /BG [ .94902 .952941 .960784 ]
+>> /MaxLen 100 /P 164 0 R /Rect [ 314.0967 612.8898 428.6862 629.8898 ] /Subtype /Widget 
+  /T (t_44) /TU (Longest seam \(mm\)) /Type /Annot /V ()
 >>
 endobj
 96 0 obj
-<<
-/AP <<
-/D <<
-/Off 28 0 R /Yes 27 0 R
->> /N <<
-/Off 26 0 R /Yes 25 0 R
->> /R <<
-/Off 30 0 R /Yes 29 0 R
->>
->> /AS /Off /BS <<
-/S /S /W .6
->> /F 4 /FT /Btn /Ff 2 
-  /H /N /MK <<
-/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 158 0 R /Rect [ 297.6378 617.8898 307.6378 627.8898 ] /Subtype /Widget /T (c_43) 
-  /TU (Welding process: Laser hybrid) /Type /Annot /V /Off
->>
+<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 6 0 R >>
 endobj
 97 0 obj
 <<
-/AP <<
-/D <<
-/Off 28 0 R /Yes 27 0 R
->> /N <<
-/Off 26 0 R /Yes 25 0 R
->> /R <<
-/Off 30 0 R /Yes 29 0 R
+/BBox [ 0 0 114.5894 17 ] /Filter [ /FlateDecode ] /FormType 1 /Length 137 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 96 0 R>> >> 
+  /Subtype /Form /Type /XObject
 >>
->> /AS /Off /BS <<
-/S /S /W .6
->> /F 4 /FT /Btn /Ff 2 
-  /H /N /MK <<
-/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 158 0 R /Rect [ 382.8504 617.8898 392.8504 627.8898 ] /Subtype /Widget /T (c_44) 
-  /TU (Welding process: Brazing) /Type /Annot /V /Off
->>
+stream
+xúUé;¬@D{übN`lØ˜„ñ•JB‚@áD(‡¯Ÿ•Çbfö—”„G∂pÌ[§6«z'Å@’9∑p+…¥J4h≈z•qmÕR7Ia–¨zVúf.x˜NQMˇà¬> /⁄ù?ÿ/ËI Üo‘XÓ5– ¯_Ë—•ÜÿLG:,mR&endstream
 endobj
 98 0 obj
 <<
 /AP <<
+/N 97 0 R
+>> /BS <<
+/S /S /W .6
+>> /DA (/Helv 9 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
+  /Ff 0 /MK <<
+/BC [ .788235 .803922 .827451 ] /BG [ .94902 .952941 .960784 ]
+>> /MaxLen 100 /P 164 0 R /Rect [ 438.6862 612.8898 553.2756 629.8898 ] /Subtype /Widget 
+  /T (t_45) /TU (Typical seam length \(mm\)) /Type /Annot /V ()
+>>
+endobj
+99 0 obj
+<<
+/AP <<
 /D <<
 /Off 28 0 R /Yes 27 0 R
 >> /N <<
@@ -1078,32 +1097,46 @@ endobj
 >> /F 4 /FT /Btn /Ff 2 
   /H /N /MK <<
 /BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 158 0 R /Rect [ 468.063 617.8898 478.063 627.8898 ] /Subtype /Widget /T (c_45) 
-  /TU (Welding process: TIG) /Type /Annot /V /Off
+>> /P 164 0 R /Rect [ 42 581.8898 52 591.8898 ] /Subtype /Widget /T (c_46) 
+  /TU (Welding process: MAG) /Type /Annot /V /Off
 >>
-endobj
-99 0 obj
-<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 6 0 R >>
 endobj
 100 0 obj
 <<
-/BBox [ 0 0 441.2756 14 ] /Filter [ /FlateDecode ] /FormType 1 /Length 138 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 99 0 R>> >> 
-  /Subtype /Form /Type /XObject
+/AP <<
+/D <<
+/Off 28 0 R /Yes 27 0 R
+>> /N <<
+/Off 26 0 R /Yes 25 0 R
+>> /R <<
+/Off 30 0 R /Yes 29 0 R
 >>
-stream
-xúMé1AE{NÒOÄ0;LÎ∆lµÖ∆ƒ®ùâZËÒe¨∂¯‡ÁÒπ[óÓ^∫iˆIZ^wÃîKsÔ‚Æ™Õ„ïnƒ-¢Tá‘^í•ô+N	O¯d≠2ÀyÀ®–  õvÁ/ˆÎzR~¬ê’‡ÿ¯s´	L˚Öôj$[ËHáu¶8¯&+endstream
+>> /AS /Off /BS <<
+/S /S /W .6
+>> /F 4 /FT /Btn /Ff 2 
+  /H /N /MK <<
+/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
+>> /P 164 0 R /Rect [ 127.2126 581.8898 137.2126 591.8898 ] /Subtype /Widget /T (c_47) 
+  /TU (Welding process: MIG) /Type /Annot /V /Off
+>>
 endobj
 101 0 obj
 <<
 /AP <<
-/N 100 0 R
->> /BS <<
+/D <<
+/Off 28 0 R /Yes 27 0 R
+>> /N <<
+/Off 26 0 R /Yes 25 0 R
+>> /R <<
+/Off 30 0 R /Yes 29 0 R
+>>
+>> /AS /Off /BS <<
 /S /S /W .6
->> /DA (/Helv 8 Tf .1 .1 .1 rg) /DV () /F 4 /FT /Tx 
-  /Ff 0 /MK <<
-/BC [ .788235 .803922 .827451 ] /BG [ .94902 .952941 .960784 ]
->> /MaxLen 100 /P 158 0 R /Rect [ 112 596.8898 553.2756 610.8898 ] /Subtype /Widget 
-  /T (t_46) /TU (Welding process other) /Type /Annot /V ()
+>> /F 4 /FT /Btn /Ff 2 
+  /H /N /MK <<
+/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
+>> /P 164 0 R /Rect [ 212.4252 581.8898 222.4252 591.8898 ] /Subtype /Widget /T (c_48) 
+  /TU (Welding process: Laser welding) /Type /Annot /V /Off
 >>
 endobj
 102 0 obj
@@ -1121,8 +1154,8 @@ endobj
 >> /F 4 /FT /Btn /Ff 2 
   /H /N /MK <<
 /BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 158 0 R /Rect [ 42 561.8898 52 571.8898 ] /Subtype /Widget /T (c_47) 
-  /TU (Seam types: Fillet weld) /Type /Annot /V /Off
+>> /P 164 0 R /Rect [ 297.6378 581.8898 307.6378 591.8898 ] /Subtype /Widget /T (c_49) 
+  /TU (Welding process: Laser hybrid) /Type /Annot /V /Off
 >>
 endobj
 103 0 obj
@@ -1140,8 +1173,8 @@ endobj
 >> /F 4 /FT /Btn /Ff 2 
   /H /N /MK <<
 /BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 158 0 R /Rect [ 144.2551 561.8898 154.2551 571.8898 ] /Subtype /Widget /T (c_48) 
-  /TU (Seam types: Lap weld) /Type /Annot /V /Off
+>> /P 164 0 R /Rect [ 382.8504 581.8898 392.8504 591.8898 ] /Subtype /Widget /T (c_50) 
+  /TU (Welding process: Brazing) /Type /Annot /V /Off
 >>
 endobj
 104 0 obj
@@ -1159,65 +1192,32 @@ endobj
 >> /F 4 /FT /Btn /Ff 2 
   /H /N /MK <<
 /BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 158 0 R /Rect [ 246.5102 561.8898 256.5102 571.8898 ] /Subtype /Widget /T (c_49) 
-  /TU (Seam types: Butt weld) /Type /Annot /V /Off
+>> /P 164 0 R /Rect [ 468.063 581.8898 478.063 591.8898 ] /Subtype /Widget /T (c_51) 
+  /TU (Welding process: TIG) /Type /Annot /V /Off
 >>
 endobj
 105 0 obj
-<<
-/AP <<
-/D <<
-/Off 28 0 R /Yes 27 0 R
->> /N <<
-/Off 26 0 R /Yes 25 0 R
->> /R <<
-/Off 30 0 R /Yes 29 0 R
->>
->> /AS /Off /BS <<
-/S /S /W .6
->> /F 4 /FT /Btn /Ff 2 
-  /H /N /MK <<
-/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 158 0 R /Rect [ 348.7654 561.8898 358.7654 571.8898 ] /Subtype /Widget /T (c_50) 
-  /TU (Seam types: Corner weld) /Type /Annot /V /Off
->>
+<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 6 0 R >>
 endobj
 106 0 obj
 <<
-/AP <<
-/D <<
-/Off 28 0 R /Yes 27 0 R
->> /N <<
-/Off 26 0 R /Yes 25 0 R
->> /R <<
-/Off 30 0 R /Yes 29 0 R
+/BBox [ 0 0 441.2756 14 ] /Filter [ /FlateDecode ] /FormType 1 /Length 138 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 105 0 R>> >> 
+  /Subtype /Form /Type /XObject
 >>
->> /AS /Off /BS <<
-/S /S /W .6
->> /F 4 /FT /Btn /Ff 2 
-  /H /N /MK <<
-/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 158 0 R /Rect [ 451.0205 561.8898 461.0205 571.8898 ] /Subtype /Widget /T (c_51) 
-  /TU (Seam types: Stitch / interrupted) /Type /Annot /V /Off
->>
+stream
+xúMé1AE{NÒOÄ0;LÎ∆lµÖ∆ƒ®ùâZËÒe¨∂¯‡ÁÒπ[óÓ^∫iˆIZ^wÃîKsÔ‚Æ™Õ„ïnƒ-¢Tá‘^í•ô+N	O¯d≠2ÀyÀ®–  õvÁ/ˆÎzR~¬ê’‡ÿ¯s´	L˚Öôj$[ËHáu¶8¯&+endstream
 endobj
 107 0 obj
 <<
 /AP <<
-/D <<
-/Off 28 0 R /Yes 27 0 R
->> /N <<
-/Off 26 0 R /Yes 25 0 R
->> /R <<
-/Off 30 0 R /Yes 29 0 R
->>
->> /AS /Off /BS <<
+/N 106 0 R
+>> /BS <<
 /S /S /W .6
->> /F 4 /FT /Btn /Ff 2 
-  /H /N /MK <<
-/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 158 0 R /Rect [ 42 526.8898 52 536.8898 ] /Subtype /Widget /T (c_52) 
-  /TU (Required quality level: ISO 5817 level B) /Type /Annot /V /Off
+>> /DA (/Helv 8 Tf .1 .1 .1 rg) /DV () /F 4 /FT /Tx 
+  /Ff 0 /MK <<
+/BC [ .788235 .803922 .827451 ] /BG [ .94902 .952941 .960784 ]
+>> /MaxLen 100 /P 164 0 R /Rect [ 112 560.8898 553.2756 574.8898 ] /Subtype /Widget 
+  /T (t_52) /TU (Welding process other) /Type /Annot /V ()
 >>
 endobj
 108 0 obj
@@ -1235,8 +1235,8 @@ endobj
 >> /F 4 /FT /Btn /Ff 2 
   /H /N /MK <<
 /BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 158 0 R /Rect [ 212.4252 526.8898 222.4252 536.8898 ] /Subtype /Widget /T (c_53) 
-  /TU (Required quality level: ISO 5817 level C) /Type /Annot /V /Off
+>> /P 164 0 R /Rect [ 42 525.8898 52 535.8898 ] /Subtype /Widget /T (c_53) 
+  /TU (Seam types: Fillet weld) /Type /Annot /V /Off
 >>
 endobj
 109 0 obj
@@ -1254,8 +1254,8 @@ endobj
 >> /F 4 /FT /Btn /Ff 2 
   /H /N /MK <<
 /BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 158 0 R /Rect [ 382.8504 526.8898 392.8504 536.8898 ] /Subtype /Widget /T (c_54) 
-  /TU (Required quality level: ISO 5817 level D) /Type /Annot /V /Off
+>> /P 164 0 R /Rect [ 144.2551 525.8898 154.2551 535.8898 ] /Subtype /Widget /T (c_54) 
+  /TU (Seam types: Lap weld) /Type /Annot /V /Off
 >>
 endobj
 110 0 obj
@@ -1273,8 +1273,8 @@ endobj
 >> /F 4 /FT /Btn /Ff 2 
   /H /N /MK <<
 /BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 158 0 R /Rect [ 42 511.8898 52 521.8898 ] /Subtype /Widget /T (c_55) 
-  /TU (Required quality level: ISO 10042 \(aluminium\)) /Type /Annot /V /Off
+>> /P 164 0 R /Rect [ 246.5102 525.8898 256.5102 535.8898 ] /Subtype /Widget /T (c_55) 
+  /TU (Seam types: Butt weld) /Type /Annot /V /Off
 >>
 endobj
 111 0 obj
@@ -1292,8 +1292,8 @@ endobj
 >> /F 4 /FT /Btn /Ff 2 
   /H /N /MK <<
 /BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 158 0 R /Rect [ 212.4252 511.8898 222.4252 521.8898 ] /Subtype /Widget /T (c_56) 
-  /TU (Required quality level: Customer / OEM standard) /Type /Annot /V /Off
+>> /P 164 0 R /Rect [ 348.7654 525.8898 358.7654 535.8898 ] /Subtype /Widget /T (c_56) 
+  /TU (Seam types: Corner weld) /Type /Annot /V /Off
 >>
 endobj
 112 0 obj
@@ -1311,32 +1311,65 @@ endobj
 >> /F 4 /FT /Btn /Ff 2 
   /H /N /MK <<
 /BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 158 0 R /Rect [ 382.8504 511.8898 392.8504 521.8898 ] /Subtype /Widget /T (c_57) 
-  /TU (Required quality level: Not defined yet) /Type /Annot /V /Off
+>> /P 164 0 R /Rect [ 451.0205 525.8898 461.0205 535.8898 ] /Subtype /Widget /T (c_57) 
+  /TU (Seam types: Stitch / interrupted) /Type /Annot /V /Off
 >>
 endobj
 113 0 obj
-<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 6 0 R >>
+<<
+/AP <<
+/D <<
+/Off 28 0 R /Yes 27 0 R
+>> /N <<
+/Off 26 0 R /Yes 25 0 R
+>> /R <<
+/Off 30 0 R /Yes 29 0 R
+>>
+>> /AS /Off /BS <<
+/S /S /W .6
+>> /F 4 /FT /Btn /Ff 2 
+  /H /N /MK <<
+/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
+>> /P 164 0 R /Rect [ 42 490.8898 52 500.8898 ] /Subtype /Widget /T (c_58) 
+  /TU (Required quality level: ISO 5817 level B) /Type /Annot /V /Off
+>>
 endobj
 114 0 obj
 <<
-/BBox [ 0 0 441.2756 14 ] /Filter [ /FlateDecode ] /FormType 1 /Length 138 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 113 0 R>> >> 
-  /Subtype /Form /Type /XObject
+/AP <<
+/D <<
+/Off 28 0 R /Yes 27 0 R
+>> /N <<
+/Off 26 0 R /Yes 25 0 R
+>> /R <<
+/Off 30 0 R /Yes 29 0 R
 >>
-stream
-xúMé1AE{NÒOÄ0;LÎ∆lµÖ∆ƒ®ùâZËÒe¨∂¯‡ÁÒπ[óÓ^∫iˆIZ^wÃîKsÔ‚Æ™Õ„ïnƒ-¢Tá‘^í•ô+N	O¯d≠2ÀyÀ®–  õvÁ/ˆÎzR~¬ê’‡ÿ¯s´	L˚Öôj$[ËHáu¶8¯&+endstream
+>> /AS /Off /BS <<
+/S /S /W .6
+>> /F 4 /FT /Btn /Ff 2 
+  /H /N /MK <<
+/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
+>> /P 164 0 R /Rect [ 212.4252 490.8898 222.4252 500.8898 ] /Subtype /Widget /T (c_59) 
+  /TU (Required quality level: ISO 5817 level C) /Type /Annot /V /Off
+>>
 endobj
 115 0 obj
 <<
 /AP <<
-/N 114 0 R
->> /BS <<
+/D <<
+/Off 28 0 R /Yes 27 0 R
+>> /N <<
+/Off 26 0 R /Yes 25 0 R
+>> /R <<
+/Off 30 0 R /Yes 29 0 R
+>>
+>> /AS /Off /BS <<
 /S /S /W .6
->> /DA (/Helv 8 Tf .1 .1 .1 rg) /DV () /F 4 /FT /Tx 
-  /Ff 0 /MK <<
-/BC [ .788235 .803922 .827451 ] /BG [ .94902 .952941 .960784 ]
->> /MaxLen 100 /P 158 0 R /Rect [ 112 490.8898 553.2756 504.8898 ] /Subtype /Widget 
-  /T (t_58) /TU (Required quality level other) /Type /Annot /V ()
+>> /F 4 /FT /Btn /Ff 2 
+  /H /N /MK <<
+/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
+>> /P 164 0 R /Rect [ 382.8504 490.8898 392.8504 500.8898 ] /Subtype /Widget /T (c_60) 
+  /TU (Required quality level: ISO 5817 level D) /Type /Annot /V /Off
 >>
 endobj
 116 0 obj
@@ -1354,8 +1387,8 @@ endobj
 >> /F 4 /FT /Btn /Ff 2 
   /H /N /MK <<
 /BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 158 0 R /Rect [ 42 455.8898 52 465.8898 ] /Subtype /Widget /T (c_59) 
-  /TU (Visibility of the seams at the inspection point: All seams visible from outside) /Type /Annot /V /Off
+>> /P 164 0 R /Rect [ 42 475.8898 52 485.8898 ] /Subtype /Widget /T (c_61) 
+  /TU (Required quality level: ISO 10042 \(aluminium\)) /Type /Annot /V /Off
 >>
 endobj
 117 0 obj
@@ -1373,8 +1406,8 @@ endobj
 >> /F 4 /FT /Btn /Ff 2 
   /H /N /MK <<
 /BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 158 0 R /Rect [ 297.6378 455.8898 307.6378 465.8898 ] /Subtype /Widget /T (c_60) 
-  /TU (Visibility of the seams at the inspection point: Some seams hidden or hard to reach) /Type /Annot /V /Off
+>> /P 164 0 R /Rect [ 212.4252 475.8898 222.4252 485.8898 ] /Subtype /Widget /T (c_62) 
+  /TU (Required quality level: Customer / OEM standard) /Type /Annot /V /Off
 >>
 endobj
 118 0 obj
@@ -1392,8 +1425,8 @@ endobj
 >> /F 4 /FT /Btn /Ff 2 
   /H /N /MK <<
 /BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 158 0 R /Rect [ 42 440.8898 52 450.8898 ] /Subtype /Widget /T (c_61) 
-  /TU (Visibility of the seams at the inspection point: Seams on several sides \(part must be turned\)) /Type /Annot /V /Off
+>> /P 164 0 R /Rect [ 382.8504 475.8898 392.8504 485.8898 ] /Subtype /Widget /T (c_63) 
+  /TU (Required quality level: Not defined yet) /Type /Annot /V /Off
 >>
 endobj
 119 0 obj
@@ -1401,11 +1434,11 @@ endobj
 endobj
 120 0 obj
 <<
-/BBox [ 0 0 163.7585 17 ] /Filter [ /FlateDecode ] /FormType 1 /Length 140 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 119 0 R>> >> 
+/BBox [ 0 0 441.2756 14 ] /Filter [ /FlateDecode ] /FormType 1 /Length 138 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 119 0 R>> >> 
   /Subtype /Form /Type /XObject
 >>
 stream
-xúMé;¬@D{ü¬'0˛ÏÆΩ-JïÑƒ	ÄâP¿Ò„•J13“hÙ4‘KgEÍU{ëÃ∆◊'02J3Ú’X¬\ùä„záêG®U§`ÎöÑP/U2S√o∫·–`»û·YQîÆ?<.¬ÑˇjB∂ﬂWîíƒ‹ﬂ‡ï∑∆µŒpZ&ÿ eK&gendstream
+xúMé1AE{NÒOÄ0;LÎ∆lµÖ∆ƒ®ùâZËÒe¨∂¯‡ÁÒπ[óÓ^∫iˆIZ^wÃîKsÔ‚Æ™Õ„ïnƒ-¢Tá‘^í•ô+N	O¯d≠2ÀyÀ®–  õvÁ/ˆÎzR~¬ê’‡ÿ¯s´	L˚Öôj$[ËHáu¶8¯&+endstream
 endobj
 121 0 obj
 <<
@@ -1413,35 +1446,68 @@ endobj
 /N 120 0 R
 >> /BS <<
 /S /S /W .6
->> /DA (/Helv 9 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
+>> /DA (/Helv 8 Tf .1 .1 .1 rg) /DV () /F 4 /FT /Tx 
   /Ff 0 /MK <<
 /BC [ .788235 .803922 .827451 ] /BG [ .94902 .952941 .960784 ]
->> /MaxLen 100 /P 158 0 R /Rect [ 42 365.8898 205.7585 382.8898 ] /Subtype /Widget 
-  /T (t_62) /TU (Cycle time available for inspection \(s\)) /Type /Annot /V ()
+>> /MaxLen 100 /P 164 0 R /Rect [ 112 454.8898 553.2756 468.8898 ] /Subtype /Widget 
+  /T (t_64) /TU (Required quality level other) /Type /Annot /V ()
 >>
 endobj
 122 0 obj
-<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 6 0 R >>
+<<
+/AP <<
+/D <<
+/Off 28 0 R /Yes 27 0 R
+>> /N <<
+/Off 26 0 R /Yes 25 0 R
+>> /R <<
+/Off 30 0 R /Yes 29 0 R
+>>
+>> /AS /Off /BS <<
+/S /S /W .6
+>> /F 4 /FT /Btn /Ff 2 
+  /H /N /MK <<
+/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
+>> /P 164 0 R /Rect [ 42 419.8898 52 429.8898 ] /Subtype /Widget /T (c_65) 
+  /TU (Visibility of the seams at the inspection point: All seams visible from outside) /Type /Annot /V /Off
+>>
 endobj
 123 0 obj
 <<
-/BBox [ 0 0 163.7585 17 ] /Filter [ /FlateDecode ] /FormType 1 /Length 140 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 122 0 R>> >> 
-  /Subtype /Form /Type /XObject
+/AP <<
+/D <<
+/Off 28 0 R /Yes 27 0 R
+>> /N <<
+/Off 26 0 R /Yes 25 0 R
+>> /R <<
+/Off 30 0 R /Yes 29 0 R
 >>
-stream
-xúMé;¬@D{ü¬'0˛ÏÆΩ-JïÑƒ	ÄâP¿Ò„•J13“hÙ4‘KgEÍU{ëÃ∆◊'02J3Ú’X¬\ùä„záêG®U§`ÎöÑP/U2S√o∫·–`»û·YQîÆ?<.¬ÑˇjB∂ﬂWîíƒ‹ﬂ‡ï∑∆µŒpZ&ÿ eK&gendstream
+>> /AS /Off /BS <<
+/S /S /W .6
+>> /F 4 /FT /Btn /Ff 2 
+  /H /N /MK <<
+/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
+>> /P 164 0 R /Rect [ 297.6378 419.8898 307.6378 429.8898 ] /Subtype /Widget /T (c_66) 
+  /TU (Visibility of the seams at the inspection point: Some seams hidden or hard to reach) /Type /Annot /V /Off
+>>
 endobj
 124 0 obj
 <<
 /AP <<
-/N 123 0 R
->> /BS <<
+/D <<
+/Off 28 0 R /Yes 27 0 R
+>> /N <<
+/Off 26 0 R /Yes 25 0 R
+>> /R <<
+/Off 30 0 R /Yes 29 0 R
+>>
+>> /AS /Off /BS <<
 /S /S /W .6
->> /DA (/Helv 9 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
-  /Ff 0 /MK <<
-/BC [ .788235 .803922 .827451 ] /BG [ .94902 .952941 .960784 ]
->> /MaxLen 100 /P 158 0 R /Rect [ 215.7585 365.8898 379.5171 382.8898 ] /Subtype /Widget 
-  /T (t_63) /TU (Parts per year) /Type /Annot /V ()
+>> /F 4 /FT /Btn /Ff 2 
+  /H /N /MK <<
+/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
+>> /P 164 0 R /Rect [ 42 404.8898 52 414.8898 ] /Subtype /Widget /T (c_67) 
+  /TU (Visibility of the seams at the inspection point: Seams on several sides \(part must be turned\)) /Type /Annot /V /Off
 >>
 endobj
 125 0 obj
@@ -1464,8 +1530,8 @@ endobj
 >> /DA (/Helv 9 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
   /Ff 0 /MK <<
 /BC [ .788235 .803922 .827451 ] /BG [ .94902 .952941 .960784 ]
->> /MaxLen 100 /P 158 0 R /Rect [ 389.5171 365.8898 553.2756 382.8898 ] /Subtype /Widget 
-  /T (t_64) /TU (Shifts per day / days per week) /Type /Annot /V ()
+>> /MaxLen 100 /P 164 0 R /Rect [ 42 329.8898 205.7585 346.8898 ] /Subtype /Widget 
+  /T (t_68) /TU (Cycle time available for inspection \(s\)) /Type /Annot /V ()
 >>
 endobj
 128 0 obj
@@ -1473,13 +1539,11 @@ endobj
 endobj
 129 0 obj
 <<
-/BBox [ 0 0 147.434 17 ] /Filter [ /FlateDecode ] /FormType 1 /Length 139 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 128 0 R>> >> 
+/BBox [ 0 0 163.7585 17 ] /Filter [ /FlateDecode ] /FormType 1 /Length 140 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 128 0 R>> >> 
   /Subtype /Form /Type /XObject
 >>
 stream
-xú]é±
-AD˚|Eæ óÕf7IÎ!W]q"¯j'x˙˘f;±ò	√ÀPh∞ Eì–í∑≥π‚~F∆¢FZkÑâp‘÷ã·~ÖêπKmHŒ5$	.¶≠‡i¶éÔÙäCE;˘/#£N:(/òŒ<¨3¬
-%|HÒﬂOMbˆ/»Yc⁄◊ælΩ&}endstream
+xúMé;¬@D{ü¬'0˛ÏÆΩ-JïÑƒ	ÄâP¿Ò„•J13“hÙ4‘KgEÍU{ëÃ∆◊'02J3Ú’X¬\ùä„záêG®U§`ÎöÑP/U2S√o∫·–`»û·YQîÆ?<.¬ÑˇjB∂ﬂWîíƒ‹ﬂ‡ï∑∆µŒpZ&ÿ eK&gendstream
 endobj
 130 0 obj
 <<
@@ -1490,8 +1554,8 @@ endobj
 >> /DA (/Helv 9 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
   /Ff 0 /MK <<
 /BC [ .788235 .803922 .827451 ] /BG [ .94902 .952941 .960784 ]
->> /MaxLen 100 /P 158 0 R /Rect [ 42 330.8898 189.434 347.8898 ] /Subtype /Widget 
-  /T (t_65) /TU (Number of lines / stations to equip) /Type /Annot /V ()
+>> /MaxLen 100 /P 164 0 R /Rect [ 215.7585 329.8898 379.5171 346.8898 ] /Subtype /Widget 
+  /T (t_69) /TU (Parts per year) /Type /Annot /V ()
 >>
 endobj
 131 0 obj
@@ -1499,11 +1563,11 @@ endobj
 endobj
 132 0 obj
 <<
-/BBox [ 0 0 353.8416 17 ] /Filter [ /FlateDecode ] /FormType 1 /Length 137 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 131 0 R>> >> 
+/BBox [ 0 0 163.7585 17 ] /Filter [ /FlateDecode ] /FormType 1 /Length 140 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 131 0 R>> >> 
   /Subtype /Form /Type /XObject
 >>
 stream
-xúMé;¬@D{übN`º˛dw["î*â °Ä„„ÌRÃLÛÙ4‹ΩãÇ{h˜í;IméÌIÅÖqÛ›ÃD=¬P*∂;=àkkjnb]”–¥z\ûÕ6åáÓ(˚ê|Ëp˝·∏Œ†7VåXˆ=ûºß0˘ΩÚ’x∂–ôNÎL9I&$endstream
+xúMé;¬@D{ü¬'0˛ÏÆΩ-JïÑƒ	ÄâP¿Ò„•J13“hÙ4‘KgEÍU{ëÃ∆◊'02J3Ú’X¬\ùä„záêG®U§`ÎöÑP/U2S√o∫·–`»û·YQîÆ?<.¬ÑˇjB∂ﬂWîíƒ‹ﬂ‡ï∑∆µŒpZ&ÿ eK&gendstream
 endobj
 133 0 obj
 <<
@@ -1514,122 +1578,58 @@ endobj
 >> /DA (/Helv 9 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
   /Ff 0 /MK <<
 /BC [ .788235 .803922 .827451 ] /BG [ .94902 .952941 .960784 ]
->> /MaxLen 100 /P 158 0 R /Rect [ 199.434 330.8898 553.2756 347.8898 ] /Subtype /Widget 
-  /T (t_66) /TU (Where should inspection take place? \(in the welding cell, after the cell, end of line ...\)) /Type /Annot /V ()
+>> /MaxLen 100 /P 164 0 R /Rect [ 389.5171 329.8898 553.2756 346.8898 ] /Subtype /Widget 
+  /T (t_70) /TU (Shifts per day / days per week) /Type /Annot /V ()
 >>
 endobj
 134 0 obj
-<<
-/AP <<
-/D <<
-/Off 28 0 R /Yes 27 0 R
->> /N <<
-/Off 26 0 R /Yes 25 0 R
->> /R <<
-/Off 30 0 R /Yes 29 0 R
->>
->> /AS /Off /BS <<
-/S /S /W .6
->> /F 4 /FT /Btn /Ff 2 
-  /H /N /MK <<
-/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 158 0 R /Rect [ 42 243.4898 52 253.4898 ] /Subtype /Widget /T (c_67) 
-  /TU (Missing weld seam) /Type /Annot /V /Off
->>
+<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 6 0 R >>
 endobj
 135 0 obj
 <<
-/AP <<
-/D <<
-/Off 28 0 R /Yes 27 0 R
->> /N <<
-/Off 26 0 R /Yes 25 0 R
->> /R <<
-/Off 30 0 R /Yes 29 0 R
+/BBox [ 0 0 147.434 17 ] /Filter [ /FlateDecode ] /FormType 1 /Length 139 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 134 0 R>> >> 
+  /Subtype /Form /Type /XObject
 >>
->> /AS /Off /BS <<
-/S /S /W .6
->> /F 4 /FT /Btn /Ff 2 
-  /H /N /MK <<
-/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 158 0 R /Rect [ 212.4252 243.4898 222.4252 253.4898 ] /Subtype /Widget /T (c_68) 
-  /TU (Interrupted seam / seam length) /Type /Annot /V /Off
->>
+stream
+xú]é±
+AD˚|Eæ óÕf7IÎ!W]q"¯j'x˙˘f;±ò	√ÀPh∞ Eì–í∑≥π‚~F∆¢FZkÑâp‘÷ã·~ÖêπKmHŒ5$	.¶≠‡i¶éÔÙäCE;˘/#£N:(/òŒ<¨3¬
+%|HÒﬂOMbˆ/»Yc⁄◊ælΩ&}endstream
 endobj
 136 0 obj
 <<
 /AP <<
-/D <<
-/Off 28 0 R /Yes 27 0 R
->> /N <<
-/Off 26 0 R /Yes 25 0 R
->> /R <<
-/Off 30 0 R /Yes 29 0 R
->>
->> /AS /Off /BS <<
+/N 135 0 R
+>> /BS <<
 /S /S /W .6
->> /F 4 /FT /Btn /Ff 2 
-  /H /N /MK <<
-/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 158 0 R /Rect [ 382.8504 243.4898 392.8504 253.4898 ] /Subtype /Widget /T (c_69) 
-  /TU (Seam position / tolerance band) /Type /Annot /V /Off
+>> /DA (/Helv 9 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
+  /Ff 0 /MK <<
+/BC [ .788235 .803922 .827451 ] /BG [ .94902 .952941 .960784 ]
+>> /MaxLen 100 /P 164 0 R /Rect [ 42 294.8898 189.434 311.8898 ] /Subtype /Widget 
+  /T (t_71) /TU (Number of lines / stations to equip) /Type /Annot /V ()
 >>
 endobj
 137 0 obj
-<<
-/AP <<
-/D <<
-/Off 28 0 R /Yes 27 0 R
->> /N <<
-/Off 26 0 R /Yes 25 0 R
->> /R <<
-/Off 30 0 R /Yes 29 0 R
->>
->> /AS /Off /BS <<
-/S /S /W .6
->> /F 4 /FT /Btn /Ff 2 
-  /H /N /MK <<
-/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 158 0 R /Rect [ 42 228.4898 52 238.4898 ] /Subtype /Widget /T (c_70) 
-  /TU (Seam offset to the part edge) /Type /Annot /V /Off
->>
+<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 6 0 R >>
 endobj
 138 0 obj
 <<
-/AP <<
-/D <<
-/Off 28 0 R /Yes 27 0 R
->> /N <<
-/Off 26 0 R /Yes 25 0 R
->> /R <<
-/Off 30 0 R /Yes 29 0 R
+/BBox [ 0 0 353.8416 17 ] /Filter [ /FlateDecode ] /FormType 1 /Length 137 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 137 0 R>> >> 
+  /Subtype /Form /Type /XObject
 >>
->> /AS /Off /BS <<
-/S /S /W .6
->> /F 4 /FT /Btn /Ff 2 
-  /H /N /MK <<
-/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 158 0 R /Rect [ 212.4252 228.4898 222.4252 238.4898 ] /Subtype /Widget /T (c_71) 
-  /TU (Surface cracks \(100\)) /Type /Annot /V /Off
->>
+stream
+xúMé;¬@D{übN`º˛dw["î*â °Ä„„ÌRÃLÛÙ4‹ΩãÇ{h˜í;IméÌIÅÖqÛ›ÃD=¬P*∂;=àkkjnb]”–¥z\ûÕ6åáÓ(˚ê|Ëp˝·∏Œ†7VåXˆ=ûºß0˘ΩÚ’x∂–ôNÎL9I&$endstream
 endobj
 139 0 obj
 <<
 /AP <<
-/D <<
-/Off 28 0 R /Yes 27 0 R
->> /N <<
-/Off 26 0 R /Yes 25 0 R
->> /R <<
-/Off 30 0 R /Yes 29 0 R
->>
->> /AS /Off /BS <<
+/N 138 0 R
+>> /BS <<
 /S /S /W .6
->> /F 4 /FT /Btn /Ff 2 
-  /H /N /MK <<
-/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 158 0 R /Rect [ 382.8504 228.4898 392.8504 238.4898 ] /Subtype /Widget /T (c_72) 
-  /TU (End crater crack \(104\)) /Type /Annot /V /Off
+>> /DA (/Helv 9 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
+  /Ff 0 /MK <<
+/BC [ .788235 .803922 .827451 ] /BG [ .94902 .952941 .960784 ]
+>> /MaxLen 100 /P 164 0 R /Rect [ 199.434 294.8898 553.2756 311.8898 ] /Subtype /Widget 
+  /T (t_72) /TU (Where should inspection take place? \(in the welding cell, after the cell, end of line ...\)) /Type /Annot /V ()
 >>
 endobj
 140 0 obj
@@ -1647,8 +1647,8 @@ endobj
 >> /F 4 /FT /Btn /Ff 2 
   /H /N /MK <<
 /BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 158 0 R /Rect [ 42 213.4898 52 223.4898 ] /Subtype /Widget /T (c_73) 
-  /TU (Surface pores \(2017\)) /Type /Annot /V /Off
+>> /P 164 0 R /Rect [ 42 207.4898 52 217.4898 ] /Subtype /Widget /T (c_73) 
+  /TU (Missing weld seam) /Type /Annot /V /Off
 >>
 endobj
 141 0 obj
@@ -1666,8 +1666,8 @@ endobj
 >> /F 4 /FT /Btn /Ff 2 
   /H /N /MK <<
 /BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 158 0 R /Rect [ 212.4252 213.4898 222.4252 223.4898 ] /Subtype /Widget /T (c_74) 
-  /TU (Open crater pipe \(2024/2025\)) /Type /Annot /V /Off
+>> /P 164 0 R /Rect [ 212.4252 207.4898 222.4252 217.4898 ] /Subtype /Widget /T (c_74) 
+  /TU (Interrupted seam / seam length) /Type /Annot /V /Off
 >>
 endobj
 142 0 obj
@@ -1685,8 +1685,8 @@ endobj
 >> /F 4 /FT /Btn /Ff 2 
   /H /N /MK <<
 /BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 158 0 R /Rect [ 382.8504 213.4898 392.8504 223.4898 ] /Subtype /Widget /T (c_75) 
-  /TU (Visible lack of fusion \(401\)) /Type /Annot /V /Off
+>> /P 164 0 R /Rect [ 382.8504 207.4898 392.8504 217.4898 ] /Subtype /Widget /T (c_75) 
+  /TU (Seam position / tolerance band) /Type /Annot /V /Off
 >>
 endobj
 143 0 obj
@@ -1704,8 +1704,8 @@ endobj
 >> /F 4 /FT /Btn /Ff 2 
   /H /N /MK <<
 /BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 158 0 R /Rect [ 42 198.4898 52 208.4898 ] /Subtype /Widget /T (c_76) 
-  /TU (Undercut \(5011/5012\)) /Type /Annot /V /Off
+>> /P 164 0 R /Rect [ 42 192.4898 52 202.4898 ] /Subtype /Widget /T (c_76) 
+  /TU (Seam offset to the part edge) /Type /Annot /V /Off
 >>
 endobj
 144 0 obj
@@ -1723,8 +1723,8 @@ endobj
 >> /F 4 /FT /Btn /Ff 2 
   /H /N /MK <<
 /BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 158 0 R /Rect [ 212.4252 198.4898 222.4252 208.4898 ] /Subtype /Widget /T (c_77) 
-  /TU (Overlap / overflow \(506\)) /Type /Annot /V /Off
+>> /P 164 0 R /Rect [ 212.4252 192.4898 222.4252 202.4898 ] /Subtype /Widget /T (c_77) 
+  /TU (Surface cracks \(100\)) /Type /Annot /V /Off
 >>
 endobj
 145 0 obj
@@ -1742,8 +1742,8 @@ endobj
 >> /F 4 /FT /Btn /Ff 2 
   /H /N /MK <<
 /BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 158 0 R /Rect [ 382.8504 198.4898 392.8504 208.4898 ] /Subtype /Widget /T (c_78) 
-  /TU (Burn through \(510\)) /Type /Annot /V /Off
+>> /P 164 0 R /Rect [ 382.8504 192.4898 392.8504 202.4898 ] /Subtype /Widget /T (c_78) 
+  /TU (End crater crack \(104\)) /Type /Annot /V /Off
 >>
 endobj
 146 0 obj
@@ -1761,8 +1761,8 @@ endobj
 >> /F 4 /FT /Btn /Ff 2 
   /H /N /MK <<
 /BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 158 0 R /Rect [ 42 183.4898 52 193.4898 ] /Subtype /Widget /T (c_79) 
-  /TU (Asymmetric fillet weld \(512\)) /Type /Annot /V /Off
+>> /P 164 0 R /Rect [ 42 177.4898 52 187.4898 ] /Subtype /Widget /T (c_79) 
+  /TU (Surface pores \(2017\)) /Type /Annot /V /Off
 >>
 endobj
 147 0 obj
@@ -1780,8 +1780,8 @@ endobj
 >> /F 4 /FT /Btn /Ff 2 
   /H /N /MK <<
 /BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 158 0 R /Rect [ 212.4252 183.4898 222.4252 193.4898 ] /Subtype /Widget /T (c_80) 
-  /TU (Throat too small / large \(5213/5214\)) /Type /Annot /V /Off
+>> /P 164 0 R /Rect [ 212.4252 177.4898 222.4252 187.4898 ] /Subtype /Widget /T (c_80) 
+  /TU (Open crater pipe \(2024/2025\)) /Type /Annot /V /Off
 >>
 endobj
 148 0 obj
@@ -1799,8 +1799,8 @@ endobj
 >> /F 4 /FT /Btn /Ff 2 
   /H /N /MK <<
 /BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 158 0 R /Rect [ 382.8504 183.4898 392.8504 193.4898 ] /Subtype /Widget /T (c_81) 
-  /TU (Stray arc \(601\)) /Type /Annot /V /Off
+>> /P 164 0 R /Rect [ 382.8504 177.4898 392.8504 187.4898 ] /Subtype /Widget /T (c_81) 
+  /TU (Visible lack of fusion \(401\)) /Type /Annot /V /Off
 >>
 endobj
 149 0 obj
@@ -1818,8 +1818,8 @@ endobj
 >> /F 4 /FT /Btn /Ff 2 
   /H /N /MK <<
 /BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 158 0 R /Rect [ 42 168.4898 52 178.4898 ] /Subtype /Widget /T (c_82) 
-  /TU (Spatter \(602\)) /Type /Annot /V /Off
+>> /P 164 0 R /Rect [ 42 162.4898 52 172.4898 ] /Subtype /Widget /T (c_82) 
+  /TU (Undercut \(5011/5012\)) /Type /Annot /V /Off
 >>
 endobj
 150 0 obj
@@ -1837,8 +1837,8 @@ endobj
 >> /F 4 /FT /Btn /Ff 2 
   /H /N /MK <<
 /BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 158 0 R /Rect [ 212.4252 168.4898 222.4252 178.4898 ] /Subtype /Widget /T (c_83) 
-  /TU (Temper colours \(610\)) /Type /Annot /V /Off
+>> /P 164 0 R /Rect [ 212.4252 162.4898 222.4252 172.4898 ] /Subtype /Widget /T (c_83) 
+  /TU (Overlap / overflow \(506\)) /Type /Annot /V /Off
 >>
 endobj
 151 0 obj
@@ -1856,66 +1856,180 @@ endobj
 >> /F 4 /FT /Btn /Ff 2 
   /H /N /MK <<
 /BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 158 0 R /Rect [ 382.8504 168.4898 392.8504 178.4898 ] /Subtype /Widget /T (c_84) 
-  /TU (Seam width) /Type /Annot /V /Off
+>> /P 164 0 R /Rect [ 382.8504 162.4898 392.8504 172.4898 ] /Subtype /Widget /T (c_84) 
+  /TU (Burn through \(510\)) /Type /Annot /V /Off
 >>
 endobj
 152 0 obj
-<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 6 0 R >>
+<<
+/AP <<
+/D <<
+/Off 28 0 R /Yes 27 0 R
+>> /N <<
+/Off 26 0 R /Yes 25 0 R
+>> /R <<
+/Off 30 0 R /Yes 29 0 R
+>>
+>> /AS /Off /BS <<
+/S /S /W .6
+>> /F 4 /FT /Btn /Ff 2 
+  /H /N /MK <<
+/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
+>> /P 164 0 R /Rect [ 42 147.4898 52 157.4898 ] /Subtype /Widget /T (c_85) 
+  /TU (Asymmetric fillet weld \(512\)) /Type /Annot /V /Off
+>>
 endobj
 153 0 obj
 <<
-/BBox [ 0 0 441.2756 14 ] /Filter [ /FlateDecode ] /FormType 1 /Length 138 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 152 0 R>> >> 
+/AP <<
+/D <<
+/Off 28 0 R /Yes 27 0 R
+>> /N <<
+/Off 26 0 R /Yes 25 0 R
+>> /R <<
+/Off 30 0 R /Yes 29 0 R
+>>
+>> /AS /Off /BS <<
+/S /S /W .6
+>> /F 4 /FT /Btn /Ff 2 
+  /H /N /MK <<
+/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
+>> /P 164 0 R /Rect [ 212.4252 147.4898 222.4252 157.4898 ] /Subtype /Widget /T (c_86) 
+  /TU (Throat too small / large \(5213/5214\)) /Type /Annot /V /Off
+>>
+endobj
+154 0 obj
+<<
+/AP <<
+/D <<
+/Off 28 0 R /Yes 27 0 R
+>> /N <<
+/Off 26 0 R /Yes 25 0 R
+>> /R <<
+/Off 30 0 R /Yes 29 0 R
+>>
+>> /AS /Off /BS <<
+/S /S /W .6
+>> /F 4 /FT /Btn /Ff 2 
+  /H /N /MK <<
+/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
+>> /P 164 0 R /Rect [ 382.8504 147.4898 392.8504 157.4898 ] /Subtype /Widget /T (c_87) 
+  /TU (Stray arc \(601\)) /Type /Annot /V /Off
+>>
+endobj
+155 0 obj
+<<
+/AP <<
+/D <<
+/Off 28 0 R /Yes 27 0 R
+>> /N <<
+/Off 26 0 R /Yes 25 0 R
+>> /R <<
+/Off 30 0 R /Yes 29 0 R
+>>
+>> /AS /Off /BS <<
+/S /S /W .6
+>> /F 4 /FT /Btn /Ff 2 
+  /H /N /MK <<
+/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
+>> /P 164 0 R /Rect [ 42 132.4898 52 142.4898 ] /Subtype /Widget /T (c_88) 
+  /TU (Spatter \(602\)) /Type /Annot /V /Off
+>>
+endobj
+156 0 obj
+<<
+/AP <<
+/D <<
+/Off 28 0 R /Yes 27 0 R
+>> /N <<
+/Off 26 0 R /Yes 25 0 R
+>> /R <<
+/Off 30 0 R /Yes 29 0 R
+>>
+>> /AS /Off /BS <<
+/S /S /W .6
+>> /F 4 /FT /Btn /Ff 2 
+  /H /N /MK <<
+/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
+>> /P 164 0 R /Rect [ 212.4252 132.4898 222.4252 142.4898 ] /Subtype /Widget /T (c_89) 
+  /TU (Temper colours \(610\)) /Type /Annot /V /Off
+>>
+endobj
+157 0 obj
+<<
+/AP <<
+/D <<
+/Off 28 0 R /Yes 27 0 R
+>> /N <<
+/Off 26 0 R /Yes 25 0 R
+>> /R <<
+/Off 30 0 R /Yes 29 0 R
+>>
+>> /AS /Off /BS <<
+/S /S /W .6
+>> /F 4 /FT /Btn /Ff 2 
+  /H /N /MK <<
+/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
+>> /P 164 0 R /Rect [ 382.8504 132.4898 392.8504 142.4898 ] /Subtype /Widget /T (c_90) 
+  /TU (Seam width) /Type /Annot /V /Off
+>>
+endobj
+158 0 obj
+<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 6 0 R >>
+endobj
+159 0 obj
+<<
+/BBox [ 0 0 441.2756 14 ] /Filter [ /FlateDecode ] /FormType 1 /Length 138 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 158 0 R>> >> 
   /Subtype /Form /Type /XObject
 >>
 stream
 xúMé1AE{NÒOÄ0;LÎ∆lµÖ∆ƒ®ùâZËÒe¨∂¯‡ÁÒπ[óÓ^∫iˆIZ^wÃîKsÔ‚Æ™Õ„ïnƒ-¢Tá‘^í•ô+N	O¯d≠2ÀyÀ®–  õvÁ/ˆÎzR~¬ê’‡ÿ¯s´	L˚Öôj$[ËHáu¶8¯&+endstream
 endobj
-154 0 obj
+160 0 obj
 <<
 /AP <<
-/N 153 0 R
+/N 159 0 R
 >> /BS <<
 /S /S /W .6
 >> /DA (/Helv 8 Tf .1 .1 .1 rg) /DV () /F 4 /FT /Tx 
   /Ff 0 /MK <<
 /BC [ .788235 .803922 .827451 ] /BG [ .94902 .952941 .960784 ]
->> /MaxLen 100 /P 158 0 R /Rect [ 112 147.4898 553.2756 161.4898 ] /Subtype /Widget 
-  /T (t_85) /TU (None other) /Type /Annot /V ()
+>> /MaxLen 100 /P 164 0 R /Rect [ 112 111.4898 553.2756 125.4898 ] /Subtype /Widget 
+  /T (t_91) /TU (None other) /Type /Annot /V ()
 >>
 endobj
-155 0 obj
+161 0 obj
 << /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 6 0 R >>
 endobj
-156 0 obj
+162 0 obj
 <<
-/BBox [ 0 0 511.2756 34 ] /Filter [ /FlateDecode ] /FormType 1 /Length 138 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 155 0 R>> >> 
+/BBox [ 0 0 511.2756 22 ] /Filter [ /FlateDecode ] /FormType 1 /Length 137 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 161 0 R>> >> 
   /Subtype /Form /Type /XObject
 >>
 stream
-xúMé;1D{übN`Ï8ﬁ8-+¥’ $N tH@««°⁄b¸ëGœ√Ωv)‡Ó•WÕ>Iãä◊ùWÂ“‹ªxé°Í∞<^ÈF‹"ä98ƒzIBîV]qZHx¬'´a»5˜-√`∆ õvÁ/ˆÎzR~¬êKpl¸¶	L˚Öôj$[ËHáu¶8ë&+endstream
+xúMNª¬@€Û˛Çê‰.Ω‹JÖ:u !Ò¿ÜD‡Û…múáeŸÊ^ª∏ªı™π'iQ±=I pU∂Êﬁ≈ÛUá∂;=à[Ñáîû$áµÍäÀB¬æ9\Ûﬂ{òr.:\8Æ3ËMôÑó‡ÿÈìÌiòÚΩ≤’h∂–ôNÎL6ß&+endstream
 endobj
-157 0 obj
+163 0 obj
 <<
 /AP <<
-/N 156 0 R
+/N 162 0 R
 >> /BS <<
 /S /S /W .6
 >> /DA (/Helv 0 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
   /Ff 4096 /MK <<
 /BC [ .788235 .803922 .827451 ] /BG [ .94902 .952941 .960784 ]
->> /MaxLen 100 /P 158 0 R /Rect [ 42 91.48976 553.2756 125.4898 ] /Subtype /Widget 
-  /T (t_86) /TU (Which defects cause the most problems today? Any known minimum defect size?) /Type /Annot /V ()
+>> /MaxLen 100 /P 164 0 R /Rect [ 42 67.48976 553.2756 89.48976 ] /Subtype /Widget 
+  /T (t_92) /TU (Which defects cause the most problems today? Any known minimum defect size?) /Type /Annot /V ()
 >>
 endobj
-158 0 obj
+164 0 obj
 <<
-/Annots [ 74 0 R 77 0 R 80 0 R 83 0 R 86 0 R 89 0 R 92 0 R 93 0 R 94 0 R 95 0 R 
-  96 0 R 97 0 R 98 0 R 101 0 R 102 0 R 103 0 R 104 0 R 105 0 R 106 0 R 107 0 R 
-  108 0 R 109 0 R 110 0 R 111 0 R 112 0 R 115 0 R 116 0 R 117 0 R 118 0 R 121 0 R 
-  124 0 R 127 0 R 130 0 R 133 0 R 134 0 R 135 0 R 136 0 R 137 0 R 138 0 R 139 0 R 
+/Annots [ 74 0 R 77 0 R 78 0 R 79 0 R 80 0 R 81 0 R 82 0 R 83 0 R 86 0 R 89 0 R 
+  92 0 R 95 0 R 98 0 R 99 0 R 100 0 R 101 0 R 102 0 R 103 0 R 104 0 R 107 0 R 
+  108 0 R 109 0 R 110 0 R 111 0 R 112 0 R 113 0 R 114 0 R 115 0 R 116 0 R 117 0 R 
+  118 0 R 121 0 R 122 0 R 123 0 R 124 0 R 127 0 R 130 0 R 133 0 R 136 0 R 139 0 R 
   140 0 R 141 0 R 142 0 R 143 0 R 144 0 R 145 0 R 146 0 R 147 0 R 148 0 R 149 0 R 
-  150 0 R 151 0 R 154 0 R 157 0 R ] /Contents 215 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 213 0 R /Resources <<
+  150 0 R 151 0 R 152 0 R 153 0 R 154 0 R 155 0 R 156 0 R 157 0 R 160 0 R 163 0 R ] /Contents 219 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 217 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ] /XObject <<
 /FormXob.9119281ad0b13fadc2a4f1c70f80ddcf 70 0 R
 >>
@@ -1923,120 +2037,6 @@ endobj
   /Trans <<
 
 >> /Type /Page
->>
-endobj
-159 0 obj
-<<
-/AP <<
-/D <<
-/Off 28 0 R /Yes 27 0 R
->> /N <<
-/Off 26 0 R /Yes 25 0 R
->> /R <<
-/Off 30 0 R /Yes 29 0 R
->>
->> /AS /Off /BS <<
-/S /S /W .6
->> /F 4 /FT /Btn /Ff 2 
-  /H /N /MK <<
-/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 210 0 R /Rect [ 42 658.8898 52 668.8898 ] /Subtype /Widget /T (c_87) 
-  /TU (Preferred setup: Separate inspection cell with dedicated camera robot\(s\)) /Type /Annot /V /Off
->>
-endobj
-160 0 obj
-<<
-/AP <<
-/D <<
-/Off 28 0 R /Yes 27 0 R
->> /N <<
-/Off 26 0 R /Yes 25 0 R
->> /R <<
-/Off 30 0 R /Yes 29 0 R
->>
->> /AS /Off /BS <<
-/S /S /W .6
->> /F 4 /FT /Btn /Ff 2 
-  /H /N /MK <<
-/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 210 0 R /Rect [ 171.8189 658.8898 181.8189 668.8898 ] /Subtype /Widget /T (c_88) 
-  /TU (Preferred setup: Static camera, part presented by a robot) /Type /Annot /V /Off
->>
-endobj
-161 0 obj
-<<
-/AP <<
-/D <<
-/Off 28 0 R /Yes 27 0 R
->> /N <<
-/Off 26 0 R /Yes 25 0 R
->> /R <<
-/Off 30 0 R /Yes 29 0 R
->>
->> /AS /Off /BS <<
-/S /S /W .6
->> /F 4 /FT /Btn /Ff 2 
-  /H /N /MK <<
-/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 210 0 R /Rect [ 301.6378 658.8898 311.6378 668.8898 ] /Subtype /Widget /T (c_89) 
-  /TU (Preferred setup: Static multi-camera setup \(no robot\)) /Type /Annot /V /Off
->>
-endobj
-162 0 obj
-<<
-/AP <<
-/D <<
-/Off 28 0 R /Yes 27 0 R
->> /N <<
-/Off 26 0 R /Yes 25 0 R
->> /R <<
-/Off 30 0 R /Yes 29 0 R
->>
->> /AS /Off /BS <<
-/S /S /W .6
->> /F 4 /FT /Btn /Ff 2 
-  /H /N /MK <<
-/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 210 0 R /Rect [ 431.4567 658.8898 441.4567 668.8898 ] /Subtype /Widget /T (c_90) 
-  /TU (Preferred setup: Camera on the welding or handling robot) /Type /Annot /V /Off
->>
-endobj
-163 0 obj
-<<
-/AP <<
-/D <<
-/Off 28 0 R /Yes 27 0 R
->> /N <<
-/Off 26 0 R /Yes 25 0 R
->> /R <<
-/Off 30 0 R /Yes 29 0 R
->>
->> /AS /Off /BS <<
-/S /S /W .6
->> /F 4 /FT /Btn /Ff 2 
-  /H /N /MK <<
-/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 210 0 R /Rect [ 42 636.8898 52 646.8898 ] /Subtype /Widget /T (c_91) 
-  /TU (Preferred setup: Open / please recommend) /Type /Annot /V /Off
->>
-endobj
-164 0 obj
-<<
-/AP <<
-/D <<
-/Off 28 0 R /Yes 27 0 R
->> /N <<
-/Off 26 0 R /Yes 25 0 R
->> /R <<
-/Off 30 0 R /Yes 29 0 R
->>
->> /AS /Off /BS <<
-/S /S /W .6
->> /F 4 /FT /Btn /Ff 2 
-  /H /N /MK <<
-/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 210 0 R /Rect [ 42 604.8898 52 614.8898 ] /Subtype /Widget /T (c_92) 
-  /TU (Who builds or modifies the cell?: IUNA AI \(turnkey cell\)) /Type /Annot /V /Off
 >>
 endobj
 165 0 obj
@@ -2054,8 +2054,8 @@ endobj
 >> /F 4 /FT /Btn /Ff 2 
   /H /N /MK <<
 /BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 210 0 R /Rect [ 169.8189 604.8898 179.8189 614.8898 ] /Subtype /Widget /T (c_93) 
-  /TU (Who builds or modifies the cell?: Our system integrator) /Type /Annot /V /Off
+>> /P 214 0 R /Rect [ 42 658.8898 52 668.8898 ] /Subtype /Widget /T (c_93) 
+  /TU (Preferred setup: Separate inspection cell with dedicated camera robot\(s\)) /Type /Annot /V /Off
 >>
 endobj
 166 0 obj
@@ -2073,8 +2073,8 @@ endobj
 >> /F 4 /FT /Btn /Ff 2 
   /H /N /MK <<
 /BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 210 0 R /Rect [ 297.6378 604.8898 307.6378 614.8898 ] /Subtype /Widget /T (c_94) 
-  /TU (Who builds or modifies the cell?: We do it ourselves) /Type /Annot /V /Off
+>> /P 214 0 R /Rect [ 171.8189 658.8898 181.8189 668.8898 ] /Subtype /Widget /T (c_94) 
+  /TU (Preferred setup: Static camera, part presented by a robot) /Type /Annot /V /Off
 >>
 endobj
 167 0 obj
@@ -2092,195 +2092,228 @@ endobj
 >> /F 4 /FT /Btn /Ff 2 
   /H /N /MK <<
 /BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 210 0 R /Rect [ 425.4567 604.8898 435.4567 614.8898 ] /Subtype /Widget /T (c_95) 
-  /TU (Who builds or modifies the cell?: Not decided yet) /Type /Annot /V /Off
+>> /P 214 0 R /Rect [ 301.6378 658.8898 311.6378 668.8898 ] /Subtype /Widget /T (c_95) 
+  /TU (Preferred setup: Static multi-camera setup \(no robot\)) /Type /Annot /V /Off
 >>
 endobj
 168 0 obj
-<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 6 0 R >>
+<<
+/AP <<
+/D <<
+/Off 28 0 R /Yes 27 0 R
+>> /N <<
+/Off 26 0 R /Yes 25 0 R
+>> /R <<
+/Off 30 0 R /Yes 29 0 R
+>>
+>> /AS /Off /BS <<
+/S /S /W .6
+>> /F 4 /FT /Btn /Ff 2 
+  /H /N /MK <<
+/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
+>> /P 214 0 R /Rect [ 431.4567 658.8898 441.4567 668.8898 ] /Subtype /Widget /T (c_96) 
+  /TU (Preferred setup: Camera on the welding or handling robot) /Type /Annot /V /Off
+>>
 endobj
 169 0 obj
 <<
-/BBox [ 0 0 208.8648 17 ] /Filter [ /FlateDecode ] /FormType 1 /Length 137 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 168 0 R>> >> 
+/AP <<
+/D <<
+/Off 28 0 R /Yes 27 0 R
+>> /N <<
+/Off 26 0 R /Yes 25 0 R
+>> /R <<
+/Off 30 0 R /Yes 29 0 R
+>>
+>> /AS /Off /BS <<
+/S /S /W .6
+>> /F 4 /FT /Btn /Ff 2 
+  /H /N /MK <<
+/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
+>> /P 214 0 R /Rect [ 42 636.8898 52 646.8898 ] /Subtype /Widget /T (c_97) 
+  /TU (Preferred setup: Open / please recommend) /Type /Annot /V /Off
+>>
+endobj
+170 0 obj
+<<
+/AP <<
+/D <<
+/Off 28 0 R /Yes 27 0 R
+>> /N <<
+/Off 26 0 R /Yes 25 0 R
+>> /R <<
+/Off 30 0 R /Yes 29 0 R
+>>
+>> /AS /Off /BS <<
+/S /S /W .6
+>> /F 4 /FT /Btn /Ff 2 
+  /H /N /MK <<
+/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
+>> /P 214 0 R /Rect [ 42 604.8898 52 614.8898 ] /Subtype /Widget /T (c_98) 
+  /TU (Who builds or modifies the cell?: IUNA AI \(turnkey cell\)) /Type /Annot /V /Off
+>>
+endobj
+171 0 obj
+<<
+/AP <<
+/D <<
+/Off 28 0 R /Yes 27 0 R
+>> /N <<
+/Off 26 0 R /Yes 25 0 R
+>> /R <<
+/Off 30 0 R /Yes 29 0 R
+>>
+>> /AS /Off /BS <<
+/S /S /W .6
+>> /F 4 /FT /Btn /Ff 2 
+  /H /N /MK <<
+/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
+>> /P 214 0 R /Rect [ 169.8189 604.8898 179.8189 614.8898 ] /Subtype /Widget /T (c_99) 
+  /TU (Who builds or modifies the cell?: Our system integrator) /Type /Annot /V /Off
+>>
+endobj
+172 0 obj
+<<
+/AP <<
+/D <<
+/Off 28 0 R /Yes 27 0 R
+>> /N <<
+/Off 26 0 R /Yes 25 0 R
+>> /R <<
+/Off 30 0 R /Yes 29 0 R
+>>
+>> /AS /Off /BS <<
+/S /S /W .6
+>> /F 4 /FT /Btn /Ff 2 
+  /H /N /MK <<
+/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
+>> /P 214 0 R /Rect [ 297.6378 604.8898 307.6378 614.8898 ] /Subtype /Widget /T (c_100) 
+  /TU (Who builds or modifies the cell?: We do it ourselves) /Type /Annot /V /Off
+>>
+endobj
+173 0 obj
+<<
+/AP <<
+/D <<
+/Off 28 0 R /Yes 27 0 R
+>> /N <<
+/Off 26 0 R /Yes 25 0 R
+>> /R <<
+/Off 30 0 R /Yes 29 0 R
+>>
+>> /AS /Off /BS <<
+/S /S /W .6
+>> /F 4 /FT /Btn /Ff 2 
+  /H /N /MK <<
+/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
+>> /P 214 0 R /Rect [ 425.4567 604.8898 435.4567 614.8898 ] /Subtype /Widget /T (c_101) 
+  /TU (Who builds or modifies the cell?: Not decided yet) /Type /Annot /V /Off
+>>
+endobj
+174 0 obj
+<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 6 0 R >>
+endobj
+175 0 obj
+<<
+/BBox [ 0 0 208.8648 17 ] /Filter [ /FlateDecode ] /FormType 1 /Length 137 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 174 0 R>> >> 
   /Subtype /Form /Type /XObject
 >>
 stream
 xúUé1A˚º¬/Ÿlv/i9°´Æ !Ò†C‚(‡˘d;(l∂FÊ∞G”∞íŸer√v'Å@≈ŸªπFç^µ5î	€ïnƒìª÷v©°	pù¨úÓxßWÑ˛#:€Äºhw˛`øŒ†'V©d˚37G±Ê˛Bè<5é-t§√:”%;&&endstream
 endobj
-170 0 obj
+176 0 obj
 <<
 /AP <<
-/N 169 0 R
+/N 175 0 R
 >> /BS <<
 /S /S /W .6
 >> /DA (/Helv 9 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
   /Ff 0 /MK <<
 /BC [ .788235 .803922 .827451 ] /BG [ .94902 .952941 .960784 ]
->> /MaxLen 100 /P 210 0 R /Rect [ 42 565.8898 250.8648 582.8898 ] /Subtype /Widget 
-  /T (t_96) /TU (Robot brand\(s\) in the cell) /Type /Annot /V ()
+>> /MaxLen 100 /P 214 0 R /Rect [ 42 565.8898 250.8648 582.8898 ] /Subtype /Widget 
+  /T (t_102) /TU (Robot brand\(s\) in the cell) /Type /Annot /V ()
 >>
 endobj
-171 0 obj
+177 0 obj
 << /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 6 0 R >>
 endobj
-172 0 obj
+178 0 obj
 <<
-/BBox [ 0 0 292.4108 17 ] /Filter [ /FlateDecode ] /FormType 1 /Length 139 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 171 0 R>> >> 
+/BBox [ 0 0 292.4108 17 ] /Filter [ /FlateDecode ] /FormType 1 /Length 139 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 177 0 R>> >> 
   /Subtype /Form /Type /XObject
 >>
 stream
 xúMé1¬@{øb_`l«wg∑D(U
 / :$BœÁÆK±ªÕh¥úûb‡,ñÆ}´¥plO,ç]•U’‚QJ≠–ÜÌN‚aSáLi›÷º(.	W|{O±TéΩ√°ï}X>t∏˛p\g–õî#ñ¬≤„‘ª∞„7zıW„ŸBg:≠3˝@1&9endstream
 endobj
-173 0 obj
+179 0 obj
 <<
 /AP <<
-/N 172 0 R
+/N 178 0 R
 >> /BS <<
 /S /S /W .6
 >> /DA (/Helv 9 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
   /Ff 0 /MK <<
 /BC [ .788235 .803922 .827451 ] /BG [ .94902 .952941 .960784 ]
->> /MaxLen 100 /P 210 0 R /Rect [ 260.8648 565.8898 553.2756 582.8898 ] /Subtype /Widget 
-  /T (t_97) /TU (PLC and fieldbus \(e.g. Siemens / PROFINET\)) /Type /Annot /V ()
->>
-endobj
-174 0 obj
-<<
-/AP <<
-/D <<
-/Off 28 0 R /Yes 27 0 R
->> /N <<
-/Off 26 0 R /Yes 25 0 R
->> /R <<
-/Off 30 0 R /Yes 29 0 R
->>
->> /AS /Off /BS <<
-/S /S /W .6
->> /F 4 /FT /Btn /Ff 2 
-  /H /N /MK <<
-/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 210 0 R /Rect [ 42 534.8898 52 544.8898 ] /Subtype /Widget /T (c_98) 
-  /TU (Additional requirements: Rework / repair station with display) /Type /Annot /V /Off
->>
-endobj
-175 0 obj
-<<
-/AP <<
-/D <<
-/Off 28 0 R /Yes 27 0 R
->> /N <<
-/Off 26 0 R /Yes 25 0 R
->> /R <<
-/Off 30 0 R /Yes 29 0 R
->>
->> /AS /Off /BS <<
-/S /S /W .6
->> /F 4 /FT /Btn /Ff 2 
-  /H /N /MK <<
-/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 210 0 R /Rect [ 212.4252 534.8898 222.4252 544.8898 ] /Subtype /Widget /T (c_99) 
-  /TU (Additional requirements: Data connection to MES / database) /Type /Annot /V /Off
->>
-endobj
-176 0 obj
-<<
-/AP <<
-/D <<
-/Off 28 0 R /Yes 27 0 R
->> /N <<
-/Off 26 0 R /Yes 25 0 R
->> /R <<
-/Off 30 0 R /Yes 29 0 R
->>
->> /AS /Off /BS <<
-/S /S /W .6
->> /F 4 /FT /Btn /Ff 2 
-  /H /N /MK <<
-/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 210 0 R /Rect [ 382.8504 534.8898 392.8504 544.8898 ] /Subtype /Widget /T (c_100) 
-  /TU (Additional requirements: Part tracking \(QR / Data Matrix\)) /Type /Annot /V /Off
->>
-endobj
-177 0 obj
-<<
-/AP <<
-/D <<
-/Off 28 0 R /Yes 27 0 R
->> /N <<
-/Off 26 0 R /Yes 25 0 R
->> /R <<
-/Off 30 0 R /Yes 29 0 R
->>
->> /AS /Off /BS <<
-/S /S /W .6
->> /F 4 /FT /Btn /Ff 2 
-  /H /N /MK <<
-/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 210 0 R /Rect [ 42 519.8898 52 529.8898 ] /Subtype /Widget /T (c_101) 
-  /TU (Additional requirements: Statistics and reports) /Type /Annot /V /Off
->>
-endobj
-178 0 obj
-<<
-/AP <<
-/D <<
-/Off 28 0 R /Yes 27 0 R
->> /N <<
-/Off 26 0 R /Yes 25 0 R
->> /R <<
-/Off 30 0 R /Yes 29 0 R
->>
->> /AS /Off /BS <<
-/S /S /W .6
->> /F 4 /FT /Btn /Ff 2 
-  /H /N /MK <<
-/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 210 0 R /Rect [ 212.4252 519.8898 222.4252 529.8898 ] /Subtype /Widget /T (c_102) 
-  /TU (Additional requirements: Assembly checks \(holes, nuts, clips ...\)) /Type /Annot /V /Off
->>
-endobj
-179 0 obj
-<<
-/AP <<
-/D <<
-/Off 28 0 R /Yes 27 0 R
->> /N <<
-/Off 26 0 R /Yes 25 0 R
->> /R <<
-/Off 30 0 R /Yes 29 0 R
->>
->> /AS /Off /BS <<
-/S /S /W .6
->> /F 4 /FT /Btn /Ff 2 
-  /H /N /MK <<
-/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 210 0 R /Rect [ 382.8504 519.8898 392.8504 529.8898 ] /Subtype /Widget /T (c_103) 
-  /TU (Additional requirements: Remote support access) /Type /Annot /V /Off
+>> /MaxLen 100 /P 214 0 R /Rect [ 260.8648 565.8898 553.2756 582.8898 ] /Subtype /Widget 
+  /T (t_103) /TU (PLC and fieldbus \(e.g. Siemens / PROFINET\)) /Type /Annot /V ()
 >>
 endobj
 180 0 obj
-<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 6 0 R >>
+<<
+/AP <<
+/D <<
+/Off 28 0 R /Yes 27 0 R
+>> /N <<
+/Off 26 0 R /Yes 25 0 R
+>> /R <<
+/Off 30 0 R /Yes 29 0 R
+>>
+>> /AS /Off /BS <<
+/S /S /W .6
+>> /F 4 /FT /Btn /Ff 2 
+  /H /N /MK <<
+/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
+>> /P 214 0 R /Rect [ 42 534.8898 52 544.8898 ] /Subtype /Widget /T (c_104) 
+  /TU (Additional requirements: Rework / repair station with display) /Type /Annot /V /Off
+>>
 endobj
 181 0 obj
 <<
-/BBox [ 0 0 511.2756 17 ] /Filter [ /FlateDecode ] /FormType 1 /Length 138 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 180 0 R>> >> 
-  /Subtype /Form /Type /XObject
+/AP <<
+/D <<
+/Off 28 0 R /Yes 27 0 R
+>> /N <<
+/Off 26 0 R /Yes 25 0 R
+>> /R <<
+/Off 30 0 R /Yes 29 0 R
 >>
-stream
-xúMé;¬@D{übN`Ï];ÎmâP™ $N tHÑéè∑K1˛iÙ<‹≠Kw/›4˚$-€ìWÂ“‹ªxé°Í–ÜÌN‚Q™ÉCj/Ià“ÃóÖÑ'|≥VπÊægTËƒ6(:\8Æ3ËM˘	C.¡±ÛÁ’òˆΩ2’H∂–ôNÎL9x&.endstream
+>> /AS /Off /BS <<
+/S /S /W .6
+>> /F 4 /FT /Btn /Ff 2 
+  /H /N /MK <<
+/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
+>> /P 214 0 R /Rect [ 297.6378 534.8898 307.6378 544.8898 ] /Subtype /Widget /T (c_105) 
+  /TU (Additional requirements: Data connection to MES / database) /Type /Annot /V /Off
+>>
 endobj
 182 0 obj
 <<
 /AP <<
-/N 181 0 R
->> /BS <<
+/D <<
+/Off 28 0 R /Yes 27 0 R
+>> /N <<
+/Off 26 0 R /Yes 25 0 R
+>> /R <<
+/Off 30 0 R /Yes 29 0 R
+>>
+>> /AS /Off /BS <<
 /S /S /W .6
->> /DA (/Helv 9 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
-  /Ff 0 /MK <<
-/BC [ .788235 .803922 .827451 ] /BG [ .94902 .952941 .960784 ]
->> /MaxLen 100 /P 210 0 R /Rect [ 42 480.8898 553.2756 497.8898 ] /Subtype /Widget 
-  /T (t_104) /TU (Space constraints, light conditions, other remarks) /Type /Annot /V ()
+>> /F 4 /FT /Btn /Ff 2 
+  /H /N /MK <<
+/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
+>> /P 214 0 R /Rect [ 42 519.8898 52 529.8898 ] /Subtype /Widget /T (c_106) 
+  /TU (Additional requirements: Part tracking \(QR / Data Matrix\)) /Type /Annot /V /Off
 >>
 endobj
 183 0 obj
@@ -2298,65 +2331,32 @@ endobj
 >> /F 4 /FT /Btn /Ff 2 
   /H /N /MK <<
 /BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 210 0 R /Rect [ 42 413.8898 52 423.8898 ] /Subtype /Widget /T (c_105) 
-  /TU (How are the welds inspected today?: Visual check by operators) /Type /Annot /V /Off
+>> /P 214 0 R /Rect [ 297.6378 519.8898 307.6378 529.8898 ] /Subtype /Widget /T (c_107) 
+  /TU (Additional requirements: Assembly checks \(holes, nuts, clips ...\)) /Type /Annot /V /Off
 >>
 endobj
 184 0 obj
-<<
-/AP <<
-/D <<
-/Off 28 0 R /Yes 27 0 R
->> /N <<
-/Off 26 0 R /Yes 25 0 R
->> /R <<
-/Off 30 0 R /Yes 29 0 R
->>
->> /AS /Off /BS <<
-/S /S /W .6
->> /F 4 /FT /Btn /Ff 2 
-  /H /N /MK <<
-/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 210 0 R /Rect [ 212.4252 413.8898 222.4252 423.8898 ] /Subtype /Widget /T (c_106) 
-  /TU (How are the welds inspected today?: Random sampling / cut sections) /Type /Annot /V /Off
->>
+<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 6 0 R >>
 endobj
 185 0 obj
 <<
-/AP <<
-/D <<
-/Off 28 0 R /Yes 27 0 R
->> /N <<
-/Off 26 0 R /Yes 25 0 R
->> /R <<
-/Off 30 0 R /Yes 29 0 R
+/BBox [ 0 0 511.2756 17 ] /Filter [ /FlateDecode ] /FormType 1 /Length 138 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 184 0 R>> >> 
+  /Subtype /Form /Type /XObject
 >>
->> /AS /Off /BS <<
-/S /S /W .6
->> /F 4 /FT /Btn /Ff 2 
-  /H /N /MK <<
-/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 210 0 R /Rect [ 382.8504 413.8898 392.8504 423.8898 ] /Subtype /Widget /T (c_107) 
-  /TU (How are the welds inspected today?: Laser / 3D system) /Type /Annot /V /Off
->>
+stream
+xúMé;¬@D{übN`Ï];ÎmâP™ $N tHÑéè∑K1˛iÙ<‹≠Kw/›4˚$-€ìWÂ“‹ªxé°Í–ÜÌN‚Q™ÉCj/Ià“ÃóÖÑ'|≥VπÊægTËƒ6(:\8Æ3ËM˘	C.¡±ÛÁ’òˆΩ2’H∂–ôNÎL9x&.endstream
 endobj
 186 0 obj
 <<
 /AP <<
-/D <<
-/Off 28 0 R /Yes 27 0 R
->> /N <<
-/Off 26 0 R /Yes 25 0 R
->> /R <<
-/Off 30 0 R /Yes 29 0 R
->>
->> /AS /Off /BS <<
+/N 185 0 R
+>> /BS <<
 /S /S /W .6
->> /F 4 /FT /Btn /Ff 2 
-  /H /N /MK <<
-/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 210 0 R /Rect [ 42 398.8898 52 408.8898 ] /Subtype /Widget /T (c_108) 
-  /TU (How are the welds inspected today?: Camera system) /Type /Annot /V /Off
+>> /DA (/Helv 9 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
+  /Ff 0 /MK <<
+/BC [ .788235 .803922 .827451 ] /BG [ .94902 .952941 .960784 ]
+>> /MaxLen 100 /P 214 0 R /Rect [ 42 480.8898 553.2756 497.8898 ] /Subtype /Widget 
+  /T (t_108) /TU (Space constraints, light conditions, other remarks) /Type /Annot /V ()
 >>
 endobj
 187 0 obj
@@ -2374,40 +2374,116 @@ endobj
 >> /F 4 /FT /Btn /Ff 2 
   /H /N /MK <<
 /BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 210 0 R /Rect [ 212.4252 398.8898 222.4252 408.8898 ] /Subtype /Widget /T (c_109) 
-  /TU (How are the welds inspected today?: Not inspected) /Type /Annot /V /Off
+>> /P 214 0 R /Rect [ 42 413.8898 52 423.8898 ] /Subtype /Widget /T (c_109) 
+  /TU (How are the welds inspected today?: Visual check by operators) /Type /Annot /V /Off
 >>
 endobj
 188 0 obj
-<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 6 0 R >>
+<<
+/AP <<
+/D <<
+/Off 28 0 R /Yes 27 0 R
+>> /N <<
+/Off 26 0 R /Yes 25 0 R
+>> /R <<
+/Off 30 0 R /Yes 29 0 R
+>>
+>> /AS /Off /BS <<
+/S /S /W .6
+>> /F 4 /FT /Btn /Ff 2 
+  /H /N /MK <<
+/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
+>> /P 214 0 R /Rect [ 212.4252 413.8898 222.4252 423.8898 ] /Subtype /Widget /T (c_110) 
+  /TU (How are the welds inspected today?: Random sampling / cut sections) /Type /Annot /V /Off
+>>
 endobj
 189 0 obj
 <<
-/BBox [ 0 0 441.2756 14 ] /Filter [ /FlateDecode ] /FormType 1 /Length 138 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 188 0 R>> >> 
+/AP <<
+/D <<
+/Off 28 0 R /Yes 27 0 R
+>> /N <<
+/Off 26 0 R /Yes 25 0 R
+>> /R <<
+/Off 30 0 R /Yes 29 0 R
+>>
+>> /AS /Off /BS <<
+/S /S /W .6
+>> /F 4 /FT /Btn /Ff 2 
+  /H /N /MK <<
+/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
+>> /P 214 0 R /Rect [ 382.8504 413.8898 392.8504 423.8898 ] /Subtype /Widget /T (c_111) 
+  /TU (How are the welds inspected today?: Laser / 3D system) /Type /Annot /V /Off
+>>
+endobj
+190 0 obj
+<<
+/AP <<
+/D <<
+/Off 28 0 R /Yes 27 0 R
+>> /N <<
+/Off 26 0 R /Yes 25 0 R
+>> /R <<
+/Off 30 0 R /Yes 29 0 R
+>>
+>> /AS /Off /BS <<
+/S /S /W .6
+>> /F 4 /FT /Btn /Ff 2 
+  /H /N /MK <<
+/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
+>> /P 214 0 R /Rect [ 42 398.8898 52 408.8898 ] /Subtype /Widget /T (c_112) 
+  /TU (How are the welds inspected today?: Camera system) /Type /Annot /V /Off
+>>
+endobj
+191 0 obj
+<<
+/AP <<
+/D <<
+/Off 28 0 R /Yes 27 0 R
+>> /N <<
+/Off 26 0 R /Yes 25 0 R
+>> /R <<
+/Off 30 0 R /Yes 29 0 R
+>>
+>> /AS /Off /BS <<
+/S /S /W .6
+>> /F 4 /FT /Btn /Ff 2 
+  /H /N /MK <<
+/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
+>> /P 214 0 R /Rect [ 212.4252 398.8898 222.4252 408.8898 ] /Subtype /Widget /T (c_113) 
+  /TU (How are the welds inspected today?: Not inspected) /Type /Annot /V /Off
+>>
+endobj
+192 0 obj
+<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 6 0 R >>
+endobj
+193 0 obj
+<<
+/BBox [ 0 0 441.2756 14 ] /Filter [ /FlateDecode ] /FormType 1 /Length 138 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 192 0 R>> >> 
   /Subtype /Form /Type /XObject
 >>
 stream
 xúMé1AE{NÒOÄ0;LÎ∆lµÖ∆ƒ®ùâZËÒe¨∂¯‡ÁÒπ[óÓ^∫iˆIZ^wÃîKsÔ‚Æ™Õ„ïnƒ-¢Tá‘^í•ô+N	O¯d≠2ÀyÀ®–  õvÁ/ˆÎzR~¬ê’‡ÿ¯s´	L˚Öôj$[ËHáu¶8¯&+endstream
 endobj
-190 0 obj
+194 0 obj
 <<
 /AP <<
-/N 189 0 R
+/N 193 0 R
 >> /BS <<
 /S /S /W .6
 >> /DA (/Helv 8 Tf .1 .1 .1 rg) /DV () /F 4 /FT /Tx 
   /Ff 0 /MK <<
 /BC [ .788235 .803922 .827451 ] /BG [ .94902 .952941 .960784 ]
->> /MaxLen 100 /P 210 0 R /Rect [ 112 377.8898 553.2756 391.8898 ] /Subtype /Widget 
-  /T (t_110) /TU (How are the welds inspected today? other) /Type /Annot /V ()
+>> /MaxLen 100 /P 214 0 R /Rect [ 112 377.8898 553.2756 391.8898 ] /Subtype /Widget 
+  /T (t_114) /TU (How are the welds inspected today? other) /Type /Annot /V ()
 >>
 endobj
-191 0 obj
+195 0 obj
 << /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 6 0 R >>
 endobj
-192 0 obj
+196 0 obj
 <<
-/BBox [ 0 0 156.6486 17 ] /Filter [ /FlateDecode ] /FormType 1 /Length 137 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 191 0 R>> >> 
+/BBox [ 0 0 156.6486 17 ] /Filter [ /FlateDecode ] /FormType 1 /Length 137 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 195 0 R>> >> 
   /Subtype /Form /Type /XObject
 >>
 stream
@@ -2415,118 +2491,42 @@ xúUé11{øb_`«Iúñ∫Í
 / :$éûª€åFÀ›∫(∏Ìñb´47¨wR©\Õ´™XS 5¨W∫7wÕÏíªÜ¿µYI8Õ$\ÒéŒ
 ˘WT∂!y—Ó¸¡~ô@OJ¨¯¶Î.éd!˛Bè85éÕt§√2—ÿ%endstream
 endobj
-193 0 obj
+197 0 obj
 <<
 /AP <<
-/N 192 0 R
+/N 196 0 R
 >> /BS <<
 /S /S /W .6
 >> /DA (/Helv 9 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
   /Ff 0 /MK <<
 /BC [ .788235 .803922 .827451 ] /BG [ .94902 .952941 .960784 ]
->> /MaxLen 100 /P 210 0 R /Rect [ 42 338.8898 198.6486 355.8898 ] /Subtype /Widget 
-  /T (t_111) /TU (Number of inspectors per shift \(approx.\)) /Type /Annot /V ()
+>> /MaxLen 100 /P 214 0 R /Rect [ 42 338.8898 198.6486 355.8898 ] /Subtype /Widget 
+  /T (t_115) /TU (Number of inspectors per shift \(approx.\)) /Type /Annot /V ()
 >>
 endobj
-194 0 obj
+198 0 obj
 << /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 6 0 R >>
 endobj
-195 0 obj
+199 0 obj
 <<
-/BBox [ 0 0 344.627 17 ] /Filter [ /FlateDecode ] /FormType 1 /Length 137 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 194 0 R>> >> 
+/BBox [ 0 0 344.627 17 ] /Filter [ /FlateDecode ] /FormType 1 /Length 137 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 198 0 R>> >> 
   /Subtype /Form /Type /XObject
 >>
 stream
 xúUé;¬@D{übN‡xmÔØ%B©R!q†C"p|÷cK÷¯Èq˜.
 ÓYªß±ã‘ÊÿÔ$ò;-Ω¥,÷≠"UÏW∫◊÷‘2∏çªéˇ¶’s¬i!·Ç˜òÜH‰èPÿÉÒ¢È¸¡aùAOJ¨àò+ÎO[iDˇBè°Zmt\g˙◊%≥endstream
 endobj
-196 0 obj
+200 0 obj
 <<
 /AP <<
-/N 195 0 R
+/N 199 0 R
 >> /BS <<
 /S /S /W .6
 >> /DA (/Helv 9 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
   /Ff 0 /MK <<
 /BC [ .788235 .803922 .827451 ] /BG [ .94902 .952941 .960784 ]
->> /MaxLen 100 /P 210 0 R /Rect [ 208.6486 338.8898 553.2756 355.8898 ] /Subtype /Widget 
-  /T (t_112) /TU (Main issue today \(escapes, false rejects, cost, documentation ...\)) /Type /Annot /V ()
->>
-endobj
-197 0 obj
-<<
-/AP <<
-/D <<
-/Off 28 0 R /Yes 27 0 R
->> /N <<
-/Off 26 0 R /Yes 25 0 R
->> /R <<
-/Off 30 0 R /Yes 29 0 R
->>
->> /AS /Off /BS <<
-/S /S /W .6
->> /F 4 /FT /Btn /Ff 2 
-  /H /N /MK <<
-/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 210 0 R /Rect [ 42 262.2898 52 272.2898 ] /Subtype /Widget /T (c_113) 
-  /TU (Photos of the part and the welds) /Type /Annot /V /Off
->>
-endobj
-198 0 obj
-<<
-/AP <<
-/D <<
-/Off 28 0 R /Yes 27 0 R
->> /N <<
-/Off 26 0 R /Yes 25 0 R
->> /R <<
-/Off 30 0 R /Yes 29 0 R
->>
->> /AS /Off /BS <<
-/S /S /W .6
->> /F 4 /FT /Btn /Ff 2 
-  /H /N /MK <<
-/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 210 0 R /Rect [ 212.4252 262.2898 222.4252 272.2898 ] /Subtype /Widget /T (c_114) 
-  /TU (Video of the current station / line) /Type /Annot /V /Off
->>
-endobj
-199 0 obj
-<<
-/AP <<
-/D <<
-/Off 28 0 R /Yes 27 0 R
->> /N <<
-/Off 26 0 R /Yes 25 0 R
->> /R <<
-/Off 30 0 R /Yes 29 0 R
->>
->> /AS /Off /BS <<
-/S /S /W .6
->> /F 4 /FT /Btn /Ff 2 
-  /H /N /MK <<
-/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 210 0 R /Rect [ 382.8504 262.2898 392.8504 272.2898 ] /Subtype /Widget /T (c_115) 
-  /TU (CAD model \(STEP\)) /Type /Annot /V /Off
->>
-endobj
-200 0 obj
-<<
-/AP <<
-/D <<
-/Off 28 0 R /Yes 27 0 R
->> /N <<
-/Off 26 0 R /Yes 25 0 R
->> /R <<
-/Off 30 0 R /Yes 29 0 R
->>
->> /AS /Off /BS <<
-/S /S /W .6
->> /F 4 /FT /Btn /Ff 2 
-  /H /N /MK <<
-/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 210 0 R /Rect [ 42 247.2898 52 257.2898 ] /Subtype /Widget /T (c_116) 
-  /TU (Drawing with weld specification) /Type /Annot /V /Off
+>> /MaxLen 100 /P 214 0 R /Rect [ 208.6486 338.8898 553.2756 355.8898 ] /Subtype /Widget 
+  /T (t_116) /TU (Main issue today \(escapes, false rejects, cost, documentation ...\)) /Type /Annot /V ()
 >>
 endobj
 201 0 obj
@@ -2544,8 +2544,8 @@ endobj
 >> /F 4 /FT /Btn /Ff 2 
   /H /N /MK <<
 /BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 210 0 R /Rect [ 212.4252 247.2898 222.4252 257.2898 ] /Subtype /Widget /T (c_117) 
-  /TU (Examples of typical defects) /Type /Annot /V /Off
+>> /P 214 0 R /Rect [ 42 262.2898 52 272.2898 ] /Subtype /Widget /T (c_117) 
+  /TU (Photos of the part and the welds) /Type /Annot /V /Off
 >>
 endobj
 202 0 obj
@@ -2563,8 +2563,8 @@ endobj
 >> /F 4 /FT /Btn /Ff 2 
   /H /N /MK <<
 /BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 210 0 R /Rect [ 382.8504 247.2898 392.8504 257.2898 ] /Subtype /Widget /T (c_118) 
-  /TU (Layout of the cell / line) /Type /Annot /V /Off
+>> /P 214 0 R /Rect [ 212.4252 262.2898 222.4252 272.2898 ] /Subtype /Widget /T (c_118) 
+  /TU (Video of the current station / line) /Type /Annot /V /Off
 >>
 endobj
 203 0 obj
@@ -2582,8 +2582,8 @@ endobj
 >> /F 4 /FT /Btn /Ff 2 
   /H /N /MK <<
 /BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 210 0 R /Rect [ 42 212.2898 52 222.2898 ] /Subtype /Widget /T (c_119) 
-  /TU (Sample parts for a free demo at our site: Parts with real weld defects) /Type /Annot /V /Off
+>> /P 214 0 R /Rect [ 382.8504 262.2898 392.8504 272.2898 ] /Subtype /Widget /T (c_119) 
+  /TU (CAD model \(STEP\)) /Type /Annot /V /Off
 >>
 endobj
 204 0 obj
@@ -2601,8 +2601,8 @@ endobj
 >> /F 4 /FT /Btn /Ff 2 
   /H /N /MK <<
 /BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 210 0 R /Rect [ 212.4252 212.2898 222.4252 222.2898 ] /Subtype /Widget /T (c_120) 
-  /TU (Sample parts for a free demo at our site: Can provide OK parts only) /Type /Annot /V /Off
+>> /P 214 0 R /Rect [ 42 247.2898 52 257.2898 ] /Subtype /Widget /T (c_120) 
+  /TU (Drawing with weld specification) /Type /Annot /V /Off
 >>
 endobj
 205 0 obj
@@ -2620,8 +2620,8 @@ endobj
 >> /F 4 /FT /Btn /Ff 2 
   /H /N /MK <<
 /BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 210 0 R /Rect [ 382.8504 212.2898 392.8504 222.2898 ] /Subtype /Widget /T (c_121) 
-  /TU (Sample parts for a free demo at our site: No samples available yet) /Type /Annot /V /Off
+>> /P 214 0 R /Rect [ 212.4252 247.2898 222.4252 257.2898 ] /Subtype /Widget /T (c_121) 
+  /TU (Examples of typical defects) /Type /Annot /V /Off
 >>
 endobj
 206 0 obj
@@ -2639,8 +2639,8 @@ endobj
 >> /F 4 /FT /Btn /Ff 2 
   /H /N /MK <<
 /BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 210 0 R /Rect [ 42 153.6898 52 163.6898 ] /Subtype /Widget /T (c_122) 
-  /TU (Non-disclosure agreement \(NDA\) before sharing drawings, CAD or images: Not required at this stage) /Type /Annot /V /Off
+>> /P 214 0 R /Rect [ 382.8504 247.2898 392.8504 257.2898 ] /Subtype /Widget /T (c_122) 
+  /TU (Layout of the cell / line) /Type /Annot /V /Off
 >>
 endobj
 207 0 obj
@@ -2658,8 +2658,8 @@ endobj
 >> /F 4 /FT /Btn /Ff 2 
   /H /N /MK <<
 /BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 210 0 R /Rect [ 212.4252 153.6898 222.4252 163.6898 ] /Subtype /Widget /T (c_123) 
-  /TU (Non-disclosure agreement \(NDA\) before sharing drawings, CAD or images: We will send you our NDA) /Type /Annot /V /Off
+>> /P 214 0 R /Rect [ 42 212.2898 52 222.2898 ] /Subtype /Widget /T (c_123) 
+  /TU (Sample parts for a free demo at our site: Parts with real weld defects) /Type /Annot /V /Off
 >>
 endobj
 208 0 obj
@@ -2677,23 +2677,99 @@ endobj
 >> /F 4 /FT /Btn /Ff 2 
   /H /N /MK <<
 /BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 210 0 R /Rect [ 382.8504 153.6898 392.8504 163.6898 ] /Subtype /Widget /T (c_124) 
-  /TU (Non-disclosure agreement \(NDA\) before sharing drawings, CAD or images: We use the IUNA AI NDA template) /Type /Annot /V /Off
+>> /P 214 0 R /Rect [ 212.4252 212.2898 222.4252 222.2898 ] /Subtype /Widget /T (c_124) 
+  /TU (Sample parts for a free demo at our site: Can provide OK parts only) /Type /Annot /V /Off
 >>
 endobj
 209 0 obj
+<<
+/AP <<
+/D <<
+/Off 28 0 R /Yes 27 0 R
+>> /N <<
+/Off 26 0 R /Yes 25 0 R
+>> /R <<
+/Off 30 0 R /Yes 29 0 R
+>>
+>> /AS /Off /BS <<
+/S /S /W .6
+>> /F 4 /FT /Btn /Ff 2 
+  /H /N /MK <<
+/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
+>> /P 214 0 R /Rect [ 382.8504 212.2898 392.8504 222.2898 ] /Subtype /Widget /T (c_125) 
+  /TU (Sample parts for a free demo at our site: No samples available yet) /Type /Annot /V /Off
+>>
+endobj
+210 0 obj
+<<
+/AP <<
+/D <<
+/Off 28 0 R /Yes 27 0 R
+>> /N <<
+/Off 26 0 R /Yes 25 0 R
+>> /R <<
+/Off 30 0 R /Yes 29 0 R
+>>
+>> /AS /Off /BS <<
+/S /S /W .6
+>> /F 4 /FT /Btn /Ff 2 
+  /H /N /MK <<
+/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
+>> /P 214 0 R /Rect [ 42 153.6898 52 163.6898 ] /Subtype /Widget /T (c_126) 
+  /TU (Non-disclosure agreement \(NDA\) before sharing drawings, CAD or images: Not required at this stage) /Type /Annot /V /Off
+>>
+endobj
+211 0 obj
+<<
+/AP <<
+/D <<
+/Off 28 0 R /Yes 27 0 R
+>> /N <<
+/Off 26 0 R /Yes 25 0 R
+>> /R <<
+/Off 30 0 R /Yes 29 0 R
+>>
+>> /AS /Off /BS <<
+/S /S /W .6
+>> /F 4 /FT /Btn /Ff 2 
+  /H /N /MK <<
+/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
+>> /P 214 0 R /Rect [ 212.4252 153.6898 222.4252 163.6898 ] /Subtype /Widget /T (c_127) 
+  /TU (Non-disclosure agreement \(NDA\) before sharing drawings, CAD or images: We will send you our NDA) /Type /Annot /V /Off
+>>
+endobj
+212 0 obj
+<<
+/AP <<
+/D <<
+/Off 28 0 R /Yes 27 0 R
+>> /N <<
+/Off 26 0 R /Yes 25 0 R
+>> /R <<
+/Off 30 0 R /Yes 29 0 R
+>>
+>> /AS /Off /BS <<
+/S /S /W .6
+>> /F 4 /FT /Btn /Ff 2 
+  /H /N /MK <<
+/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
+>> /P 214 0 R /Rect [ 382.8504 153.6898 392.8504 163.6898 ] /Subtype /Widget /T (c_128) 
+  /TU (Non-disclosure agreement \(NDA\) before sharing drawings, CAD or images: We use the IUNA AI NDA template) /Type /Annot /V /Off
+>>
+endobj
+213 0 obj
 <<
 /A <<
 /S /URI /Type /Action /URI (https://www.iuna.ai/documents/IUNA_AI_Mutual_NDA_EN.docx)
 >> /Border [ 0 0 0 ] /Rect [ 138.464 132.6898 340.752 144.6898 ] /Subtype /Link /Type /Annot
 >>
 endobj
-210 0 obj
+214 0 obj
 <<
-/Annots [ 159 0 R 160 0 R 161 0 R 162 0 R 163 0 R 164 0 R 165 0 R 166 0 R 167 0 R 170 0 R 
-  173 0 R 174 0 R 175 0 R 176 0 R 177 0 R 178 0 R 179 0 R 182 0 R 183 0 R 184 0 R 
-  185 0 R 186 0 R 187 0 R 190 0 R 193 0 R 196 0 R 197 0 R 198 0 R 199 0 R 200 0 R 
-  201 0 R 202 0 R 203 0 R 204 0 R 205 0 R 206 0 R 207 0 R 208 0 R 209 0 R ] /Contents 216 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 213 0 R /Resources <<
+/Annots [ 165 0 R 166 0 R 167 0 R 168 0 R 169 0 R 170 0 R 171 0 R 172 0 R 173 0 R 176 0 R 
+  179 0 R 180 0 R 181 0 R 182 0 R 183 0 R 186 0 R 187 0 R 188 0 R 189 0 R 190 0 R 
+  191 0 R 194 0 R 197 0 R 200 0 R 201 0 R 202 0 R 203 0 R 204 0 R 205 0 R 206 0 R 
+  207 0 R 208 0 R 209 0 R 210 0 R 211 0 R 212 0 R 213 0 R ] /Contents 220 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 217 0 R /Resources <<
 /ExtGState <<
 /gRLs0 <<
 /ca .3
@@ -2709,44 +2785,44 @@ endobj
 >> /Type /Page
 >>
 endobj
-211 0 obj
+215 0 obj
 <<
-/AcroForm 217 0 R /PageMode /UseNone /Pages 213 0 R /Type /Catalog
+/AcroForm 221 0 R /PageMode /UseNone /Pages 217 0 R /Type /Catalog
 >>
 endobj
-212 0 obj
+216 0 obj
 <<
-/Author (IUNA AI Systems GmbH) /CreationDate (D:20261215093227+00'00') /Creator (anonymous) /Keywords () /ModDate (D:20261215093227+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+/Author (IUNA AI Systems GmbH) /CreationDate (D:20261215093500+00'00') /Creator (anonymous) /Keywords () /ModDate (D:20261215093500+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
   /Subject (Pre-qualification questionnaire for a budget quote) /Title (IUNA AI - Weld Inspection Project Questionnaire) /Trapped /False
 >>
 endobj
-213 0 obj
+217 0 obj
 <<
-/Count 3 /Kids [ 69 0 R 158 0 R 210 0 R ] /Type /Pages
+/Count 3 /Kids [ 69 0 R 164 0 R 214 0 R ] /Type /Pages
 >>
 endobj
-214 0 obj
+218 0 obj
 <<
 /Filter [ /ASCII85Decode /FlateDecode ] /Length 3419
 >>
 stream
 Gau`W>BA:R(4P^ZTgtbX@GQ=!QWXRsW+'??A86:gGYu*'Baqd5[QC1\p;cWaAQs2!J50Pi6e.u:O`ernFM;gY*.e7e8)"!@3C5AOdBdnG#Xt(q6oa>mnf<%!\\LKNdRYK#,b0r5@7"'a"fe^@"[!\1K&\hIO[oV0Gp+A'J1?9(:DPpI3?u0Od8/rQ_0"O.rj!YtBW&-Q-aAIO`$pS\`6M0M`O#0Ab5YBmED!'0,qG.[f1Z_gWcbsTOl@n"j<9is]dsug(Ou\gJ_V"Y7C5KQ_Z:X6PKjG'&nP+lAW@i1V6Uh^>LZlB2S(Hd790<r+49tVWm*dPFep.SbJ2HdPA[ANGbd2<_mD@/bQLX"_D.)QOhf9Sreih>I-CZOdbh!>Mfpu3<ba/$3YF#gX"2_n0>"LjA!Ie_Qb*UH>uTmk;(Hajl^c8HNDWmjC?&e5@k:duK0dJ]*b",4iEU"5/;K[RY)UpNXn7lrA<uW1VahOVcXH/#8l_K),>`*b7iPU40`"W6Xu=?<as^=9"(A;>L!cO3kG#U<IRW^i]N.Q^BUR!%o9#X:(/',2%Ia%I&"81.eo16tn/$SXIm#]$dMXf(;8^"0i@>aA*3`2S=4aJ++)Wt2MY5>]g8\U^,8cSWX_uKu[7>##2YA^'9-J8Qk%X^lf]>b+TlQ---1fh#VY`2K#^-]jY#r)!/%(+cC\THMLK_O3,iZ`[*?:mV?(02$2F_W:jsT?r.dW+)<@\FYV>q2d0_\$q)cW/sk]Tl_AW;u_>Z;k6N4#hR#,U7V:VflsU%fCiF>5);.)Jir9lbA.Mq"28#O8eL"cZ^^RP0Xm2hcu0Y](h0<h&JmJ5BiNb_2goF^"\'^^3d<MK!$V$A"gX!$Tq5<fdhH"q+p=Lomon&B`u'm@eb:E[1dodrYC<`^(/gY@118$5#<Ep=BkOLX53OQqo!%DN)WR_sKtF:Gq$SJk8?5EfY5!QL-o7$R`A)1HP2)qq@nT^iL@J&,4<&(jM&[EM>7Lfc8ujonS[k]0S5H`_6=S779Va2+fP1HhT;D39197':^A5KO2a0_t:bW5p7#ZL3F"'(RVQnN9%IDL3nfP?kq(G]!+jb/q<Tmj^]Qe"@og4Z)ZlE0!9"k.C[=F1-:aGKNhp@M('^/lpDh$]J8aI,iheI0^`%/7++eLg`\uaatWO%Ob8AC!-=4o@m(ph69SPC36*JGe1b[bHW]M<h-KhF7"gt9A5!(d*Q'"7oI>.g??foVB@)Tn?7VXaIjpkp9`"$Qbp5DjidAW9793&A3O'^!G#2L]b8MkT=uEqZWI1K!AJ#6_T:*FB?S#kYliJ7&]J3%s)TJ/k=?'@/OEFJApV:C.-Jf:;%ZT(["3`pYO7e/Df',3VKK80TQ%iFof#'gEf^?mE$;bCIdkNT0FNgLWfW43B\/Yhl;pY@MmSVBtFhk[IPEfJC+YbAnq+=pLod$>P!e'e8's]@--Pki#YYG4`Xa8aa%k>Qr<$!gT@A2WRjroY9?,5Ko2eMm'^nHsZH.=*kjC5#H*\sAriK9HC)),g<O;f%(iPp3C\:o6h3H:(9:8q[QT_G\=&\>S0ObEiATujZ*;>>6,A9#tsGWQQt.fK9$W5uh^YsTuZND(;FHL"PlTG-K%E?uRWp8>tg=JdsY:")&+7%]I^Jb>*<]/VLH31bYE-Cm-"/VaBk<t1bXU-+HU(j5tS@8OCopC$DG"\+S!qf[6t%^<6%"J[V3BUi*N\%PUdEZ0a\LGg2"Foa8'H"1,e$P=RpYueG&i9@,Kd)I7."9J1"@u+"BL"q2oPD?D,+M!4&T]O,&d,pR5Z]`4kNmQT>ZuIL*&n4HN5OsWp65tu2YG*E&>XMlmo;[-Yp.G-hm=d/n^kM4CBIQYA4AjON!r]pc*ZC<_>$&7<9e=<qBAPouLeH:,_5D.S4a3W?GGIT^4k-Ce]E7T#F#WR7+i.0[b>90"]8R%;N-iT*#b@5L,L`M!=l!6E/Z7LW>,N;IPQ_L#3G2p;Q,VTaprfD(C[Y+9YkX2D*E*.HMZ[&s,$.G_%P?4df0;73_[NfG]*X#FA*>/16c\R7abqO)p\+j.G_fj3CP:goP=:,016q7HIsR@EB)`Pb?ro28rmTo<?nrd3!m3Ku!<f\N$7CB3HcDf$h_XR8>?02uY0O7oU:WpGXG3L+:4e6HeBAe_qG9L=nB;mGbGrZadEI<f8.U^P*ZA!(@43<SNEZUk3fDuP\6$5jfkeq=,*Q'g*1Onjb6C7Q!9dlj(2>bR"-KZ"H,:?QQASJPhI)juR(E0l\rg&A?op7d^`%fRcQ=Vt">DL>AN0%V4!Z(@7j0&!9X]RIhH^>fp!p3CottcG#d?":cA%%A$Z%?/6ZfJAXd;)$!"NG29AsQrJI:MtQrjcV[KuYEQrjE]CBaJf::3$bm<tBO\G@cLiV`X'\`kr31H"Vp*p9HTGIgW5N]^=gT?>A_S+"UMbSF)q!Id#)j37_K3M$cJK5.E,XW)=o.1;rclFQ(WVGE%nVgI8oTUb2)6,C:2#)3YfhUdb0-RgNZE_qK*k%)/V>]/m6jm-ZJG2E5gO,HepJ^a*]'<"s;R4ja@7[R+gRhj9=RY[k5oTTV$RDhY:?`I)W#,_7NSYRfLX0"Z8*4-X.!g(A-(=7&^!HrZdPq9'Pm%n$`pAL<q95F,s7B=H&;?!MhUF`uL7lO+k84Q01o<&T9\hJ4[m@:`FWjKG#VVs_gUOEeb6khDc[<.s?HJ?hBi@Aa$M_PB1"_<;O!'6mTXNeRjKpG?n:QbRDWVQ89dP9qe+#E(b@&6Gp<7m,E=PUC)n&+HVVPc]2&kkL'5+*0,keN,e4[9'n6_itc<@`o["8TB-m9i:UOX.Ej9\\-BU1/`Hmj_(>9E:n0M!*p.^Tu8=$8"nT8).qQ.='n5,%</Q6P2$SoPqgU$-S(6?jpVa#fbOG4?sH<4*r\bV+Ll_c+0KeoMS`(KeNL$6m_.nMe#GpRL+]>.j)qPoKTad%G;n&:[(q:_/Oi\Jl*;L*%!Q)1>P34h1i.50(ibkMp3'Nr,[K,m@0\:HhFSTZn:U.%Q4t/k?pK@O,[&*Bt&lrRF92hK&W<EL[p4GWV6*Mm"Ziml<WTNG$MpJaBO;mU1"TSD"(B1/(2kYBE)r<$0PEX\#\XX!4>"f<kpGM/"'\d6N8hF&o+Q`bZcQ<+ee%ifF%,04O82]0(a%5XMf@8"*5&;(BP@=<3cQpHQdNo.4>pGZRZ\C64hAbQ/5b*\9Y^*$Li$4VSCu2-i'OP0T"Ob0a_49Bq)="%JX:B]>bs?C;fMs[X`&:"!"b!X2L%#'NkFX?(+B']8Jn'Iu^,873C9JU)L_jQZ!H3+$sn1cB_I5'Mm+l<TUO=\&5TV2u'l='bX0qNniFFi9pKpZ9s/:#o5g#HBB$78tjYem,'OZ!!B\.3X\gA^(J`#p@'Y$*uAV\IoPe^jo~>endstream
 endobj
-215 0 obj
+219 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2851
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 3071
 >>
 stream
-Gau`WgN)%.&q/A5oV7Vm_?:/61+uclpSpoM)/CSri"q1P/LJ+Y]NCr.q=nfW&hhNURlJ3"\KX['L$f&552Bm+'Kl;eju"Rg0%Y(AS-!9+c@BrP@Jq+9X]M,q!AcYh7YE.:%QpVAKd)%$(*nds#f",8IpP(qJ*IK".?.IuAa4-2T?/ouP%QTX]e&a&1s+Zi^%u;_Zkd@c0aWlKL`\Cg@mK(-q_=iH1cP8;H?>H/Lcg/@\h;t.]dcp)<OFoRFEq0.];GRXDrI$h[JE39o0tlno`nS`e->>Z2@RQ8p9e^SciEECe,9EQi=C0os'ES8=]o&qR+_ADU5N_lU!<OnKMf[8!<f[GN8\[jE^A[9(Fp-ifY]5E?nnSS47L+CCNh9#K(ola6)aL0d?+-.`'=Fs]2<PCnG`%%Jf$*"?ji?'V(@KWj*UuT#-GI:N@a!g2S#p#eeNEFHA!.H`sIP=$!A6OR/jq;gm^UuRnP.9P.F8,6`o[\3\OJ/#VX:ps)&KQ-m42Q??,*:J-GU:T]9njR!;JYd0R\.YL<a_V&J]7!!o=ZM@+Y<>NY0'B+MCOgo&qPqUt7`\dqdAIte7kJ'J&m&4Rtu35Mr#'H@0RLiFnm!#)63P%ADT('A+53;f8[go(GB%/-G2f\mQ>>,M`An9A%Pl3AU.6Ji+`ECA;Z*,L2sC0NWf%RlB'Z-I"n,3-KFOSU5_@Vu>l1(Li5KM-j!lg!US_P\FDN<;rFEBbWJ`oIciqQS.?0EuoYWc#DMlZ@],`5[jVJ;JRE(t0n>-_t*MQ94X#hatq8FT]7Q:/q*"q;Cl?6sueNS77II",7Z]MuRCOmccmW@6eJKo^g%[+8;/.O9iu1B3nMs;Ebqbqu4`iml2k1<Pb4$c5;^_0JF#efqN$G#OY\Z&VhY*_oN]&+-UCm)#+NYp989%oZ'8mO\_qF\2t7A5bc*1%)c^%s0T';4G\e8\;OXQ"e]MJTBkhf#ek!2NduD]ddM%^`C2nE<-9rLg7On3=fR0M+B-PGE.4hTI&l6X_JiOFkj6b=G06+'Mh&@dAJ*.lb4?Ts,+T;O$i8(-&OK<,hGY!u2AkrHlEIStJ8l!&MSsN=J-B'7%gHVG0)NrF')5RmGQD[s>TrTVgi+r$6h$mhWahX*&-.:pT6\9k"s+'0%0gD]Y.D8=[O=steZ#G1GISU*.sX@V(`:r$[9qI^5&XC-T6aZ$h#V<C>?0<R%i.3)%i.k^?<t5J&^bQ:*\K%18Zj1pA^]1\4L&"!\,nE$).*L:e/"aV]6$I>V>Jd60NbL(AC6`hQ1s1CQ2>`23C5LkC6%IKhfa-Vb+?)gIYP:p<@SrW268;j'><OQhUERsDcpD?E#hpPr=pK:q>[K>eEqCV'd4*#h7;G72W*Rbg$9%Xkcoae47aVfHL&0]'98nKjW\XYVd.I2h2A!eijmT!$O'[3QVdE^S#=Eg51:7>EM'dlFbR)H`3mk=<)lcT[M&`Y\f*0DA8>tO3-DZ)o.&eC?pTsHNYD'UZm`)gM$kW0'5SA)4]ZLc6>$7!pR?NrHb/+pm6B%tk2%Z:ER9J=Bg9NIasnZl"F8Y]V4E5f572!`5)p*C(:?aQas/oYEI<2c3^0h<K4?U^5c]A[m$ppM5sd`e!qA>taO'B?.+pRAI6mq*Z0_[_YC$7*Ue>B&gH7Q,9BAJ&+*e\emZmY4X?3Sss2Gj&:c2b%/H8Da2[*gZ(/\Q2Tm>@,/^p2MSQi8n7tm^a:[Qms!h_8_-'#AuqAtP#<:+PY([4%'48DaiY)nKdN3SdP-LW!;Toc4IGQ]e>SY!AUHr_X?`u/rF!3(O&)TZWYI,PaYl$&^bZ8hV#'cq;n&Jb#Q=agq_:K<,_DHMU8*59,$qVIG1/=L]!f6Qr7XCuqNCPsK?.6Fla2&tnQ^`*5ZjI#kN\gZil$fe\[gq4(!oDV0Q<^C'NhtMGY6t.Gq@3]!a+Bft3IT8GRRQ>@Hi[.^3O?T91`ncbp9N7Cu:Y;hr'Y,AS_a7_feW";c!HS17k4)2HWbY;X?U$5X[OT&FicHT*?E-n'3(VdO>ECG85P2M7E8"N*7:'Y8<Ga4=%t/bVTJm)q"Uj$iVpF/b!#..r-\07:RnYN?<,aS[@mi:*\/6$8O(Un,gM2-SccdtY?!UkU\#p)aYGNr)E4C3X5@_+2K67?5gqbUNR83^`DMO!Cc;>2]%-e0k\%r'L`ASJlA"2rC!E3W6X#dA">('(QY:s-s'$h/[M0KD)ValCYPVK:[eFRL`J0r,nJhn!V%d08:R\0prqD!d7+Dq;.5W.h%fVnRm<D899%*YK?e]++0+;;lZE8G&A4>"`/h^O26nT0'iG0/kPejQr,XP])pQr=0Mp$Jt@jW:g!3?#M.2fBHl^K%7JP.j<XKh(Af^+cUPEs6*Kg`4Vo>LaF.LH29PG8\u&#$>8uDQY*VFIPY/ll07%2KaMET=PZbMGOg/Mk'#MNFicDd2ko]G+1UFCcVq_?n@Md&YP8&$Wq1L']!N,CM<Ci`lP_X5?t=ATd62hMj58=&^M'%Oa%7Y=1GBK]h">0T"q51"jWp'L@Z<r2f)$mpQfOU#f/p83KCKsFl+aLMn3hK=V05JJ;I<ei(UKbn(,tb4C.;l^@>`l$9HZ4J+R90no0tlYFKFbCNE6R4CNQNc'.PIH:VT(.^S.`C]-I8RMtLP;R_3TH$B`6eH%j7otCKUL0OB5nVbcVJ#^Oa4-),HP7\#JF8c*qbXOQCBDaop$9i9bIsZ5;(U)c^cup>tMfSD%i%KVI.PE\S>ucsDKka69.FFJd=fD&OH!a,eF)tp-him*`--o&k@/=%!Ln7;SPGm8QIQ[4eq%5T9VVUD?:kI&R75G5N'QCI3eUIT/$,&4~>endstream
+Gau`W>BAQ-&q8H9fZ,8$6PCSelV!8/Ue,1H,d#SY4ST((+U\T0$85H1l&S%::a3_8FWDE7a(&8H8RapBgYECP'EK;*LjmT@J;Y/4rCDH8=D`RBO2:*5]Nd&&/0_)iU=9SL0OV[oimB`E+AP9W8^[aF?_%'s2s())[?hMhdY.,F?^"m8o8I^u+^+/M&jO^K%D8VU5;/%l-#0[6MiM:m5tjY3!Y4Y'+Jg?8k";1;NlEg]M'!.YY"Es2;%u%'WS3oa3a#PRTrC98>PP`FXZB9ufnd\Qq?3iHC4Q0l)opnols&=Oi;g+B:%nb&L#:i6rk=-17qHuAfGO)#K$:*;JRe*a?CW8t#f/kZ.Acg+`[iD)bH$>`ZIHo>Bh2/ln8IC.#uftcBS@6f*/5M3G#/fu!=MgK&_c%H\9N&oH)4Aq,NI$\0UF(=MSI1,']]I%E@i)8^bp$UYI`:"GT-H#eJ=/YOAIU-C&Eqs5aHYgjtU1aRKGd2OL=$BG]/aq7u3V!Dle&B:/gW_O[E/N\^^Q:*HYKdEamh,Q;r\RP"Rp"=#mX1NE>TVJ,<9^L)9X=#Xur10&3tI<&c\tQhY'pJ?iSr;EQW2`qnR+^2dt'0]74"&;c"(2i!1C:5N/[O?0_?;WP\KJ:Z^n/49t\E7G6N>(@21JO`&!3J.p>Od?IY(bf:gk_aKbRVKIGD<8>?[Ktumc3T+?9p&@t>p0o>WZGCKI7Uou*[CJ$K#c[bjp9>P0GE$C/d8<aSpbb_C>t^-:_V_[:p1&;5%m&S#:*-sD-%\]T\mhj2b'DEed-E9jHDPf%JjTf3\H?a#?Q2'&4Q%98VW(3bkE<X>tA?sh^u06C!50a-%t>-IAj>%hE4YIZ%+NFlAa9GFPaNt`rq+&1s?^UZaAsT%&2*fr;])USQ>6c[A%<.^lVF^qJqRr;/c(f&#6oMO/U"c<6dnA%XMPS&:(5s#?Kmoh@[.FhJ@pe\ZM>raVffYYuXd=,hdh^+MLF2PZ\$CN'ja;nJpKA]"7`nn0nG@D1E:I/4dDZI<(?dFkFeE[ALrFM!D"p\sD,b8#ksd"3_"Lc7k7@gDX4#_60and9=U6g=JY*b`6^kQl+$=e+p&">>/_sKnMq@X<n?Cq(R>5q\opOO!;N-m@srTg&@;H(p`l<G:]CP7]&JA3("9c16%"hDP5W'er@m*8ge6o:=<h\ihGC]=BPbB-!h.no3I+Fp%A:.3'22540#nH@fMb*$R9\]]!Ds<RA!lP.f4=CSZilrd@4F\ASPb@+(\<*:'V%4nX2*b$upu+=\loQUVd):)'*md!)SE199<8Y!71utr\/j'i1f[V/O=pA$pVV2Jh$siKR%AN^d.D%DQ73<Z/>U*nH/!2c7lINo_`+t"2hF.?+.]P-*'ct9u$!^rcQ;/=N'^(Bs_6cQX2QoLG(eDA9U<+H7]Isd6gpo*CUL)dL!j]ja52a,T_o"$]?d^'nfF2h$2rN7?QO9a=&f]"7j;ETjh[!LrJo>I,b%e/=2EBd?h/%rLLB;GNY59,SR@T4O<o5X%P$khS8spg5]5pDes/j=*Q'<R<[T=*U:+nX>"T67/-Y;OC8@nQP:T)22PQe65CEg\_gpJf2>-4HD:k_6Nuj1\ja(*Pkr]'PT"lB]I8ebY,-"r^o")(W;E`_\V:%#\Bf7#B\[7G@-NjQJ86\,>Z@^PYsjG%Y/ZTL[^EM<IctU=9U2m4=HI'kQE48](5&Y;i^0W57r&-2O6S<hL"X5AIKraB4k9#koS6D\d=;N@"4c&Mqn\%e2_mI*aMUc=G+/:oBXBpoO7rj-NNn@Vas/nT5JDMeVdAcn$KFEkF9WAWkb!NOqYVW2@Wf!p@b'N\lMUt()eU1="Q8UNSNmQ^c(Dpb%W/bARj5A3+&r6uLZ.9"LsOAHj/VsZD/fVW0pW[PB56<<R&sR\M;gnmZrOA)D*E,<\Ot=\KHk5-*S>',O;)1NhJ7l<,Dlbcg=s1lEml*lr`R%>i0ehE^+#uJX/_n,U*uT7hr%7*+!3ZS$mWe1"4-QY[Xo&]N'PBc$GsTR$j"\Ol0k@N.OTU6'HU&"8/.q`O^CG*(Lj-\@o9<o*J\S%++<V"Hch9sj%<pUonqlZ]=',u9&AftY2N4O*j"l2KuE&]WJdM-[kM]hcLfj>V#GkbnEA.urI;"gP&XIl*7hb;1SUiRHWhRf%K<eS2FomT8f"-%6P>o48#e7?@2;(9]6km:.rQh<W8kM$&a`NDcQ"'gGG5^UUV6ZtYsu&7nnO*3+ZNXS8l=PAg-46mDaF<(qFX,a[mWYk-t$&W'uHk4^I$<5"5X1bmB0AN2`h!g')r+(3-E7%HBn[MojdV"-\@9QGe^Lb,hlA=Qa(1@EU2ls_mji[+aGkD_1q+;RFu)X\:\o-CYZbO@-L;^Y&9#-pWbH<'^4$]P&?6h@YnqIV68H?;YCimHF%<SVdc-Q5$HSHoN$mgEs62%hAk$"#\4C!0br`)n(T5kNJ)?VB-c7@c:bQ&_'"^$7jHH4R'ihU8aJ"4OZ:%b.QYNk#3qE)C15C&OGRKpSG/Bi:Wp&-4/!6`G(qZD?*ZJB23H.:p"Q_iF&E"-^)aYZbU<*4(V,HAOl8=8<k2nL?9Lk#qLkBt$aiVf7mJEDR;h"iMl,DobW.PpgS!ua^`pC4Es-3ORgJ>RDj9C$lMaC=FVPN>JU/FVEu3GqiA'N_TgZ<Ca:'t*03j.79K#Ck-F0&D<k'QXe6LVPWc)\rlO*:g'a9PZi!`tojIh?SNo3XM1Z9p*>D%9b-:9nXc-R69$Z1HoEH]6S<*=.-Ar[Er1c'-Q7&fH`=^BO*ULZZ$-Nm,MEWg$L<UdDfhTL;T^U[ieMic;Ap&A]<M\%X;dOh#lHYq'W5XC:&A"?>+gTgB)I$7.h37J`Ee5N?F4%`KWb5(!6S6#sj>h/]Y<"HJ)bN"<'b!3g#[uZU95_MU:3Z;U_P+/ci&'LAi=.O'X)#sI#*7!HWo$DOenZ-^/)W4DAf0U8=VQQqsn4GO6Wg'I"/MBNh?eJN9j&-uPn+Y]/o:0H'\=i+ion8iir4k%-;mSW.bP[#QJ&eDoPRsk3U7)5_<5<MTMuNm3.dXP~>endstream
 endobj
-216 0 obj
+220 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 4614
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 4555
 >>
 stream
-Gb!;gD0+/s')q<+dGGH-Ln]1FBYW?-]^2p/i?c%rWg5/-[`4.h[YuIF;RJag\jp]!"G3o?.k!aFN-_A!B=a^aH6b9PnK2heB+'5scJ\IP"30;9%SR'>cCVnJZcRuZk"^a(5_Vg$O>.,fUbkKE$B0fNp7E<h0$;._MJ3VX(3@BV1n6<U:XU+VjIFJhE,NNLS^$,%0mPcn[2DjX#J/G#LkmQ!""FhWLcNp\Ss(^@-S%3E:c(ej(3&HEbu8kmXB'LFB>kKiPf5`^#VXf<U5!6BQ1ci#]n<Y`S:]+$S2pd]//^5T0LdN`bE<'j<,7V*Xc5Grd_bp[8IuagQuj"P+YF![>XJA?9`+T>#8RNd/Lg/5oF+V1,0^=E1nZk:4YIJ;^,PY,1t)pM#/"0H0:T>ZE02i,Sen5ogTn18<46,:i6@fc$OL!UOfVSb:`!fiXB7%?1501Ohq[l@0pZh#+c$k'Q$Ch&Y"cYZ3g,ID`mHJP@Siq-Rh(_!mNBLU/!M*&kVLunl<!=m3VcSRs"AOh8Hj8r\3l,X4e;N(Zj-r?O#-u3b:(<0DC-V3i)V<=+c(:WfGKa+.i_1UD,Q"teq>NUM;@G]0hkC9C+p8ES-oHdWXoUJ6CaF#aWqes&e4^Ys1cICBW-Ic0EHbm%YB7f+eP9"656t)k61h)Sofek(.tE5@$1>>-AF?2rglj2$kk-?>at@r-$H3@TGmn9]r7gbRdP>$@Z0aZNU'4f2.;AS^2R0$WL)uWKFG.[dSR"cSD'>XbG[Y]a,TA]g<55RIqqP9-FP@!<]0j3A8o_3q%e(;@40CU&*U5WGPjUnn@7kFJ+7cF`R!2/m\?Pa,/#P=%W,!pp\Q\E9an=eIQ*Z*P<_b^Tt;A"6)8WOdC$T%HUfL\+nomW.F8Jf3JS3Ve[3`EkHCIX+e2Wt//nJ86*!fLRa[%ek0q<1Fq8_JY\&tA#tG&k_6H4_]GN):`:911`EqCB!Kl"p"AJ#G^pG8Xe^bmO\-i>MoPSNu&-=hq$\?A-+V8qX&iFPHH(NiMC?eM:cjtpaHk:D">H]i"#T,2tN#)Pm%0>LCJFPtAZlrhi&27DrQo5)+(BVSa!TSrcNg^NpC[]hX%j?JHlU!jp+U#.g0"Q16mC@?mM_7TU6Qsg;8SsS;)gNTWY5cH`)"),3,DEs,0:+O)$6pQ3qF`9=jTLej"'cn$mRKi%%]&u__uB5U5`9S!)e()b<`sm<5(+bIO@KKfG0JmoXqG7e(:&Klc"ruhAQE/C-RASg<Ci*KX#@A"2FFl$b`[Z3'.AcQ;89Y?D,!/qeC'>Y#RJ=-MRX8Q&.f(H#Z2LG?pPSTd*GIV-:McBOk[;T#ZsU@R>HpOI(MnhSO^`X&$TOjgn!.eA<gu1N<(Z@VD_:=D9NH('@XIr:M^q%j7/S:iAKm)Y>NeNq7K0S0J`-dW96%LjYbcP.a$d/ZK3t!j#,VUjXm[p*`q;AYE:E?;')pgSuhWN?&#_0$[;""j,UK[\$hO&K^MA=[V8N<;h)AS[9PeK?C&5&Uhgk]*B5$L)uXY0?Xhb\s/A[;<<M!A&Jcnp#._bKeCWD2-Jn'O4!Q>8OInNqpl<^e):a>g#3OK=m`eqr]*AVW269DS=Y'a*nM#/`mN_2m$<jgm&nj_T!\K3^D$..s8gkSIDZErJ>DKSX6WJ6n*Di$e(00nBrtADGM;t[eb_\jKO#6A[5ng+o7aQf@3^=?;Gahuo-AgO=3\h"@bXOoG$D?#Td!(.:!j-74qD64"=QagMe2"Au`+W;4#>Kho+.=)X\FnO=?iam>BKKI^;W8t,lI`nK0BG(I300;qo-d:k2k<IrFIjo#"F*Z1<k:`?+M71re*nqa<$\ApN'CP:/KQseKpR?[`<5!Q%H#S9hpS*hDYTOkBTsS5Q>-+ph"**sdL/+L*T(mbC>l<9D.-o304^A1OpZR86M:7!)n(,FU_BB'hX>"N^rQ:+Gsb:ffp9rAHqVoA/_mat+$R3(P([DEJD*=c,U<u5%thsm_=]2H\'[LY`c/RT7oGIGka>O,)\t5`1!j4\46Rbq#FK*D9X>h:JAs!u>a0_.i$kL;TuRDa#7Y!K!F9&7\?pOM/^L+=a+MW&Y7I*=aYM+4eTFp%f9q>KDI)[9T1mTtJH'0>q8t>K(fn1A.Q]bH)"ga^k+VMXl(W^m3m5tZ[g!U:Ra!Wm\LjRtO+3+rI\AgTqLs5LkK1J7m_euNR%N\e\U8>!S.uu7FQ\6*C^[6FRDOnrlP&0KkN`b\X/`T9aP'-o)^2S`2*?n&&p>C5"RF2UhjW.4dK6]mMKN(Tr1gC6n1W<YidjchXY%clVOS>XUir'#2MEYchaFjmT'e)g.<n;N"k++CbT-iGrqBjsoi6p/i;tSe+mPeDaWmc%/`#e)0JQTCSSQ\*G\@/]V)t]e\XMDh*nQ3/1t[PF0:k?-1_:4?noVIG0Q:lJ*l)K%&bdc._ABDI5CRYDk\Q_*hT]_o=c9hYonLN*SAWYj^)->ijWX*k1sP633QY.9LNQX\`UtV[6(984#.R;#?>;-OnicD>Bidl\=B2tGp[5[6d]?X6ajgZ9L%P\.n:R.J3UV!a^bbCe;C=.KQHStn5[D138#L$:MDqE"U%c#i+R1`tb(EhD@Pk#\i5ZiYZINMAHV[?"c(13)cmi\rZ_T4[:LdqZ`Xe2J*6Jf&pZdPbeLR`P.u,M9NC>is0FaUt+@?@Zo?FgQ<H^+AOhP)QfmA=iM^#X\4]nk&r&r60<<YZ"N3Q02$QdC-_$,6#?eIkF>H$+'g+#X*1L!l>Us[P5N)_X>'Z:`t4&RJ3]f\BkW2Z`s?u.8GZ'K(k+t;DfiA>m,=%NqORs1sN5gqeq)`d%rY@pM,^Z?34?@8AHZm6[bFNYO&S/#aYos`(j6oo(.,3`s.:>Kj-V0aqt.j98AaLZ,Ta&iM&UmGj,K2[r4_4X#uC5j+gKf)Q-TNG>el,SIW6eTmTeV6Mr&9!I1<68V2b3ic,X_XjRcPXL"*hEjQ<Y%tFAj+-*?D916@9\5@jCfaOrSV907ghJ+fcIne2>>t<%Q4:&\U5p+b3C5N1WeU1Z:uk^`leM2*QTINZZVGme^'#fH,eW'8#BE:.6F1=qc?X*POe55AA+A);8p1P,t&A28:g%MS(C1MP1?Q`5&J7Pp;gu8ZqeH%%ROn%3$fg#T:,u=0_lSuEQG.pD4:r!-"Af*<lC$\8a_V`kV[%J8OZY:K=%#JWO-CIP:]ATNhn#H3-I+G(.:\2KKT+>/2'?c/Qoe(h^?STk(T?,GhB0&Km=IeMfkTmq3%:[8Sr[LBfe@=2oZ(+,&d'(`T^s$9W8ptO+=(7F;cqg8k<@$:=!bd+4`t<"#r[IYUE*f&X]$R4\$o*K/3h)-E@1/WrQH_B<RSC`tCBQL)-04nA@JsoeHi:N)!!G$_erh."%:)<:n5nBlU]-M^1`W\pPTYP]XFtJN?KQiE?Gu0.S]5\u5mpBRS^+*)qpjlts['F=<@L4LAPL+6[N0B@gs*QKWYn=iW8aeX0tMLU+$p3ZGLj\GqX#rb[ZdH@#;K`FuYDQdNX^:<%ne&'O$sR&<#e,!Q0%L"Vu&WSFRMp3+"L=Yr+/DqCa[`2RSe:KK&'#I2S".CY<$C^77[E&QUNVo_qijZs\SoP3cQnCbR2jP1.n:YdK]1of9j0JBQIV-F^r\7ZCMAb?<0gittD*7ckeCRmW6k=^`)i>d>(pD@075irJ-mi1pB=^jiQ4sJe!o7+/p<\3hScB&9d5EJ<d_tt4?'MW;#@@V_`\g*W;0CJMKBLeB)@W,<>=E.ZKQYDZ")Yh@iLn"_MWp7lnkkY/l77aa"V)p_2/sE>_cLiTOh74H`DZGhQ\7Y',0!Ot1l7f`_:Y`"#U5e!6)V]m8qNg*cb0I:m;,nL:nNBF?1clH_iR*BQBA1M!q;q<[ZL$q3=e8UC^_[ra343mGb@";*@N(4GS7Ho0B%8FcW\r2HF2TFMhjBO%*o;Bf(M>ELZ:_3^<\eMI*gSdM]Q)K.7<1T;_pj4N:F:\g0F5[_nu](,7pd\GEIEB`*_FoX#Z0=:f:e/fnS?%<f1:!>b\=5+^pnC+"h/G=pc=X*4a^NoBO*LYYMHf*BF`N-+`4DLcjp<=.=Bu'=K_`mi,qnoDsmT5rgT"=A[)1QKeS)-Ec]UNbKHP1hN#5.JEiL1H@,\6gLohuS`F]dle=oW!T*k;C\jJ#6A@e%Y#tepb0h4W<*!&Qq%=_'6'$),%-<2DM_=81`-R9m68Ca=I-"SPMNOo0%gN6"^?'m<(RKbZG:p\$Z\U3(AVVmdoGdEo3@p;"B0._J:mS2P!e,-akhbIkn+N!V]sp#_3"1J5V=UIoZl_)Ng#U+g8^hP)..(^jq3skcc1WMQDD4HNh`O[e/=-.RL2!T3<at&WQCeD$+4^-Rj+r&aJ7fLC_,JP.UuiX!S[-6dl+V]1SZLmR,NQLcng)L]Ma3YI"+EadG`ka?8WkC^^>d4R(eitsndcd)LVMbQZ4*&$8:P%=(]59iKdfuoK[KFXeR.6c_WTcIF>JrljVUL*]Rk=l:>RMrFYWh(:`]IGZ[>pl9:Yg](ADrsjdJ,hQDio''C2!=a+4R,lVtU6PR1e4*kurIfmLt2\p&uITJ2ip!5ZG6]-]6-+(_Pa1]~>endstream
+Gb!;gD0+/s')q<+dGGH-Ln]1FBYW?-]^2p/+ctK"<Qc+'>N8*o>=Ob^WS/GDh4qH!6@t'U.k!aFN-_A!B=a^aH6b9PnK2heB+'5s:>t[k"30;A%SR'>:7oFfe&fXek"^a(5_Vg$O>.,fUbkKE$B0fNp7E<g/]u%^MJ3VX(3@BV1n6<U:XU+VjIFJhE,NNLS^$,50mPWj[2DjX#J/G#LkmQ!""FhWLcNp\SrkR>-S%3E:c(d?(NAi&bu8kqXB'LFB>kLDbMk[6KNDqn;8Y028p_XTho"\S:-iPM:*"p?QAc[e(aG<AAP%MEWjPC&ej^]IBjq"i,`%Bn9Y-'c':4=k/g:40VLA6(!t,4mQB_,UH3Pf)O_053)UP#.Ss9UVhj\mQRV<!7"5^05bpI9[>U7OdkI@m?>F%1$b1>kn]Y/Mt+[HL]PL\q2l2n)U'oRcOVGJi2g\^so`\J#a"L6sb'!F@7[HSJr8$^O[3#]e1%*Gqmo5QP<*Q0pGL!kSaI:<"[s,()7-@ZB\s2C!IWPIp+G=^,S-^-cap->>EObQ,8)23=cc%L`Mge%_o"OYKr)^FomKgY+=9kmL+RS^s<Z!7/SVQ%[D%7W[;F+HSI'r$7FL_E]AR7)[6TOGUqs7b.Z%5k?i-9uOk5qij)jHGd!La'=mSD`;WP:gjj6E,&8/97B0`/k2Chm3WX@:CO:CQk?k`9q^dF<eSo(Y.#>e(nn,Cb_NSEIDPt-;;h2([`b6os4OHO?o1()N(qT;]G==)>0p)\5D']HeHd=Ds_5Y`&?`!Wi!P#$uS'Xhh&!dm,WHh!?Ds=Nk]3?*k/iQ0-1Y0p_itXI<:]SUmFO%U$[^+IQo0eM*\Stmj@XG&noB3FOu.!LpRX<\or:7mg)?HjSj!="e+Btk:ctHRPt$3m.Ks"KX2#V7AIUNB_BJQF8Bk&HodnTm\+M0edQRAiBTXb3;+/N(F'(n3<#)CfW3aO+;/l.!>E$U0Pq)/[<2`lmQpn,]iuF6KE)MK66J$N#Xi"/7#`-USnIelRX.m<oE/P1*sA/"f'?!K!lbTKj+W"t6bmpi@([%)D$Ut3"H4,uV@<RdKn/\[_"](GUF$-5g:OcD6O;W@\e*4t#Qa=HMf)g&HZ%Z_U.`r.:^H]';Hr5(7U?@nle`N^_`c7nUbI&Tjg'V,@AKYchitu]:-]+@^u\GWI['Ka5e?tTln:R4Zj<#'+\"e:Q0%J_VpE9eo#O)5NZ"A><J'ST68m2jRE]f_aQiAtKOd$L$E9/&eYY7LAuIVA=gG8C!bF)<lF6MfXf2P`>.UsR!FZg8&N=/<!ofj[+\JL;/Eif2qUnHhUo4_OEng:"!UG7r1U0fGDtiJ*oB>uH!Hu\?GGd>2=X@9e@t;b)WD1l=)fq"m`&)Au':Xa"Ge>A<G`B;SCD?GA5-IfmN"!?Gl?SA,H&_O-MXl"OCj?KaGRaCXH-:!5a&TXiCLkV(PfIRH-`]C,QQ`Ke_HhNa\0ETZXXthLTf^\SD;(3(e=Z/-/_A:AQfYA7.3$8p#7_!l7_bG:9l(d55F%)$C1,dO_IA4+,M*d)qF[6s`-YMTc:H,&jC\r5^*C!r7^XAHJ[mY(Ha=L`*WQ7\%BIoX(/)Jc4Nnh1qoCk4KGJF6"BlDC5RSc0gAn@K&kYXk)h=6kefjFI:_fPt%]INmMlQR2s,!c4`,X?mk/=%a8"03Id"LYJ&N$2>%a`-'hI]i_8Kp+(MG+'dZ]U?+![r3moGo*=5jOl;rW4i,ep3f,[*5U50j5@Q6.;L_LSfe.DLM4(=Ff'hg('IFPW2793]:sAVS&cFkE426*efI@](>.Oc4e0a!3Z[b9"4"$jK<mR1jk2p(!.mJj3LbRMhd=2iFSZZn\DV-_mf9R\$RN])nr.3)Pm\QAK&8tpO!@6oR]hVa1!%\>.A?<>F69&$^p+:Ur&_<:d%%aL+OJTl,9L#pH)MAn?IF9hGDZr[cMQ>hib?i$[;"!LC`gM,[o@TTXN2\#t]g<_]U^^E;bXkD01lD0c]Z.O]3S?H6sEOL;chp%!:+p%f1sj"&-$2VV)JX5\$$K0$:pRn<?hYd,TcAUBWBVJ?I3M>hD0`Q=j$Yj2'lNf8%WBA=;SUl7/jhl-)I^[k@D\T1mTtJH'0>jiT47&6?>9.Q]bH)"ga^k+VMXl+DQ23m5tZ[g!U:Ra!Wm\LjRtO+3+rI\GKMqLs5LkLmV2*l>g-R%N\e\bohgSJ<)8oZdV?fG7G515-UnegJ0t0@qLLQW7l=OL:.h2F?Vff'kY68_BW9&ZdLHHu%S@8.3LR.+Vs@o1ue5_nT.YM0gu][C.dLRrVKXOP3j'g(Z/VI3$l+n8q_L:Vggu0:8%2BC6lRpV.6^YHM,?$l<TF#uMM89--[DB^'DaJ;LP2kZjTh_*\lT/_s:Cp!rt0o=.9>TtrXG4F[88cp0kCaj]Lc_SERq=TBh;7GOpT$BJQ/I/<3nalt]<HoIf\AhE.Wef,YDEt5rqpeJo2P_Zm^dkmikjWm>*+4jXe(>#;a"Dsmc)rN4)H`=\,aq)!XV-PAb@TDfeh7N9!8@*&r-^Q'pe\98miG-9?a%;i;XB7+0-NS>j0:n],YpnOs@YPq>ZS3WmCU:PFI`4#^Xjpu<q`t)CmCcT)d2$BUMkhu3cXZ%X@B9*4e?DreBb.8e/uCYkqf=jr5WEdjjL0@7bB8fZB6gqc+:*Q.'6c_,d*mEK8nOCeUr'OY/<0Msm-MB^VC'<fV*OB"E=E[Tq-f1(hZ:J<4g/^/is>f^YOQGEf[ns]P#?eQ><oms/oLb^3_eh(1BKNfdcBt;Q1ku1<!Fo<Kn`@YDoIEWpSY&iHEEReCRW:G**CYd)uGJ4aja_F+'H"kUuDFVVO(,\XCI57U_\tPLa%4b[W%80g*lGAHArW4=?r-&<j&_iK\<qkWpu#[bS!I[R0r'4bRuW78Ya'WlT&R=&rdKa>DbY.UP\d>Z[lC%/bBlR>N(W#pYNIS2?1M'Hn1#opC[FZjD[iH-C+qtAV-6YjH1P:3m$sXkC);O@r@n`e#\at*RK`#M)s=c4FB7p0;`D^1%/-LOTZ4nTK:E]2(%$f[47*\_>X^dj4'fG$DqnV8u'G+9!H7]1t[Q)0//;O<`NqiA,rW%W`cVO4u#iRG;;O(g(LY=Wql`3[Bh`qpP/QOV&A;o.lcSAc+$sh+_;5UkhEDU#j&O+q-JH8/2*A,Fp?lE]4r)C?+;<6Gm`V*=B$ZU]fSs#UXO9oHr(sV2TP*3=_F*qM=@91^sZC9pub'P#u&t8RB>H.\u9HGVoTqq77ea+;j2Xf#_d&5-DAn!25#=3^i=G.='8W#k&fH\@!9Eus30';,Y0[ON2t6\Q6`6p<K9o'T?O1O`A0*0'Ns_l6SMEdiL1!d5=pWG)=Y@p3A9Zl+ul=iFY=-L!CG,h7a+6s19&Se)i"<Bc;o%1c.6H_Y1K#hLU:,-Paahbfp?P=e(LtmdDO"H[VU"QdZ`--a(#gPNRu9cDdFgO_19R;E^@pu*G^b/!N!YL:2fN:<[Tsjh4?/9SBeV0a_0V_[Y^p*'q0bWBBPN6`cSXPfeb[XDq"==ZG?%(M^3Uqo31qU?:/aN#*gQR'ce2mD/u#1f&BR[$:rrl2cNpCep.ifbJ(W\q,ltLEB[`5oF0pXUUeG'np<-)E-^?>8')B"Eq'Ip(1.!@h6URYO)RcQ3;f@!)B@VCkbr/e@gqDY'@n2G'Rau!B+fE!)(bJn78L)K`Hmq1)6AC=/<%Yqn?8k[4Gb*k?W)P6>>_u,ZfE=@I,J7j@bI<Q+oV]8'SC20Y3H']c[u^[qtn=FqM1s#*NQFcLnnr,m]>b+>8:/'i>Oq2A4j1<i=I&I\9+UMgmMMe5:+Lu?C9hG<=O>\+c93&f<u)WKd`hGaMCH6#AI5`ntK;$XZSsu,4^^2q<7@d\+akHF!@['3b]nh-KANk6cg9K4^01Ej#jLQkUT:MM"cO09I\la\pM#O&eN[X8E,b2SW*Wg4aueAQla"#9R;=Z2oD0JWX"J%QX"J;7te'o):ZRU<J/k&F8jlV^.37;[KpS/'nUl_#Z'F&B#/d&(]nW514=NLBCK9:gFS!U-hY=Z;Tm<N0.nl/[Wjn#NWZ:K1?dQ3BCB0.lZJB*6`ogK*!LTeZ`iV/"pc(NOh,!*^hZRr3D`j]AS4YXE!JPO`A*SnXtI;Y#8?DL@LL<Qq!s\'Z78>D,!?nW7/E2OJmM[lEo"8+F3Yu<FI#"1l(d./:Wd+&r&WSP_1Jt'h%]@:CIRtULOZe2bjEB_.E>j>">-/dh51(7fo%11AkSS1P=B7^qoIYWJnVSW+``2QWrI*\Ec//37lF%.c*J#r0=(L<J;:)C*u[Z)Ba$V_kW=H$[O*lp)!I2AAkD_;-gtRl^DnE[m?/i:[TWgNF;s^2d_hhjMG'*`1%uCfNl,6CVj2c(j<a^-muq=eCdn1&S%mnM\0t%E![Wf&(O>u]%hubMg7+ROr%5rKEoSaL'6j"R_68d]Dh.-22k/pXZ<6,1J$leib=gI"H*fsk2bpG](*3]11osW$N%#FY-9U.0I+`n06+YZJ(SEIO2upe0kj&X2q&^5<ZK2~>endstream
 endobj
-217 0 obj
+221 0 obj
 <<
 /DA (/Helv 0 Tf 0 g) /DR << /Encoding
 <<
@@ -2757,20 +2833,20 @@ endobj
 >> /Fields [ 9 0 R 12 0 R 15 0 R 18 0 R 21 0 R 24 0 R 31 0 R 32 0 R 33 0 R 34 0 R 
   35 0 R 36 0 R 39 0 R 42 0 R 45 0 R 48 0 R 51 0 R 52 0 R 53 0 R 54 0 R 
   55 0 R 56 0 R 57 0 R 58 0 R 59 0 R 60 0 R 61 0 R 62 0 R 63 0 R 64 0 R 
-  65 0 R 68 0 R 74 0 R 77 0 R 80 0 R 83 0 R 86 0 R 89 0 R 92 0 R 93 0 R 
-  94 0 R 95 0 R 96 0 R 97 0 R 98 0 R 101 0 R 102 0 R 103 0 R 104 0 R 105 0 R 
-  106 0 R 107 0 R 108 0 R 109 0 R 110 0 R 111 0 R 112 0 R 115 0 R 116 0 R 117 0 R 
-  118 0 R 121 0 R 124 0 R 127 0 R 130 0 R 133 0 R 134 0 R 135 0 R 136 0 R 137 0 R 
-  138 0 R 139 0 R 140 0 R 141 0 R 142 0 R 143 0 R 144 0 R 145 0 R 146 0 R 147 0 R 
-  148 0 R 149 0 R 150 0 R 151 0 R 154 0 R 157 0 R 159 0 R 160 0 R 161 0 R 162 0 R 
-  163 0 R 164 0 R 165 0 R 166 0 R 167 0 R 170 0 R 173 0 R 174 0 R 175 0 R 176 0 R 
-  177 0 R 178 0 R 179 0 R 182 0 R 183 0 R 184 0 R 185 0 R 186 0 R 187 0 R 190 0 R 
-  193 0 R 196 0 R 197 0 R 198 0 R 199 0 R 200 0 R 201 0 R 202 0 R 203 0 R 204 0 R 
-  205 0 R 206 0 R 207 0 R 208 0 R ]
+  65 0 R 68 0 R 74 0 R 77 0 R 78 0 R 79 0 R 80 0 R 81 0 R 82 0 R 83 0 R 
+  86 0 R 89 0 R 92 0 R 95 0 R 98 0 R 99 0 R 100 0 R 101 0 R 102 0 R 103 0 R 
+  104 0 R 107 0 R 108 0 R 109 0 R 110 0 R 111 0 R 112 0 R 113 0 R 114 0 R 115 0 R 
+  116 0 R 117 0 R 118 0 R 121 0 R 122 0 R 123 0 R 124 0 R 127 0 R 130 0 R 133 0 R 
+  136 0 R 139 0 R 140 0 R 141 0 R 142 0 R 143 0 R 144 0 R 145 0 R 146 0 R 147 0 R 
+  148 0 R 149 0 R 150 0 R 151 0 R 152 0 R 153 0 R 154 0 R 155 0 R 156 0 R 157 0 R 
+  160 0 R 163 0 R 165 0 R 166 0 R 167 0 R 168 0 R 169 0 R 170 0 R 171 0 R 172 0 R 
+  173 0 R 176 0 R 179 0 R 180 0 R 181 0 R 182 0 R 183 0 R 186 0 R 187 0 R 188 0 R 
+  189 0 R 190 0 R 191 0 R 194 0 R 197 0 R 200 0 R 201 0 R 202 0 R 203 0 R 204 0 R 
+  205 0 R 206 0 R 207 0 R 208 0 R 209 0 R 210 0 R 211 0 R 212 0 R ]
 >>
 endobj
 xref
-0 218
+0 222
 0000000000 65535 f 
 0000000061 00000 n 
 0000000102 00000 n 
@@ -2850,155 +2926,159 @@ xref
 0000090199 00000 n 
 0000090569 00000 n 
 0000090938 00000 n 
-0000091037 00000 n 
-0000091408 00000 n 
-0000091765 00000 n 
-0000091864 00000 n 
-0000092236 00000 n 
-0000092576 00000 n 
-0000092675 00000 n 
-0000093045 00000 n 
-0000093382 00000 n 
-0000093481 00000 n 
-0000093851 00000 n 
-0000094187 00000 n 
-0000094286 00000 n 
-0000094656 00000 n 
-0000094999 00000 n 
-0000095372 00000 n 
-0000095757 00000 n 
-0000096152 00000 n 
-0000096546 00000 n 
-0000096935 00000 n 
-0000097318 00000 n 
-0000097417 00000 n 
-0000097789 00000 n 
-0000098127 00000 n 
-0000098504 00000 n 
-0000098890 00000 n 
-0000099277 00000 n 
-0000099666 00000 n 
-0000100064 00000 n 
-0000100458 00000 n 
-0000100864 00000 n 
-0000101270 00000 n 
-0000101671 00000 n 
-0000102084 00000 n 
-0000102489 00000 n 
-0000102589 00000 n 
-0000102962 00000 n 
-0000103307 00000 n 
-0000103740 00000 n 
-0000104189 00000 n 
-0000104638 00000 n 
-0000104738 00000 n 
-0000105113 00000 n 
-0000105467 00000 n 
-0000105567 00000 n 
-0000105942 00000 n 
-0000106275 00000 n 
-0000106375 00000 n 
-0000106750 00000 n 
-0000107099 00000 n 
-0000107199 00000 n 
-0000107572 00000 n 
-0000107919 00000 n 
-0000108019 00000 n 
-0000108391 00000 n 
-0000108801 00000 n 
-0000109172 00000 n 
-0000109568 00000 n 
-0000109964 00000 n 
-0000110346 00000 n 
-0000110734 00000 n 
-0000111124 00000 n 
-0000111500 00000 n 
-0000111896 00000 n 
-0000112292 00000 n 
-0000112668 00000 n 
-0000113060 00000 n 
-0000113446 00000 n 
-0000113830 00000 n 
-0000114234 00000 n 
-0000114617 00000 n 
-0000114986 00000 n 
-0000115374 00000 n 
-0000115750 00000 n 
-0000115850 00000 n 
-0000116223 00000 n 
-0000116550 00000 n 
-0000116650 00000 n 
-0000117023 00000 n 
-0000117414 00000 n 
-0000118133 00000 n 
-0000118561 00000 n 
-0000118984 00000 n 
-0000119405 00000 n 
-0000119827 00000 n 
-0000120221 00000 n 
-0000120633 00000 n 
-0000121054 00000 n 
-0000121472 00000 n 
-0000121887 00000 n 
-0000121987 00000 n 
-0000122359 00000 n 
-0000122700 00000 n 
-0000122800 00000 n 
-0000123174 00000 n 
-0000123537 00000 n 
-0000123952 00000 n 
-0000124376 00000 n 
-0000124802 00000 n 
-0000125204 00000 n 
-0000125638 00000 n 
-0000126051 00000 n 
-0000126151 00000 n 
-0000126524 00000 n 
-0000126888 00000 n 
-0000127304 00000 n 
-0000127737 00000 n 
-0000128157 00000 n 
-0000128561 00000 n 
-0000128977 00000 n 
-0000129077 00000 n 
-0000129450 00000 n 
-0000129808 00000 n 
-0000129908 00000 n 
-0000130280 00000 n 
-0000130636 00000 n 
-0000130736 00000 n 
-0000131107 00000 n 
-0000131495 00000 n 
-0000131882 00000 n 
-0000132284 00000 n 
-0000132669 00000 n 
-0000133055 00000 n 
-0000133449 00000 n 
-0000133841 00000 n 
-0000134266 00000 n 
-0000134700 00000 n 
-0000135133 00000 n 
-0000135587 00000 n 
-0000136051 00000 n 
-0000136522 00000 n 
-0000136730 00000 n 
-0000137392 00000 n 
-0000137482 00000 n 
-0000137834 00000 n 
-0000137912 00000 n 
-0000141424 00000 n 
-0000144368 00000 n 
-0000149075 00000 n 
+0000091386 00000 n 
+0000091847 00000 n 
+0000092315 00000 n 
+0000092780 00000 n 
+0000093255 00000 n 
+0000093732 00000 n 
+0000093831 00000 n 
+0000094202 00000 n 
+0000094603 00000 n 
+0000094702 00000 n 
+0000095074 00000 n 
+0000095414 00000 n 
+0000095513 00000 n 
+0000095883 00000 n 
+0000096220 00000 n 
+0000096319 00000 n 
+0000096689 00000 n 
+0000097025 00000 n 
+0000097124 00000 n 
+0000097494 00000 n 
+0000097837 00000 n 
+0000098210 00000 n 
+0000098596 00000 n 
+0000098992 00000 n 
+0000099387 00000 n 
+0000099777 00000 n 
+0000100161 00000 n 
+0000100261 00000 n 
+0000100634 00000 n 
+0000100972 00000 n 
+0000101349 00000 n 
+0000101735 00000 n 
+0000102122 00000 n 
+0000102511 00000 n 
+0000102909 00000 n 
+0000103303 00000 n 
+0000103709 00000 n 
+0000104115 00000 n 
+0000104516 00000 n 
+0000104929 00000 n 
+0000105334 00000 n 
+0000105434 00000 n 
+0000105807 00000 n 
+0000106152 00000 n 
+0000106585 00000 n 
+0000107034 00000 n 
+0000107483 00000 n 
+0000107583 00000 n 
+0000107958 00000 n 
+0000108312 00000 n 
+0000108412 00000 n 
+0000108787 00000 n 
+0000109120 00000 n 
+0000109220 00000 n 
+0000109595 00000 n 
+0000109944 00000 n 
+0000110044 00000 n 
+0000110417 00000 n 
+0000110764 00000 n 
+0000110864 00000 n 
+0000111236 00000 n 
+0000111646 00000 n 
+0000112017 00000 n 
+0000112413 00000 n 
+0000112809 00000 n 
+0000113191 00000 n 
+0000113579 00000 n 
+0000113969 00000 n 
+0000114345 00000 n 
+0000114741 00000 n 
+0000115137 00000 n 
+0000115513 00000 n 
+0000115905 00000 n 
+0000116291 00000 n 
+0000116675 00000 n 
+0000117079 00000 n 
+0000117462 00000 n 
+0000117831 00000 n 
+0000118219 00000 n 
+0000118595 00000 n 
+0000118695 00000 n 
+0000119068 00000 n 
+0000119395 00000 n 
+0000119495 00000 n 
+0000119867 00000 n 
+0000120258 00000 n 
+0000121024 00000 n 
+0000121452 00000 n 
+0000121875 00000 n 
+0000122296 00000 n 
+0000122718 00000 n 
+0000123112 00000 n 
+0000123524 00000 n 
+0000123945 00000 n 
+0000124364 00000 n 
+0000124780 00000 n 
+0000124880 00000 n 
+0000125252 00000 n 
+0000125594 00000 n 
+0000125694 00000 n 
+0000126068 00000 n 
+0000126432 00000 n 
+0000126848 00000 n 
+0000127273 00000 n 
+0000127687 00000 n 
+0000128121 00000 n 
+0000128221 00000 n 
+0000128594 00000 n 
+0000128958 00000 n 
+0000129374 00000 n 
+0000129807 00000 n 
+0000130227 00000 n 
+0000130631 00000 n 
+0000131047 00000 n 
+0000131147 00000 n 
+0000131520 00000 n 
+0000131878 00000 n 
+0000131978 00000 n 
+0000132350 00000 n 
+0000132706 00000 n 
+0000132806 00000 n 
+0000133177 00000 n 
+0000133565 00000 n 
+0000133952 00000 n 
+0000134354 00000 n 
+0000134739 00000 n 
+0000135125 00000 n 
+0000135519 00000 n 
+0000135911 00000 n 
+0000136336 00000 n 
+0000136770 00000 n 
+0000137203 00000 n 
+0000137657 00000 n 
+0000138121 00000 n 
+0000138592 00000 n 
+0000138800 00000 n 
+0000139446 00000 n 
+0000139536 00000 n 
+0000139888 00000 n 
+0000139966 00000 n 
+0000143478 00000 n 
+0000146642 00000 n 
+0000151290 00000 n 
 trailer
 <<
 /ID 
-[<2dc0d60463095a4684dd64da19d0c189><2dc0d60463095a4684dd64da19d0c189>]
+[<62273085f6426cb95a3528bc15a1f23d><62273085f6426cb95a3528bc15a1f23d>]
 % ReportLab generated PDF document -- digest (opensource)
 
-/Info 212 0 R
-/Root 211 0 R
-/Size 218
+/Info 216 0 R
+/Root 215 0 R
+/Size 222
 >>
 startxref
-150183
+152429
 %%EOF

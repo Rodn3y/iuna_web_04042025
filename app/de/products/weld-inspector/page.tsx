@@ -33,6 +33,7 @@ import {
 import { useState } from "react"
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion"
 import { UseCaseLinks } from "@/components/use-case-links"
+import { ProductFaq } from "@/components/product-faq"
 
 const integrationOptions = [
   {
@@ -84,13 +85,13 @@ export default function WeldSeamScannerPage() {
         </div>
         <div className="container relative z-10 flex min-h-[60vh] flex-col items-start justify-center px-4 pb-12 pt-32 sm:px-6 lg:px-8">
           <h1 className="max-w-4xl text-3xl font-bold tracking-tight text-white sm:text-4xl md:text-5xl lg:text-6xl">
-            IUNA Weld Inspector: Automatisierte KI-Schweißnahtprüfung
+            Automatisierte Schweißnahtprüfung mit KI: der IUNA Weld Inspector
           </h1>
           <div className="mt-4 h-1 w-32 bg-primary md:mt-6 md:w-48"></div>
-          <h2 className="mt-4 max-w-2xl text-lg text-gray-200 sm:text-xl md:text-2xl font-normal md:mt-6">
-            Komplettlösung aus industrieller Bildgebungshardware und KI-Software zur Automatisierung manueller
-            Sichtprüfungen.
-          </h2>
+          <p className="mt-4 max-w-2xl text-lg text-gray-200 sm:text-xl md:text-2xl font-normal md:mt-6">
+            Schlüsselfertige Komplettlösung aus Industriekamera, Beleuchtung, SPS und KI-Software. Sie ersetzt die
+            manuelle Sichtprüfung durch eine automatisierte, objektive Schweißnahtkontrolle jeder Naht.
+          </p>
           <BudgetQuoteHeroButtons locale="de" />
         </div>
       </section>
@@ -380,8 +381,9 @@ export default function WeldSeamScannerPage() {
               Intelligente Schweißnahtanalyse
             </h2>
             <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-              Unsere Software kombiniert Deep-Learning-basierte KI-Modelle mit regelbasierten Algorithmen und ermöglicht
-              so eine präzise Fehlererkennung sowie eine genaue Messung der Schweißnahtabmessungen in Millimetern.
+              Für die automatisierte Schweißnahtkontrolle kombiniert unsere Software Deep-Learning-basierte KI-Modelle
+              mit regelbasierten Algorithmen und ermöglicht so eine präzise Fehlererkennung sowie eine genaue Messung
+              der Schweißnahtabmessungen in Millimetern.
             </p>
           </div>
 
@@ -855,72 +857,6 @@ export default function WeldSeamScannerPage() {
         </div>
       </section>
 
-      {/* Implementation Process */}
-      <section className="bg-gray-50 py-20">
-        <div className="container px-4 sm:px-6 lg:px-8">
-          <div className="mx-auto max-w-3xl text-center mb-16">
-            <h2 className="text-3xl font-bold tracking-tight text-gray-900">
-              Unser bewährter Implementierungsprozess gewährleistet eine reibungslose Integration
-            </h2>
-            <p className="mt-4 text-lg text-gray-600">
-              Unser bewährter Implementierungsprozess gewährleistet eine reibungslose Integration des IUNA AI Weld
-              Inspector in Ihre Produktionsumgebung:
-            </p>
-          </div>
-          <div className="grid gap-8 md:grid-cols-4">
-            {/* Step 1 */}
-            <div className="bg-white rounded-lg shadow-md p-6">
-              <div className="flex items-center justify-center w-12 h-12 rounded-full bg-primary text-white text-xl font-bold mb-4">
-                1
-              </div>
-              <h3 className="text-xl font-bold text-gray-900 mb-4">Bewertung des Anwendungsfalls</h3>
-              <p className="text-gray-600">
-                Kontaktieren Sie uns. Gemeinsam prüfen wir Ihren Anwendungsfall und die Umsetzungsmöglichkeiten.
-                Anschließend wählen wir die erforderlichen Hardwarekomponenten aus.
-              </p>
-            </div>
-
-            {/* Step 2 */}
-            <div className="bg-white rounded-lg shadow-md p-6">
-              <div className="flex items-center justify-center w-12 h-12 rounded-full bg-primary text-white text-xl font-bold mb-4">
-                2
-              </div>
-              <h3 className="text-xl font-bold text-gray-900 mb-4">Systeminstallation</h3>
-              <p className="text-gray-600">
-                Wir integrieren die komplette benötigte Hardware in Ihren Produktionsprozess: Industriekamera, IUNA AI
-                Server, SPS, Lichttechnik und bei Bedarf eine Prüfzelle. Außerdem installieren und konfigurieren wir
-                unsere AI Vision Software.
-              </p>
-            </div>
-
-            {/* Step 3 */}
-            <div className="bg-white rounded-lg shadow-md p-6">
-              <div className="flex items-center justify-center w-12 h-12 rounded-full bg-primary text-white text-xl font-bold mb-4">
-                3
-              </div>
-              <h3 className="text-xl font-bold text-gray-900 mb-4">KI-Modell Anlernen & Konfiguration</h3>
-              <p className="text-gray-600">
-                Die ersten Bilddaten werden verwendet, um die KI-Inspektionssoftware anzulernen. Bereits eine geringe
-                Anzahl von Bildern ist dafür ausreichend.
-              </p>
-            </div>
-
-            {/* Step 4 */}
-            <div className="bg-white rounded-lg shadow-md p-6">
-              <div className="flex items-center justify-center w-12 h-12 rounded-full bg-primary text-white text-xl font-bold mb-4">
-                4
-              </div>
-              <h3 className="text-xl font-bold text-gray-900 mb-4">Autonome Prüfung</h3>
-              <p className="text-gray-600">
-                Ab sofort übernimmt der IUNA AI Weld Inspector Ihre Prüfung vollautomatisch. Mit Hilfe fortschrittlicher
-                KI-Vision-Modelle erreichen Sie eine konsistente, objektive Qualitätskontrolle, die der manuellen
-                Prüfung weit überlegen ist.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* Advantages Section */}
       <section className="bg-gradient-to-b from-gray-50 to-white py-24">
         <div className="container px-4 sm:px-6 lg:px-8">
@@ -1141,8 +1077,7 @@ export default function WeldSeamScannerPage() {
               Unser bewährter Implementierungsprozess gewährleistet eine reibungslose Integration
             </h2>
             <p className="mt-4 text-lg text-gray-600">
-              Unser bewährter Implementierungsprozess gewährleistet eine reibungslose Integration des IUNA AI Weld
-              Inspector in Ihre Produktionsumgebung:
+              Vom ersten Musterteil bis zur automatisierten Schweißnahtprüfung in der Serienfertigung, in vier Schritten:
             </p>
           </div>
           <div className="grid gap-8 md:grid-cols-4">
@@ -1178,8 +1113,9 @@ export default function WeldSeamScannerPage() {
               </div>
               <h3 className="text-xl font-bold text-gray-900 mb-4">KI-Modell Anlernen & Konfiguration</h3>
               <p className="text-gray-600">
-                Die ersten Bilddaten werden verwendet, um die KI-Inspektionssoftware anzulernen. Bereits eine geringe
-                Anzahl von Bildern ist dafür ausreichend.
+                Die meisten Fehler erkennt unser Foundation-Modell sofort, ganz ohne Einlernen. Für das
+                kundenspezifische Einlernen empfehlen wir, wenn möglich, etwa 10 reale Nähte mit Fehlern je relevanter
+                Fehlerklasse.
               </p>
             </div>
 
@@ -1199,6 +1135,8 @@ export default function WeldSeamScannerPage() {
         </div>
       </section>
 
+      <ProductFaq locale="de" product="weld-inspector" />
+
       <UseCaseLinks locale="de" product="weld-inspector" />
 
       {/* CTA Section */}
@@ -1206,7 +1144,7 @@ export default function WeldSeamScannerPage() {
         <div className="container px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-3xl text-center">
             <h2 className="text-3xl font-bold tracking-tight text-white">
-              Bereit, Ihre Schweißnahtinspektion zu automatisieren?
+              Bereit für die automatisierte Schweißnahtprüfung?
             </h2>
             <p className="mt-4 text-lg text-gray-300">
               Kontaktieren Sie unser Team, um eine persönliche Demonstration des IUNA AI Weld Inspector zu vereinbaren.

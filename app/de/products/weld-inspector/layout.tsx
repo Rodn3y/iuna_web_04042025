@@ -6,17 +6,19 @@ export const metadata: Metadata = {
   ...pageMetadata({
     path: "/products/weld-inspector",
     locale: "de",
-    title: "IUNA Weld Inspector | Schlüsselfertiges KI-System für optische Schweißnahtprüfung",
+    title: "Automatisierte Schweißnahtprüfung mit KI | IUNA Weld Inspector",
     description:
-      "Der IUNA Weld Inspector ist ein schlüsselfertiges KI-Vision-System inklusive Hardware und Software. Automatisieren Sie Ihre Schweißnahtprüfung konform zu ISO 5817.",
+      "Automatisierte Schweißnahtprüfung mit KI: Der IUNA Weld Inspector ist ein schlüsselfertiges, kamerabasiertes System aus Hardware und Software für die optische Schweißnahtkontrolle nach ISO 5817.",
   }),
   keywords: [
-    "Schweißnahtprüfung",
+    "automatisierte Schweißnahtprüfung",
+    "Schweißnahtkontrolle",
+    "optische Schweißnahtkontrolle",
+    "Schweißnahtkontrolle mit Kamera",
     "KI Schweißnahtprüfung",
     "optische Schweißnahtprüfung",
     "ISO 5817",
     "Schweißnahtscanner",
-    "automatisierte Schweißprüfung",
     "visuelle Schweißnahtprüfung",
     "Schweißqualitätskontrolle",
   ],

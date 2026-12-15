@@ -55,7 +55,7 @@ export const useCaseBases: UseCaseBase[] = [
   },
   {
     id: "spot-weld",
-    navLabels: { en: "Spot Welds", de: "Schweißpunkte" },
+    navLabels: { en: "Spot Welding", de: "Punktschweißen" },
     product: "weld-inspector",
     slugs: { en: "spot-weld-inspection", de: "schweisspunktpruefung" },
     heroImage: "/images/spot-weld-inspection.svg",

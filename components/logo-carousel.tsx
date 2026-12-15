@@ -35,14 +35,14 @@ const logos: Logo[] = [
   {
     src: "/images/logo_ehr.png",
     alt: "EHR logo",
-    width: 70,
+    width: 195,
     height: 35,
     className: "h-[25px] sm:h-[35px] w-auto object-contain brightness-0 invert",
   },
   {
     src: "/images/logo_heidelberg.png",
     alt: "Heidelberger Druckmaschinen logo",
-    width: 120,
+    width: 263,
     height: 60,
     className: "h-[40px] sm:h-[60px] w-auto object-contain brightness-0 invert",
   },

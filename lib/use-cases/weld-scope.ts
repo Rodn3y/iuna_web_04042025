@@ -15,13 +15,13 @@ interface ScopeItem {
 }
 
 const toleranceZone: Record<Locale, string> = {
-  en: "Tolerance zone set per weld, from approx. ± 0.5 mm",
-  de: "Toleranzzone je Naht einstellbar, ab ca. ± 0,5 mm",
+  en: "Tolerance zone set per weld; deviations of approx. 1 mm or more are detectable",
+  de: "Toleranzzone je Naht einstellbar; Abweichungen ab ca. 1 mm erkennbar",
 }
 const maxOneMm: Record<Locale, string> = { en: "d ≤ 1 mm", de: "d ≤ 1 mm" }
 const crackLimit: Record<Locale, string> = {
-  en: "Only cracks with a fracture area of ≤ 1 mm² permitted",
-  de: "Nur Risse mit einer Bruchfläche ≤ 1 mm² zulässig",
+  en: "Not permitted",
+  de: "Nicht zulässig",
 }
 
 export const coveredIrregularities: ScopeItem[] = [
@@ -78,13 +78,13 @@ export const coveredIrregularities: ScopeItem[] = [
   { name: { en: "Weld interruption", de: "Nahtunterbrechung" }, limit: toleranceZone },
   {
     name: { en: "Weld length", de: "Nahtlänge" },
-    limit: { en: "Measured against the specified length and tolerance", de: "Messung gegen Solllänge und Toleranz" },
+    limit: { en: "Measured against the specified length; deviations of approx. 1 mm or more are detectable", de: "Messung gegen die Solllänge; Abweichungen ab ca. 1 mm erkennbar" },
   },
   {
     name: { en: "Weld position and contour (tolerance zone)", de: "Nahtlage und Nahtkontur (Toleranzzone)" },
     limit: {
-      en: "Weld contour must stay inside the tolerance zone; zone width from approx. ± 0.5 mm",
-      de: "Nahtkontur muss innerhalb der Toleranzzone liegen; Zonenbreite ab ca. ± 0,5 mm",
+      en: "Weld contour must stay inside the tolerance zone; deviations of approx. 1 mm or more are detectable",
+      de: "Nahtkontur muss innerhalb der Toleranzzone liegen; Abweichungen ab ca. 1 mm erkennbar",
     },
   },
   {
@@ -140,7 +140,7 @@ export const scopeCopy: Record<
     yes: "Yes",
     noIso: "Additional check (not in ISO)",
     toleranceNote:
-      "Tolerance zone: for every weld, an inner and an outer boundary are defined around the nominal contour. The system checks whether the detected weld contour stays between them. The width of the zone is set per weld according to your specification. The stated minimum of approx. ± 0.5 mm applies at a resolution of 20 pixels per millimetre.",
+      "Tolerance zone: for every weld, an inner and an outer boundary are defined around the nominal contour. The system checks whether the detected weld contour stays between them. The width of the zone is set per weld according to your specification. The system reliably detects deviations of approx. 1 mm or more, for example a weld that is 1 mm too short. Under ideal conditions and at the most sensitive setting, deviations down to approx. 0.5 mm are possible. These values apply at a resolution of 20 pixels per millimetre.",
     assumptionsTitle: "Ideal conditions for the image acquisition",
     assumptionsNote:
       "These are ideal conditions. Seams that do not meet them can still be checked for presence, but small defects may be poorly visible or not visible there and may go undetected.",
@@ -164,7 +164,7 @@ export const scopeCopy: Record<
     yes: "Ja",
     noIso: "Zusatzprüfung (nicht in ISO)",
     toleranceNote:
-      "Toleranzzone: Für jede Naht werden eine innere und eine äußere Grenze um die Sollkontur festgelegt. Das System prüft, ob die erkannte Nahtkontur dazwischen liegt. Die Breite der Zone wird je Naht nach Ihrer Spezifikation eingestellt. Der genannte Mindestwert von ca. ± 0,5 mm gilt bei einer Auflösung von 20 Pixel pro Millimeter.",
+      "Toleranzzone: Für jede Naht werden eine innere und eine äußere Grenze um die Sollkontur festgelegt. Das System prüft, ob die erkannte Nahtkontur dazwischen liegt. Die Breite der Zone wird je Naht nach Ihrer Spezifikation eingestellt. Das System erkennt Abweichungen ab ca. 1 mm zuverlässig, zum Beispiel eine um 1 mm zu kurze Naht. Bei idealen Bedingungen und maximal empfindlicher Einstellung sind Abweichungen bis ca. 0,5 mm erkennbar. Diese Werte gelten bei einer Auflösung von 20 Pixel pro Millimeter.",
     assumptionsTitle: "Idealbedingungen für die Bildaufnahme",
     assumptionsNote:
       "Das sind die Idealbedingungen. Nähte, die sie nicht erfüllen, prüfen wir trotzdem auf Anwesenheit. Kleine Fehler können dort aber schlecht oder gar nicht sichtbar sein und unerkannt bleiben.",

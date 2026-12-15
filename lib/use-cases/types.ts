@@ -30,6 +30,8 @@ export interface UseCaseBase {
   imageFit?: "cover" | "contain"
   imageCredit?: string
   youtubeId?: string
+  /** Names in the challenge and solution text that link to an external page (first mention only), e.g. partners. */
+  externalLinks?: { text: string; url: string }[]
   related: UseCaseId[]
 }
 

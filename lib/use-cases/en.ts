@@ -327,6 +327,75 @@ export const useCasesEn: Record<UseCaseId, UseCaseContent> = {
     ctaTitle: "Want to find weld defects in the body shop earlier?",
   },
 
+  "spot-weld": {
+    cardTitle: "Spot Weld Inspection",
+    cardTeaser:
+      "Presence, position and distances of every spot weld are inspected 100 % with cameras. Already in series production at one of the world's largest car makers.",
+    metaTitle: "Spot Weld Inspection with Camera and AI | IUNA AI",
+    metaDescription:
+      "Inspect resistance spot welds automatically: presence, position, edge distance and spacing of every spot weld according to the OEM test specification.",
+    serviceType: "Optical inspection of resistance spot welds with AI machine vision",
+    h1: "Automated spot weld inspection",
+    intro:
+      "In the body shop, thousands of spot welds hold the sheet metal parts together. If a spot weld is missing or sits too close to the edge, the joint is weaker than designed. The IUNA Weld Inspector inspects spot welds with cameras directly in the line: is every spot weld present, is it in the right place and are the distances correct? We already inspect spot welds in series production at one of the world's largest car makers.",
+    heroAlt:
+      "Spot weld inspection: schematic with static cameras above a sheet metal part, spot welds marked as OK and NG",
+    galleryAlts: [],
+    challengeTitle: "The challenge: many spot welds, little time, random checks only",
+    challenge: [
+      "A single sheet metal part often carries well over a hundred spot welds. The test specifications of the car makers require every spot weld to be present, to sit at the position given in the drawing and to keep minimum distances to the sheet edge, to the radius and to the neighbouring spot weld.",
+      "In practice, operators check this by eye and with templates, usually on random samples only. A spot weld that is missing after a cap change, a program change or a gun fault is sometimes only noticed many parts later.",
+    ],
+    solutionTitle: "The solution: cameras find and measure every spot weld",
+    solution: [
+      "Cameras capture all flanges of the part. The AI finds the electrode indentation of every spot weld in the image, even with changing reflections, oil or zinc coating. Rule-based algorithms then compare number and position with the specified state and measure the distances to the edge, to the radius and to the neighbouring spot weld.",
+      "Depending on the part and the cycle time, the inspection works with fixed cameras or with a camera on a robot. We take the limit values from your test specification or drawing.",
+      "Camera inspection evaluates the external features. You still prove the strength of the joint with chisel or ultrasonic tests, but in a more targeted way, because every part has already been checked completely for presence and position.",
+    ],
+    steps: [
+      "The part leaves the welding station and sits in the fixture or on the gripper.",
+      "Static cameras or a robot-guided camera capture all flanges with spot welds.",
+      "The IUNA AI server finds every spot weld and checks presence, position and distances.",
+      "The PLC receives an OK or NG result per part and rejects NG parts.",
+      "The user interface shows which spot weld is affected and why.",
+    ],
+    benefits: [
+      "100 % inspection of all visible spot welds instead of random samples.",
+      "Missing or misplaced spot welds are noticed on the first affected part, not in the audit.",
+      "Inspection according to the external quality features of your OEM test specification.",
+      "Image and result of every spot weld are documented per part.",
+      "Turnkey with camera, lighting, server and PLC connection.",
+    ],
+    faq: [
+      {
+        question: "Can a camera check the strength of a spot weld?",
+        answer:
+          "No. Nugget diameter and strength are inside the joint and are still proven by chisel test, ultrasonic test or destructive test. The camera checks the external features on every part: presence, position and distances.",
+      },
+      {
+        question: "Which standard is the inspection based on?",
+        answer:
+          "Spot welds are usually covered by the car makers' own test specifications. We set up the inspection according to the specification that applies to your part and take the limit values from it.",
+      },
+      {
+        question: "How many spot welds can the system inspect per part?",
+        answer:
+          "There is no fixed upper limit. One image usually covers several spot welds at once. How many cameras or robot positions are needed depends on part size, accessibility and cycle time.",
+      },
+      {
+        question: "Does it work on galvanised or oiled sheet metal?",
+        answer:
+          "Yes. The AI is trained on different surfaces. What matters is that the electrode indentation is visible at the surface and not covered by sealant or other parts.",
+      },
+      {
+        question: "Is there a reference?",
+        answer:
+          "Yes. We already inspect spot welds in series production at one of the world's largest car makers. Project details are confidential.",
+      },
+    ],
+    ctaTitle: "Want to secure every single spot weld?",
+  },
+
   "presence-check": {
     cardTitle: "Presence Check in Assembly",
     cardTeaser: "Nuts, bolts, studs, clips and holes are verified in a single inspection cycle.",

@@ -5,6 +5,7 @@ import { Button } from "@/components/ui/button"
 import { CcbConceptSketches } from "@/components/ccb-concept-sketches"
 import { CapabilityRequest } from "@/components/capability-request"
 import { JsonLd } from "@/components/json-ld"
+import { SpotWeldScope } from "@/components/spot-weld-scope"
 import { WeldScope } from "@/components/weld-scope"
 import { YouTubeLite } from "@/components/youtube-lite"
 import type { Locale } from "@/lib/seo"
@@ -191,7 +192,11 @@ export function UseCasePage({ useCase, locale }: { useCase: UseCase; locale: Loc
         </div>
       </section>
 
-      {useCase.product === "weld-inspector" && <WeldScope locale={locale} />}
+      {useCase.id === "spot-weld" ? (
+        <SpotWeldScope locale={locale} />
+      ) : (
+        useCase.product === "weld-inspector" && <WeldScope locale={locale} />
+      )}
 
       <CapabilityRequest
         locale={locale}

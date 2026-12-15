@@ -329,6 +329,75 @@ export const useCasesDe: Record<UseCaseId, UseCaseContent> = {
     ctaTitle: "Sie wollen Schweißfehler im Karosseriebau früher finden?",
   },
 
+  "spot-weld": {
+    cardTitle: "Prüfung von Schweißpunkten",
+    cardTeaser:
+      "Anwesenheit, Position und Abstände jedes Schweißpunkts werden mit Kameras zu 100 % geprüft. Bereits produktiv im Einsatz bei einem der größten Automobilhersteller der Welt.",
+    metaTitle: "Schweißpunktprüfung mit Kamera und KI | IUNA AI",
+    metaDescription:
+      "Punktschweißverbindungen automatisch prüfen: Anwesenheit, Position, Rand- und Punktabstand jedes Schweißpunkts nach OEM-Prüfvorschrift. Beratung anfragen.",
+    serviceType: "Optische Prüfung von Punktschweißverbindungen mit KI-Bildverarbeitung",
+    h1: "Automatische Prüfung von Schweißpunkten",
+    intro:
+      "Im Karosseriebau halten tausende Schweißpunkte die Blechteile zusammen. Fehlt ein Punkt oder sitzt er zu nah am Rand, ist die Verbindung schwächer als ausgelegt. Der IUNA Weld Inspector prüft Punktschweißverbindungen mit Kameras direkt in der Linie: Ist jeder Schweißpunkt vorhanden, sitzt er an der richtigen Stelle und stimmen die Abstände? Wir prüfen Schweißpunkte bereits produktiv bei einem der größten Automobilhersteller der Welt.",
+    heroAlt:
+      "Schweißpunktprüfung: schematische Darstellung mit statischen Kameras über einem Blechbauteil, Schweißpunkte als i. O. und n. i. O. markiert",
+    galleryAlts: [],
+    challengeTitle: "Die Herausforderung: viele Punkte, wenig Zeit, Prüfung nur in Stichproben",
+    challenge: [
+      "Ein einzelnes Blechbauteil trägt oft weit über hundert Schweißpunkte. Die Prüfvorschriften der Hersteller verlangen für jeden Punkt, dass er vorhanden ist, an der gezeichneten Position sitzt und Mindestabstände zum Blechrand, zum Radius und zum Nachbarpunkt einhält.",
+      "In der Praxis prüfen Werker das mit dem Auge und mit Schablonen, meist nur an Stichproben. Ein fehlender Punkt nach einem Kappenwechsel, einer Programmänderung oder einem Zangenfehler fällt so manchmal erst viele Teile später auf.",
+    ],
+    solutionTitle: "Die Lösung: Kameras finden und vermessen jeden Schweißpunkt",
+    solution: [
+      "Kameras nehmen alle Flansche des Bauteils auf. Die KI findet den Elektrodeneindruck jedes Schweißpunkts im Bild, auch bei wechselndem Glanz, Öl oder Zinkschicht. Regelbasierte Algorithmen vergleichen anschließend Anzahl und Position mit dem Sollzustand und messen die Abstände zum Rand, zum Radius und zum Nachbarpunkt.",
+      "Je nach Bauteil und Taktzeit arbeitet die Prüfung mit fest montierten Kameras oder mit einer Kamera am Roboter. Die Grenzwerte übernehmen wir aus Ihrer Prüfvorschrift oder Zeichnung.",
+      "Die Kameraprüfung bewertet die äußeren Merkmale. Die Festigkeit der Verbindung weisen Sie weiterhin mit Meißelprüfung oder Ultraschall nach, allerdings gezielter, weil jedes Bauteil bereits lückenlos auf Anwesenheit und Lage geprüft ist.",
+    ],
+    steps: [
+      "Das Bauteil kommt aus der Schweißstation und liegt in der Vorrichtung oder am Greifer.",
+      "Statische Kameras oder eine robotergeführte Kamera nehmen alle Flansche mit Schweißpunkten auf.",
+      "Der IUNA AI Server findet jeden Schweißpunkt und prüft Anwesenheit, Position und Abstände.",
+      "Die SPS erhält pro Bauteil das Ergebnis OK oder NG und schleust n. i. O.-Teile aus.",
+      "Die Bedienoberfläche zeigt, welcher Schweißpunkt betroffen ist und warum.",
+    ],
+    benefits: [
+      "100 % Prüfung aller sichtbaren Schweißpunkte statt Stichprobe.",
+      "Fehlende oder falsch gesetzte Punkte fallen am ersten betroffenen Bauteil auf, nicht erst im Audit.",
+      "Prüfung nach den äußeren Qualitätsmerkmalen Ihrer OEM-Prüfvorschrift.",
+      "Bild und Ergebnis jedes Schweißpunkts werden pro Bauteil dokumentiert.",
+      "Schlüsselfertig mit Kamera, Beleuchtung, Server und SPS-Anbindung.",
+    ],
+    faq: [
+      {
+        question: "Kann eine Kamera die Festigkeit eines Schweißpunkts prüfen?",
+        answer:
+          "Nein. Linsendurchmesser und Festigkeit liegen im Inneren der Verbindung und werden weiterhin per Meißelprüfung, Ultraschall oder zerstörender Prüfung nachgewiesen. Die Kamera prüft die äußeren Merkmale an jedem Bauteil: Anwesenheit, Position und Abstände.",
+      },
+      {
+        question: "Nach welcher Norm wird geprüft?",
+        answer:
+          "Für Schweißpunkte gelten meist herstellereigene Prüfvorschriften. Wir richten die Prüfung nach der Vorschrift ein, die für Ihr Bauteil gilt, und übernehmen die Grenzwerte daraus.",
+      },
+      {
+        question: "Wie viele Schweißpunkte kann das System pro Bauteil prüfen?",
+        answer:
+          "Eine feste Obergrenze gibt es nicht. Eine Aufnahme erfasst in der Regel mehrere Schweißpunkte gleichzeitig. Wie viele Kameras oder Roboterpositionen nötig sind, hängt von Bauteilgröße, Zugänglichkeit und Taktzeit ab.",
+      },
+      {
+        question: "Funktioniert das auch bei verzinkten oder geölten Blechen?",
+        answer:
+          "Ja. Die KI ist auf unterschiedliche Oberflächen trainiert. Wichtig ist, dass der Elektrodeneindruck an der Oberfläche sichtbar und nicht durch Dichtmasse oder andere Bauteile verdeckt ist.",
+      },
+      {
+        question: "Gibt es eine Referenz?",
+        answer:
+          "Ja. Wir prüfen Schweißpunkte bereits produktiv bei einem der größten Automobilhersteller der Welt. Details zum Projekt unterliegen der Vertraulichkeit.",
+      },
+    ],
+    ctaTitle: "Sie wollen jeden Schweißpunkt absichern?",
+  },
+
   "presence-check": {
     cardTitle: "Anwesenheitskontrolle in der Montage",
     cardTeaser:

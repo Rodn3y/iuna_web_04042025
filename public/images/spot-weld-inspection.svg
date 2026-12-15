@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="t">
+  <title id="t">Schematic: static cameras inspect the spot welds on a sheet metal part</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#111827"/><stop offset="1" stop-color="#030712"/></linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e5e7eb"/><stop offset="1" stop-color="#b6bcc6"/></linearGradient>
+    <linearGradient id="cone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.20"/><stop offset="1" stop-color="#ffffff" stop-opacity="0.02"/></linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <g stroke="#1f2937" stroke-width="1"><path d="M0 800H1600M0 850H1600M200 770L80 900M500 770L440 900M800 770V900M1100 770L1160 900M1400 770L1520 900M0 770H1600"/></g>
+  <rect x="180" y="90" width="1240" height="14" rx="4" fill="#374151"/>
+  <path d="M430 180L190 520H760Z" fill="url(#cone)"/>
+  <path d="M800 180L520 520H1080Z" fill="url(#cone)"/>
+  <path d="M1170 180L840 520H1410Z" fill="url(#cone)"/>
+  <g id="cam">
+    <rect x="422" y="104" width="16" height="26" fill="#4b5563"/>
+    <rect x="390" y="128" width="80" height="46" rx="6" fill="#d1d5db"/>
+    <rect x="414" y="174" width="32" height="16" rx="3" fill="#6b7280"/>
+    <circle cx="458" cy="140" r="4" fill="#cc0000"/>
+  </g>
+  <use href="#cam" x="370"/>
+  <use href="#cam" x="740"/>
+  <!-- lower sheet -->
+  <path d="M200 380H1400a16 16 0 0 1 16 16V700a16 16 0 0 1-16 16H200a16 16 0 0 1-16-16V396a16 16 0 0 1 16-16Z" fill="#9ca3af"/>
+  <!-- upper sheet with two flanges and a raised bead between them -->
+  <path d="M230 392H1370a10 10 0 0 1 10 10V676a10 10 0 0 1-10 10H230a10 10 0 0 1-10-10V402a10 10 0 0 1 10-10Z" fill="url(#steel)"/>
+  <rect x="250" y="486" width="1100" height="100" rx="26" fill="#f3f4f6" stroke="#9ca3af" stroke-width="3"/>
+  <rect x="270" y="502" width="1060" height="68" rx="18" fill="#d1d5db"/>
+  <circle cx="300" cy="430" r="13" fill="#6b7280"/><circle cx="297" cy="427" r="6" fill="#9ca3af"/><circle cx="300" cy="430" r="24" fill="none" stroke="#22c55e" stroke-width="5"/><circle cx="412" cy="430" r="13" fill="#6b7280"/><circle cx="409" cy="427" r="6" fill="#9ca3af"/><circle cx="412" cy="430" r="24" fill="none" stroke="#22c55e" stroke-width="5"/><circle cx="524" cy="430" r="13" fill="#6b7280"/><circle cx="521" cy="427" r="6" fill="#9ca3af"/><circle cx="524" cy="430" r="24" fill="none" stroke="#22c55e" stroke-width="5"/><circle cx="636" cy="430" r="24" fill="none" stroke="#ef4444" stroke-width="5" stroke-dasharray="9 7"/><path d="M625 419L647 441M647 419L625 441" stroke="#ef4444" stroke-width="5" stroke-linecap="round"/><circle cx="748" cy="430" r="13" fill="#6b7280"/><circle cx="745" cy="427" r="6" fill="#9ca3af"/><circle cx="748" cy="430" r="24" fill="none" stroke="#22c55e" stroke-width="5"/><circle cx="860" cy="430" r="13" fill="#6b7280"/><circle cx="857" cy="427" r="6" fill="#9ca3af"/><circle cx="860" cy="430" r="24" fill="none" stroke="#22c55e" stroke-width="5"/><circle cx="972" cy="430" r="13" fill="#6b7280"/><circle cx="969" cy="427" r="6" fill="#9ca3af"/><circle cx="972" cy="430" r="24" fill="none" stroke="#22c55e" stroke-width="5"/><circle cx="1084" cy="430" r="13" fill="#6b7280"/><circle cx="1081" cy="427" r="6" fill="#9ca3af"/><circle cx="1084" cy="430" r="24" fill="none" stroke="#22c55e" stroke-width="5"/><circle cx="1196" cy="430" r="13" fill="#6b7280"/><circle cx="1193" cy="427" r="6" fill="#9ca3af"/><circle cx="1196" cy="430" r="24" fill="none" stroke="#22c55e" stroke-width="5"/><circle cx="1308" cy="430" r="13" fill="#6b7280"/><circle cx="1305" cy="427" r="6" fill="#9ca3af"/><circle cx="1308" cy="430" r="24" fill="none" stroke="#22c55e" stroke-width="5"/><circle cx="300" cy="640" r="13" fill="#6b7280"/><circle cx="297" cy="637" r="6" fill="#9ca3af"/><circle cx="300" cy="640" r="24" fill="none" stroke="#22c55e" stroke-width="5"/><circle cx="412" cy="640" r="13" fill="#6b7280"/><circle cx="409" cy="637" r="6" fill="#9ca3af"/><circle cx="412" cy="640" r="24" fill="none" stroke="#22c55e" stroke-width="5"/><circle cx="524" cy="640" r="13" fill="#6b7280"/><circle cx="521" cy="637" r="6" fill="#9ca3af"/><circle cx="524" cy="640" r="24" fill="none" stroke="#22c55e" stroke-width="5"/><circle cx="636" cy="640" r="13" fill="#6b7280"/><circle cx="633" cy="637" r="6" fill="#9ca3af"/><circle cx="636" cy="640" r="24" fill="none" stroke="#22c55e" stroke-width="5"/><circle cx="748" cy="640" r="13" fill="#6b7280"/><circle cx="745" cy="637" r="6" fill="#9ca3af"/><circle cx="748" cy="640" r="24" fill="none" stroke="#22c55e" stroke-width="5"/><circle cx="860" cy="640" r="13" fill="#6b7280"/><circle cx="857" cy="637" r="6" fill="#9ca3af"/><circle cx="860" cy="640" r="24" fill="none" stroke="#22c55e" stroke-width="5"/><circle cx="972" cy="640" r="13" fill="#6b7280"/><circle cx="969" cy="637" r="6" fill="#9ca3af"/><circle cx="972" cy="640" r="24" fill="none" stroke="#22c55e" stroke-width="5"/><circle cx="1084" cy="640" r="24" fill="none" stroke="#9ca3af" stroke-width="3" stroke-dasharray="6 6"/><circle cx="1104" cy="674" r="13" fill="#6b7280"/><circle cx="1104" cy="674" r="13" fill="none" stroke="#4b5563" stroke-width="2"/><circle cx="1104" cy="674" r="24" fill="none" stroke="#ef4444" stroke-width="5"/><circle cx="1196" cy="640" r="13" fill="#6b7280"/><circle cx="1193" cy="637" r="6" fill="#9ca3af"/><circle cx="1196" cy="640" r="24" fill="none" stroke="#22c55e" stroke-width="5"/><circle cx="1308" cy="640" r="13" fill="#6b7280"/><circle cx="1305" cy="637" r="6" fill="#9ca3af"/><circle cx="1308" cy="640" r="24" fill="none" stroke="#22c55e" stroke-width="5"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700">
+    <rect x="220" y="775" width="26" height="26" rx="13" fill="none" stroke="#22c55e" stroke-width="5"/><text x="262" y="799" fill="#e5e7eb">OK</text>
+    <rect x="360" y="775" width="26" height="26" rx="13" fill="none" stroke="#ef4444" stroke-width="5"/><text x="402" y="799" fill="#e5e7eb">NG</text>
+  </g>
+</svg>

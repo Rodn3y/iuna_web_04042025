@@ -13,6 +13,7 @@ export const useCaseBases: UseCaseBase[] = [
     heroImage: "/images/seat-structure-mag-welding.jpg",
     gallery: ["/images/iuna-web-demo-seat-20250630-2.png", "/images/seat-structure-ui-2.png"],
     youtubeId: "sKVWE_th-1E",
+    externalLinks: [{ text: "AWL", url: "https://awlautomation.com/solutions/ai-weld-inspection/" }],
     related: ["cross-car-beam", "bumper-beam", "body-in-white"],
   },
   {

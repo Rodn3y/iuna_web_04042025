@@ -1,3 +1,4 @@
+import type React from "react"
 import Image from "next/image"
 import Link from "next/link"
 import { ArrowRight, Check, ChevronRight, X } from "lucide-react"
@@ -13,11 +14,41 @@ import { SITE_URL, absoluteUrl } from "@/lib/site"
 import { getUseCaseById, type UseCase } from "@/lib/use-cases"
 import { productNames, useCaseUi } from "@/lib/use-cases/ui"
 
-function Paragraphs({ items }: { items: string[] }) {
+type ExternalLink = { text: string; url: string }
+
+/** Renders a paragraph and turns the first whole-word mention of each link text into an external link. */
+function LinkedText({ text, links }: { text: string; links: ExternalLink[] }) {
+  const parts: React.ReactNode[] = []
+  let rest = text
+  for (const link of links) {
+    const escaped = link.text.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
+    const match = new RegExp(`\\b${escaped}\\b`).exec(rest)
+    if (!match) continue
+    parts.push(rest.slice(0, match.index))
+    parts.push(
+      <a
+        key={link.url}
+        href={link.url}
+        target="_blank"
+        rel="noopener"
+        className="font-semibold text-primary hover:underline"
+      >
+        {link.text}
+      </a>,
+    )
+    rest = rest.slice(match.index + link.text.length)
+  }
+  parts.push(rest)
+  return <>{parts}</>
+}
+
+function Paragraphs({ items, links = [] }: { items: string[]; links?: ExternalLink[] }) {
   return (
     <div className="mt-6 space-y-4 text-lg text-gray-600">
       {items.map((text) => (
-        <p key={text}>{text}</p>
+        <p key={text}>
+          <LinkedText text={text} links={links} />
+        </p>
       ))}
     </div>
   )
@@ -131,11 +162,11 @@ export function UseCasePage({ useCase, locale }: { useCase: UseCase; locale: Loc
         <div className="container grid gap-16 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
           <div>
             <h2 className="text-3xl font-bold tracking-tight text-gray-900">{useCase.challengeTitle}</h2>
-            <Paragraphs items={useCase.challenge} />
+            <Paragraphs items={useCase.challenge} links={useCase.externalLinks} />
           </div>
           <div>
             <h2 className="text-3xl font-bold tracking-tight text-gray-900">{useCase.solutionTitle}</h2>
-            <Paragraphs items={useCase.solution} />
+            <Paragraphs items={useCase.solution} links={useCase.externalLinks} />
             {useCase.reference && (
               <p className="mt-6 text-gray-600">
                 {useCase.reference.lead}{" "}

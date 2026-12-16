@@ -97,8 +97,442 @@ export default function WeldSeamScannerPage() {
         </div>
       </section>
 
+      {/* System, not a toolkit */}
+      <section className="bg-gray-50 py-20">
+        <div className="container px-4 sm:px-6 lg:px-8">
+          <div className="mx-auto max-w-3xl text-center mb-12">
+            <span className="inline-block px-4 py-1 rounded-full bg-primary/10 text-primary text-sm font-medium mb-4">
+              A system, not a toolkit
+            </span>
+            <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">A complete system, not a toolkit</h2>
+            <p className="mt-4 text-lg text-gray-600">Many AI offerings for weld inspection are software frameworks or smart cameras: you get the tools, but configuring, labelling and training are up to you, and whether the inspection works reliably only becomes clear in your own project. With IUNA you get a weld inspection that runs in your production.</p>
+          </div>
+          <div className="mx-auto grid max-w-5xl gap-8 md:grid-cols-2">
+            <div className="rounded-2xl border border-gray-200 bg-white p-8">
+              <h3 className="text-xl font-bold text-gray-900">Software framework or smart camera</h3>
+              <p className="mt-1 text-sm text-gray-500">You configure and train it yourself</p>
+              <ul className="mt-6 space-y-3">
+                  <li className="flex items-start gap-3">
+                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-gray-400"></span>
+                    <span className="text-gray-600">Select cameras and lighting and set up the system yourself</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-gray-400"></span>
+                    <span className="text-gray-600">Collect and label image data, train the models yourself</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-gray-400"></span>
+                    <span className="text-gray-600">Limited computing power of a smart camera restricts the size of the AI models</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-gray-400"></span>
+                    <span className="text-gray-600">Integration into PLC and line, commissioning and the outcome stay with you</span>
+                  </li>
+              </ul>
+            </div>
+            <div className="rounded-2xl border-2 border-primary bg-primary/5 p-8 shadow-lg">
+              <h3 className="text-xl font-bold text-gray-900">IUNA Weld Inspector</h3>
+              <p className="mt-1 text-sm font-medium text-primary">Complete system from one source</p>
+              <ul className="mt-6 space-y-3">
+                  <li className="flex items-start gap-3">
+                    <Check className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
+                    <span className="text-gray-800">Cameras, lighting, AI server and PLC: hardware selected and supplied by us</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <Check className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
+                    <span className="text-gray-800">Inspection software and pre-trained AI foundation models: most defects detected without prior training</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <Check className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
+                    <span className="text-gray-800">IUNA AI Server with NVIDIA GPU runs far larger neural networks than a smart camera</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <Check className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
+                    <span className="text-gray-800">Feasibility shown on your sample parts in advance, commissioning by us or our integration partners</span>
+                  </li>
+              </ul>
+            </div>
+          </div>
+          <p className="mx-auto mt-10 max-w-3xl text-center text-lg font-medium text-gray-900">Whether by us or one of our integration partners: commissioning is only complete when the automated weld inspection is running in your production.</p>
+        </div>
+      </section>
+
+      {/* Video Section */}
+      <section className="bg-white py-20">
+        <div className="container px-4 sm:px-6 lg:px-8">
+          <div className="mx-auto max-w-3xl text-center mb-10">
+            <span className="inline-block px-4 py-1 rounded-full bg-primary/10 text-primary text-sm font-medium mb-4">
+              See it in action
+            </span>
+            <h2 className="text-4xl font-bold tracking-tight text-gray-900">The Weld Inspector in a seat-structure cell</h2>
+            <p className="mt-4 text-lg text-gray-600">See how the Weld Inspector checks the weld seams of a seat structure automatically, directly in the production cell.</p>
+          </div>
+          <div className="mx-auto max-w-4xl">
+            <YouTubeLite
+              videoId="sKVWE_th-1E"
+              title="Video: the Weld Inspector in operation"
+              consentNote="The video is loaded from YouTube when you press play."
+              poster="/images/seat-structure-mag-welding.jpg"
+            />
+            <p className="mt-6 text-center">
+              <Link href="/use-cases/seat-structure-weld-inspection" className="text-primary font-medium hover:underline">
+                More about the seat-structure use case &rarr;
+              </Link>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Advantages of automated visual weld seam inspection */}
+      <section className="bg-gray-50 py-24">
+        <div className="container px-4 sm:px-6 lg:px-8">
+          <div className="mx-auto max-w-6xl">
+            <div className="text-center mb-16">
+              <h2 className="text-3xl md:text-4xl font-bold tracking-tight text-gray-900">
+                Advantages of Automated Visual Weld Seam Inspection
+              </h2>
+              <p className="mt-4 text-lg text-gray-600 max-w-3xl mx-auto">
+                See why leading manufacturers choose the IUNA AI Weld Inspector over laser-based and ultrasound systems
+              </p>
+            </div>
+
+            {/* Speed Highlight */}
+            <div className="bg-primary rounded-2xl p-8 md:p-12 text-white mb-12">
+              <div className="grid md:grid-cols-2 gap-8 items-center">
+                <div>
+                  <div className="inline-flex items-center gap-2 bg-white/20 rounded-full px-4 py-2 text-sm font-medium mb-4">
+                    <Zap className="h-4 w-4" />
+                    Lightning Fast
+                  </div>
+                  <h3 className="text-2xl md:text-3xl font-bold mb-4">Image Capture in Less Than 0.5 Seconds</h3>
+                  <p className="text-white/90 text-lg">
+                    The AI Weld Inspector flies over the seam (or the part moves past the camera), and the result is
+                    available immediately. We don't slow down your production line - we keep pace with it.
+                  </p>
+                </div>
+                <div className="flex justify-center">
+                  <div className="relative">
+                    <div className="text-8xl md:text-9xl font-bold text-white/20">&lt;0.5s</div>
+                    <div className="absolute inset-0 flex items-center justify-center">
+                      <div className="text-center">
+                        <div className="text-5xl md:text-6xl font-bold">100%</div>
+                        <div className="text-lg font-medium">Inline Inspection</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Comparison Cards */}
+            <div className="grid md:grid-cols-2 gap-8 mb-12">
+              {/* vs Laser */}
+              <div className="bg-white rounded-xl shadow-lg border border-gray-100 overflow-hidden">
+                <div className="bg-gray-900 text-white px-6 py-4">
+                  <h3 className="text-xl font-bold flex items-center gap-2">
+                    <CheckCircle className="h-5 w-5 text-green-400" />
+                    vs. Laser-Based Systems
+                  </h3>
+                </div>
+                <div className="p-6 space-y-4">
+                  <div className="flex items-start gap-3">
+                    <div className="mt-1 h-5 w-5 rounded-full bg-green-100 flex items-center justify-center flex-shrink-0">
+                      <CheckCircle className="h-3 w-3 text-green-600" />
+                    </div>
+                    <div>
+                      <p className="font-medium text-gray-900">Significantly More Cost-Effective</p>
+                      <p className="text-sm text-gray-600">
+                        No expensive 3D laser profile sensors required - just high-resolution industrial cameras
+                      </p>
+                    </div>
+                  </div>
+                  <div className="flex items-start gap-3">
+                    <div className="mt-1 h-5 w-5 rounded-full bg-green-100 flex items-center justify-center flex-shrink-0">
+                      <CheckCircle className="h-3 w-3 text-green-600" />
+                    </div>
+                    <div>
+                      <p className="font-medium text-gray-900">Much Faster Inspection</p>
+                      <p className="text-sm text-gray-600">
+                        Extremely fast cycle times that don't slow down your production
+                      </p>
+                    </div>
+                  </div>
+                  <div className="flex items-start gap-3">
+                    <div className="mt-1 h-5 w-5 rounded-full bg-green-100 flex items-center justify-center flex-shrink-0">
+                      <CheckCircle className="h-3 w-3 text-green-600" />
+                    </div>
+                    <div>
+                      <p className="font-medium text-gray-900">Superior Detection for Low-Height Welds</p>
+                      <p className="text-sm text-gray-600">
+                        Detects fine details where laser systems reach their limits
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              {/* vs Ultrasound */}
+              <div className="bg-white rounded-xl shadow-lg border border-gray-100 overflow-hidden">
+                <div className="bg-gray-900 text-white px-6 py-4">
+                  <h3 className="text-xl font-bold flex items-center gap-2">
+                    <CheckCircle className="h-5 w-5 text-green-400" />
+                    vs. Ultrasound Testing
+                  </h3>
+                </div>
+                <div className="p-6 space-y-4">
+                  <div className="flex items-start gap-3">
+                    <div className="mt-1 h-5 w-5 rounded-full bg-green-100 flex items-center justify-center flex-shrink-0">
+                      <CheckCircle className="h-3 w-3 text-green-600" />
+                    </div>
+                    <div>
+                      <p className="font-medium text-gray-900">100% Inline Inspection</p>
+                      <p className="text-sm text-gray-600">
+                        We inspect every single part in cycle time - no offline sampling required
+                      </p>
+                    </div>
+                  </div>
+                  <div className="flex items-start gap-3">
+                    <div className="mt-1 h-5 w-5 rounded-full bg-green-100 flex items-center justify-center flex-shrink-0">
+                      <CheckCircle className="h-3 w-3 text-green-600" />
+                    </div>
+                    <div>
+                      <p className="font-medium text-gray-900">No Part Contamination</p>
+                      <p className="text-sm text-gray-600">
+                        Non-contact inspection keeps your parts clean and ready for the next process
+                      </p>
+                    </div>
+                  </div>
+                  <div className="flex items-start gap-3">
+                    <div className="mt-1 h-5 w-5 rounded-full bg-green-100 flex items-center justify-center flex-shrink-0">
+                      <CheckCircle className="h-3 w-3 text-green-600" />
+                    </div>
+                    <div>
+                      <p className="font-medium text-gray-900">Low Maintenance</p>
+                      <p className="text-sm text-gray-600">
+                        No coupling agents, no wear parts - reliable operation with minimal upkeep
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* One-Click Reporting */}
+            <div className="bg-white rounded-xl shadow-lg border border-gray-100 p-8 mb-12">
+              <div className="grid md:grid-cols-2 gap-8 items-center">
+                <div>
+                  <div className="inline-flex items-center gap-2 bg-primary/10 text-primary rounded-full px-4 py-2 text-sm font-medium mb-4">
+                    <BarChart3 className="h-4 w-4" />
+                    Comprehensive Analytics
+                  </div>
+                  <h3 className="text-2xl font-bold text-gray-900 mb-4">One-Click Complete Reports</h3>
+                  <p className="text-gray-600 mb-6">
+                    Our customers love the ability to generate complete inspection reports with a single click. See
+                    exactly which weld seams are causing problems, how many welds across how many products are defective
+                    on average, and track quality trends over time.
+                  </p>
+                  <ul className="space-y-3">
+                    <li className="flex items-center gap-3 text-gray-700">
+                      <CheckCircle className="h-5 w-5 text-primary flex-shrink-0" />
+                      Identify problematic welds instantly
+                    </li>
+                    <li className="flex items-center gap-3 text-gray-700">
+                      <CheckCircle className="h-5 w-5 text-primary flex-shrink-0" />
+                      Average defect rates across products
+                    </li>
+                    <li className="flex items-center gap-3 text-gray-700">
+                      <CheckCircle className="h-5 w-5 text-primary flex-shrink-0" />
+                      Historical trend analysis
+                    </li>
+                    <li className="flex items-center gap-3 text-gray-700">
+                      <CheckCircle className="h-5 w-5 text-primary flex-shrink-0" />
+                      Export to PDF, CSV, or integrate via API
+                    </li>
+                  </ul>
+                </div>
+                <div className="bg-gray-50 rounded-lg p-6">
+                  <div className="space-y-4">
+                    <div className="flex justify-between items-center">
+                      <span className="text-sm font-medium text-gray-600">Inspection Rate</span>
+                      <span className="text-sm font-bold text-primary">100%</span>
+                    </div>
+                    <div className="h-2 bg-gray-200 rounded-full overflow-hidden">
+                      <div className="h-full bg-primary rounded-full" style={{ width: "100%" }}></div>
+                    </div>
+                    <div className="flex justify-between items-center">
+                      <span className="text-sm font-medium text-gray-600">OK Rate (Today)</span>
+                      <span className="text-sm font-bold text-green-600">98.7%</span>
+                    </div>
+                    <div className="h-2 bg-gray-200 rounded-full overflow-hidden">
+                      <div className="h-full bg-green-500 rounded-full" style={{ width: "98.7%" }}></div>
+                    </div>
+                    <div className="flex justify-between items-center">
+                      <span className="text-sm font-medium text-gray-600">Parts Inspected</span>
+                      <span className="text-sm font-bold text-gray-900">12,847</span>
+                    </div>
+                    <div className="flex justify-between items-center">
+                      <span className="text-sm font-medium text-gray-600">Welds Analyzed</span>
+                      <span className="text-sm font-bold text-gray-900">154,164</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* One-Click Reporting */}
+            <div className="grid md:grid-cols-3 gap-6">
+              <div className="bg-white rounded-xl shadow-md border border-gray-100 p-6 text-center">
+                <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mx-auto mb-4">
+                  <Settings className="h-6 w-6 text-primary" />
+                </div>
+                <h4 className="font-bold text-gray-900 mb-2">Drop-in Solution</h4>
+                <p className="text-sm text-gray-600">
+                  Ready to integrate into any robot cell without extensive modifications
+                </p>
+              </div>
+              <div className="bg-white rounded-xl shadow-md border border-gray-100 p-6 text-center">
+                <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mx-auto mb-4">
+                  <Clock className="h-6 w-6 text-primary" />
+                </div>
+                <h4 className="font-bold text-gray-900 mb-2">Real-Time Results</h4>
+                <p className="text-sm text-gray-600">
+                  Operates in production cycle time with instant pass/fail decisions
+                </p>
+              </div>
+              <div className="bg-white rounded-xl shadow-md border border-gray-100 p-6 text-center">
+                <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mx-auto mb-4">
+                  <Shield className="h-6 w-6 text-primary" />
+                </div>
+                <h4 className="font-bold text-gray-900 mb-2">Consistent Quality</h4>
+                <p className="text-sm text-gray-600">Eliminates human error with objective, repeatable inspections</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-white py-20">
+        <div className="container px-4 sm:px-6 lg:px-8">
+          {/* Section Header */}
+          <div className="text-center mb-16">
+            <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+              Intelligent Weld Seam Analysis
+            </h2>
+            <p className="text-lg text-gray-600 max-w-3xl mx-auto">
+              As an automated weld inspection system, our software combines deep learning-based AI models with
+              rule-based algorithms, enabling precise detection of defects and accurate measurement of weld seam
+              dimensions in millimeters.
+            </p>
+          </div>
+
+          {/* Main Feature Grid */}
+          <div className="grid gap-8 lg:grid-cols-2 mb-16">
+            {/* Left Column - OK/NOT OK Comparison */}
+            <div className="bg-white rounded-2xl shadow-lg overflow-hidden">
+              <div className="relative aspect-[3/2]">
+                <Image
+                  src="/images/weld-seam-comparison-new.png"
+                  alt="IUNA Weld Inspector - Comparison of OK and defective (NOT OK) weld seams"
+                  fill
+                  className="object-cover"
+                />
+              </div>
+              <div className="p-6">
+                <h3 className="text-xl font-semibold text-gray-900 mb-3">Automated Defect Detection</h3>
+                <p className="text-gray-600 mb-4">
+                  Automatic classification of weld seams as OK or NOT OK based on trained AI models that detect:
+                </p>
+                <ul className="space-y-2">
+                  <li className="flex items-center text-gray-600">
+                    <Check className="h-4 w-4 text-primary mr-2 flex-shrink-0" />
+                    <span>Cracks, pores and blowholes</span>
+                  </li>
+                  <li className="flex items-center text-gray-600">
+                    <Check className="h-4 w-4 text-primary mr-2 flex-shrink-0" />
+                    <span>Burn-through and spatter</span>
+                  </li>
+                  <li className="flex items-center text-gray-600">
+                    <Check className="h-4 w-4 text-primary mr-2 flex-shrink-0" />
+                    <span>Asymmetry and geometric deviations</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            {/* Right Column - Tolerance & Segmentation */}
+            <div className="bg-white rounded-2xl shadow-lg overflow-hidden">
+              <div className="relative aspect-[3/2]">
+                <Image
+                  src="/images/weld-seam-tolerance.png"
+                  alt="IUNA Weld Inspector - Tolerance and segmentation analysis"
+                  fill
+                  className="object-cover"
+                />
+              </div>
+              <div className="p-6">
+                <h3 className="text-xl font-semibold text-gray-900 mb-3">Tolerance & Segmentation Analysis</h3>
+                <p className="text-gray-600 mb-4">
+                  Rule-based algorithms verify weld seam position and dimensions against predefined tolerance ranges:
+                </p>
+                <ul className="space-y-2">
+                  <li className="flex items-center text-gray-600">
+                    <Check className="h-4 w-4 text-primary mr-2 flex-shrink-0" />
+                    <span>Precise position verification</span>
+                  </li>
+                  <li className="flex items-center text-gray-600">
+                    <Check className="h-4 w-4 text-primary mr-2 flex-shrink-0" />
+                    <span>Automatic tolerance range checking</span>
+                  </li>
+                  <li className="flex items-center text-gray-600">
+                    <Check className="h-4 w-4 text-primary mr-2 flex-shrink-0" />
+                    <span>AI-powered segmentation</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          {/* Precision Measurement Highlight */}
+          <div className="bg-white rounded-2xl shadow-lg overflow-hidden">
+            <div className="grid lg:grid-cols-2 items-center">
+              <div className="relative aspect-[3/2] lg:aspect-auto lg:h-full">
+                <Image
+                  src="/images/weld-seam-measure-mm.jpg"
+                  alt="IUNA Weld Inspector - Precise weld seam measurement in millimeters"
+                  fill
+                  className="object-cover"
+                />
+              </div>
+              <div className="p-8 lg:p-12">
+                <div className="inline-flex items-center px-3 py-1 rounded-full bg-primary/10 text-primary text-sm font-medium mb-4">
+                  <Ruler className="h-4 w-4 mr-2" />
+                  Precision Measurement
+                </div>
+                <h3 className="text-2xl font-bold text-gray-900 mb-4">Weld Seam Dimensions in Millimeters</h3>
+                <p className="text-gray-600 mb-6">
+                  The hybrid approach of deep learning and rule-based algorithms enables precise measurement of weld
+                  seam length and width directly in millimeters. We can also measure directly at the component edge,
+                  ensuring the seam is symmetrical to the edge and verifying proper bonding. This provides accurate
+                  dimensional data for quality documentation and process optimization.
+                </p>
+                <div className="grid grid-cols-2 gap-4">
+                  <div className="bg-gray-50 rounded-lg p-4">
+                    <div className="text-2xl font-bold text-primary mb-1">{`<0.5mm`}</div>
+                    <div className="text-sm text-gray-600">Measurement Accuracy</div>
+                  </div>
+                  <div className="bg-gray-50 rounded-lg p-4">
+                    <div className="text-2xl font-bold text-primary mb-1">100%</div>
+                    <div className="text-sm text-gray-600">Documented Results</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Overview Section - ISO standards with expandable descriptions */}
-      <section className="bg-gradient-to-b from-gray-50 to-white py-20">
+      <section className="bg-gray-50 py-20">
         <div className="container px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
             <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
@@ -373,214 +807,14 @@ export default function WeldSeamScannerPage() {
         </div>
       </section>
 
-      <section className="bg-gray-50 py-20">
-        <div className="container px-4 sm:px-6 lg:px-8">
-          {/* Section Header */}
-          <div className="text-center mb-16">
-            <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
-              Intelligent Weld Seam Analysis
-            </h2>
-            <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-              As an automated weld inspection system, our software combines deep learning-based AI models with
-              rule-based algorithms, enabling precise detection of defects and accurate measurement of weld seam
-              dimensions in millimeters.
-            </p>
-          </div>
+      {/* Inspection scope according to ISO 5817 */}
+      <WeldScope locale="en" />
 
-          {/* Main Feature Grid */}
-          <div className="grid gap-8 lg:grid-cols-2 mb-16">
-            {/* Left Column - OK/NOT OK Comparison */}
-            <div className="bg-white rounded-2xl shadow-lg overflow-hidden">
-              <div className="relative aspect-[3/2]">
-                <Image
-                  src="/images/weld-seam-comparison-new.png"
-                  alt="IUNA Weld Inspector - Comparison of OK and defective (NOT OK) weld seams"
-                  fill
-                  className="object-cover"
-                />
-              </div>
-              <div className="p-6">
-                <h3 className="text-xl font-semibold text-gray-900 mb-3">Automated Defect Detection</h3>
-                <p className="text-gray-600 mb-4">
-                  Automatic classification of weld seams as OK or NOT OK based on trained AI models that detect:
-                </p>
-                <ul className="space-y-2">
-                  <li className="flex items-center text-gray-600">
-                    <Check className="h-4 w-4 text-primary mr-2 flex-shrink-0" />
-                    <span>Cracks, pores and blowholes</span>
-                  </li>
-                  <li className="flex items-center text-gray-600">
-                    <Check className="h-4 w-4 text-primary mr-2 flex-shrink-0" />
-                    <span>Burn-through and spatter</span>
-                  </li>
-                  <li className="flex items-center text-gray-600">
-                    <Check className="h-4 w-4 text-primary mr-2 flex-shrink-0" />
-                    <span>Asymmetry and geometric deviations</span>
-                  </li>
-                </ul>
-              </div>
-            </div>
-
-            {/* Right Column - Tolerance & Segmentation */}
-            <div className="bg-white rounded-2xl shadow-lg overflow-hidden">
-              <div className="relative aspect-[3/2]">
-                <Image
-                  src="/images/weld-seam-tolerance.png"
-                  alt="IUNA Weld Inspector - Tolerance and segmentation analysis"
-                  fill
-                  className="object-cover"
-                />
-              </div>
-              <div className="p-6">
-                <h3 className="text-xl font-semibold text-gray-900 mb-3">Tolerance & Segmentation Analysis</h3>
-                <p className="text-gray-600 mb-4">
-                  Rule-based algorithms verify weld seam position and dimensions against predefined tolerance ranges:
-                </p>
-                <ul className="space-y-2">
-                  <li className="flex items-center text-gray-600">
-                    <Check className="h-4 w-4 text-primary mr-2 flex-shrink-0" />
-                    <span>Precise position verification</span>
-                  </li>
-                  <li className="flex items-center text-gray-600">
-                    <Check className="h-4 w-4 text-primary mr-2 flex-shrink-0" />
-                    <span>Automatic tolerance range checking</span>
-                  </li>
-                  <li className="flex items-center text-gray-600">
-                    <Check className="h-4 w-4 text-primary mr-2 flex-shrink-0" />
-                    <span>AI-powered segmentation</span>
-                  </li>
-                </ul>
-              </div>
-            </div>
-          </div>
-
-          {/* Precision Measurement Highlight */}
-          <div className="bg-white rounded-2xl shadow-lg overflow-hidden">
-            <div className="grid lg:grid-cols-2 items-center">
-              <div className="relative aspect-[3/2] lg:aspect-auto lg:h-full">
-                <Image
-                  src="/images/weld-seam-measure-mm.jpg"
-                  alt="IUNA Weld Inspector - Precise weld seam measurement in millimeters"
-                  fill
-                  className="object-cover"
-                />
-              </div>
-              <div className="p-8 lg:p-12">
-                <div className="inline-flex items-center px-3 py-1 rounded-full bg-primary/10 text-primary text-sm font-medium mb-4">
-                  <Ruler className="h-4 w-4 mr-2" />
-                  Precision Measurement
-                </div>
-                <h3 className="text-2xl font-bold text-gray-900 mb-4">Weld Seam Dimensions in Millimeters</h3>
-                <p className="text-gray-600 mb-6">
-                  The hybrid approach of deep learning and rule-based algorithms enables precise measurement of weld
-                  seam length and width directly in millimeters. We can also measure directly at the component edge,
-                  ensuring the seam is symmetrical to the edge and verifying proper bonding. This provides accurate
-                  dimensional data for quality documentation and process optimization.
-                </p>
-                <div className="grid grid-cols-2 gap-4">
-                  <div className="bg-gray-50 rounded-lg p-4">
-                    <div className="text-2xl font-bold text-primary mb-1">{`<0.5mm`}</div>
-                    <div className="text-sm text-gray-600">Measurement Accuracy</div>
-                  </div>
-                  <div className="bg-gray-50 rounded-lg p-4">
-                    <div className="text-2xl font-bold text-primary mb-1">100%</div>
-                    <div className="text-sm text-gray-600">Documented Results</div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Video Section */}
-      <section className="bg-white py-20">
-        <div className="container px-4 sm:px-6 lg:px-8">
-          <div className="mx-auto max-w-3xl text-center mb-10">
-            <span className="inline-block px-4 py-1 rounded-full bg-primary/10 text-primary text-sm font-medium mb-4">
-              See it in action
-            </span>
-            <h2 className="text-4xl font-bold tracking-tight text-gray-900">The Weld Inspector in a seat-structure cell</h2>
-            <p className="mt-4 text-lg text-gray-600">See how the Weld Inspector checks the weld seams of a seat structure automatically, directly in the production cell.</p>
-          </div>
-          <div className="mx-auto max-w-4xl">
-            <YouTubeLite
-              videoId="sKVWE_th-1E"
-              title="Video: the Weld Inspector in operation"
-              consentNote="The video is loaded from YouTube when you press play."
-              poster="/images/seat-structure-mag-welding.jpg"
-            />
-            <p className="mt-6 text-center">
-              <Link href="/use-cases/seat-structure-weld-inspection" className="text-primary font-medium hover:underline">
-                More about the seat-structure use case &rarr;
-              </Link>
-            </p>
-          </div>
-        </div>
-      </section>
-
-      {/* System, not a toolkit */}
-      <section className="bg-gray-50 py-20">
-        <div className="container px-4 sm:px-6 lg:px-8">
-          <div className="mx-auto max-w-3xl text-center mb-12">
-            <span className="inline-block px-4 py-1 rounded-full bg-primary/10 text-primary text-sm font-medium mb-4">
-              A system, not a toolkit
-            </span>
-            <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">A complete system, not a toolkit</h2>
-            <p className="mt-4 text-lg text-gray-600">Many AI offerings for weld inspection are software frameworks or smart cameras: you get the tools, but configuring, labelling and training are up to you, and whether the inspection works reliably only becomes clear in your own project. With IUNA you get a weld inspection that runs in your production.</p>
-          </div>
-          <div className="mx-auto grid max-w-5xl gap-8 md:grid-cols-2">
-            <div className="rounded-2xl border border-gray-200 bg-white p-8">
-              <h3 className="text-xl font-bold text-gray-900">Software framework or smart camera</h3>
-              <p className="mt-1 text-sm text-gray-500">You configure and train it yourself</p>
-              <ul className="mt-6 space-y-3">
-                  <li className="flex items-start gap-3">
-                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-gray-400"></span>
-                    <span className="text-gray-600">Select cameras and lighting and set up the system yourself</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-gray-400"></span>
-                    <span className="text-gray-600">Collect and label image data, train the models yourself</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-gray-400"></span>
-                    <span className="text-gray-600">Limited computing power of a smart camera restricts the size of the AI models</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-gray-400"></span>
-                    <span className="text-gray-600">Integration into PLC and line, commissioning and the outcome stay with you</span>
-                  </li>
-              </ul>
-            </div>
-            <div className="rounded-2xl border-2 border-primary bg-primary/5 p-8 shadow-lg">
-              <h3 className="text-xl font-bold text-gray-900">IUNA Weld Inspector</h3>
-              <p className="mt-1 text-sm font-medium text-primary">Complete system from one source</p>
-              <ul className="mt-6 space-y-3">
-                  <li className="flex items-start gap-3">
-                    <Check className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
-                    <span className="text-gray-800">Cameras, lighting, AI server and PLC: hardware selected and supplied by us</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <Check className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
-                    <span className="text-gray-800">Inspection software and pre-trained AI foundation models: most defects detected without prior training</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <Check className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
-                    <span className="text-gray-800">IUNA AI Server with NVIDIA GPU runs far larger neural networks than a smart camera</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <Check className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
-                    <span className="text-gray-800">Feasibility shown on your sample parts in advance, commissioning by us or our integration partners</span>
-                  </li>
-              </ul>
-            </div>
-          </div>
-          <p className="mx-auto mt-10 max-w-3xl text-center text-lg font-medium text-gray-900">Whether by us or one of our integration partners: commissioning is only complete when the automated weld inspection is running in your production.</p>
-        </div>
-      </section>
+      {/* Capability document and budget quote */}
+      <CapabilityRequest locale="en" page="Weld Inspector" variant="weld" />
 
       {/* System Components Section */}
-      <section className="bg-gradient-to-b from-gray-50 to-white py-24">
+      <section className="bg-gray-50 py-24">
         <div className="container px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-4xl text-center mb-16">
             <span className="inline-block px-4 py-1 rounded-full bg-primary/10 text-primary text-sm font-medium mb-4">
@@ -800,7 +1034,7 @@ export default function WeldSeamScannerPage() {
       </section>
 
       {/* Flexible System Integration Options */}
-      <section className="bg-gradient-to-b from-white to-gray-50 py-24">
+      <section className="bg-white py-24">
         <div className="container px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-4xl text-center mb-12">
             <h2 className="text-3xl font-bold tracking-tight text-gray-900">Flexible System Integration Options</h2>
@@ -935,240 +1169,6 @@ export default function WeldSeamScannerPage() {
         </div>
       </section>
 
-      {/* Advantages of automated visual weld seam inspection */}
-      <section className="bg-gradient-to-b from-gray-50 to-white py-24">
-        <div className="container px-4 sm:px-6 lg:px-8">
-          <div className="mx-auto max-w-6xl">
-            <div className="text-center mb-16">
-              <h2 className="text-3xl md:text-4xl font-bold tracking-tight text-gray-900">
-                Advantages of Automated Visual Weld Seam Inspection
-              </h2>
-              <p className="mt-4 text-lg text-gray-600 max-w-3xl mx-auto">
-                See why leading manufacturers choose the IUNA AI Weld Inspector over laser-based and ultrasound systems
-              </p>
-            </div>
-
-            {/* Speed Highlight */}
-            <div className="bg-primary rounded-2xl p-8 md:p-12 text-white mb-12">
-              <div className="grid md:grid-cols-2 gap-8 items-center">
-                <div>
-                  <div className="inline-flex items-center gap-2 bg-white/20 rounded-full px-4 py-2 text-sm font-medium mb-4">
-                    <Zap className="h-4 w-4" />
-                    Lightning Fast
-                  </div>
-                  <h3 className="text-2xl md:text-3xl font-bold mb-4">Image Capture in Less Than 0.5 Seconds</h3>
-                  <p className="text-white/90 text-lg">
-                    The AI Weld Inspector flies over the seam (or the part moves past the camera), and the result is
-                    available immediately. We don't slow down your production line - we keep pace with it.
-                  </p>
-                </div>
-                <div className="flex justify-center">
-                  <div className="relative">
-                    <div className="text-8xl md:text-9xl font-bold text-white/20">&lt;0.5s</div>
-                    <div className="absolute inset-0 flex items-center justify-center">
-                      <div className="text-center">
-                        <div className="text-5xl md:text-6xl font-bold">100%</div>
-                        <div className="text-lg font-medium">Inline Inspection</div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            {/* Comparison Cards */}
-            <div className="grid md:grid-cols-2 gap-8 mb-12">
-              {/* vs Laser */}
-              <div className="bg-white rounded-xl shadow-lg border border-gray-100 overflow-hidden">
-                <div className="bg-gray-900 text-white px-6 py-4">
-                  <h3 className="text-xl font-bold flex items-center gap-2">
-                    <CheckCircle className="h-5 w-5 text-green-400" />
-                    vs. Laser-Based Systems
-                  </h3>
-                </div>
-                <div className="p-6 space-y-4">
-                  <div className="flex items-start gap-3">
-                    <div className="mt-1 h-5 w-5 rounded-full bg-green-100 flex items-center justify-center flex-shrink-0">
-                      <CheckCircle className="h-3 w-3 text-green-600" />
-                    </div>
-                    <div>
-                      <p className="font-medium text-gray-900">Significantly More Cost-Effective</p>
-                      <p className="text-sm text-gray-600">
-                        No expensive 3D laser profile sensors required - just high-resolution industrial cameras
-                      </p>
-                    </div>
-                  </div>
-                  <div className="flex items-start gap-3">
-                    <div className="mt-1 h-5 w-5 rounded-full bg-green-100 flex items-center justify-center flex-shrink-0">
-                      <CheckCircle className="h-3 w-3 text-green-600" />
-                    </div>
-                    <div>
-                      <p className="font-medium text-gray-900">Much Faster Inspection</p>
-                      <p className="text-sm text-gray-600">
-                        Extremely fast cycle times that don't slow down your production
-                      </p>
-                    </div>
-                  </div>
-                  <div className="flex items-start gap-3">
-                    <div className="mt-1 h-5 w-5 rounded-full bg-green-100 flex items-center justify-center flex-shrink-0">
-                      <CheckCircle className="h-3 w-3 text-green-600" />
-                    </div>
-                    <div>
-                      <p className="font-medium text-gray-900">Superior Detection for Low-Height Welds</p>
-                      <p className="text-sm text-gray-600">
-                        Detects fine details where laser systems reach their limits
-                      </p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              {/* vs Ultrasound */}
-              <div className="bg-white rounded-xl shadow-lg border border-gray-100 overflow-hidden">
-                <div className="bg-gray-900 text-white px-6 py-4">
-                  <h3 className="text-xl font-bold flex items-center gap-2">
-                    <CheckCircle className="h-5 w-5 text-green-400" />
-                    vs. Ultrasound Testing
-                  </h3>
-                </div>
-                <div className="p-6 space-y-4">
-                  <div className="flex items-start gap-3">
-                    <div className="mt-1 h-5 w-5 rounded-full bg-green-100 flex items-center justify-center flex-shrink-0">
-                      <CheckCircle className="h-3 w-3 text-green-600" />
-                    </div>
-                    <div>
-                      <p className="font-medium text-gray-900">100% Inline Inspection</p>
-                      <p className="text-sm text-gray-600">
-                        We inspect every single part in cycle time - no offline sampling required
-                      </p>
-                    </div>
-                  </div>
-                  <div className="flex items-start gap-3">
-                    <div className="mt-1 h-5 w-5 rounded-full bg-green-100 flex items-center justify-center flex-shrink-0">
-                      <CheckCircle className="h-3 w-3 text-green-600" />
-                    </div>
-                    <div>
-                      <p className="font-medium text-gray-900">No Part Contamination</p>
-                      <p className="text-sm text-gray-600">
-                        Non-contact inspection keeps your parts clean and ready for the next process
-                      </p>
-                    </div>
-                  </div>
-                  <div className="flex items-start gap-3">
-                    <div className="mt-1 h-5 w-5 rounded-full bg-green-100 flex items-center justify-center flex-shrink-0">
-                      <CheckCircle className="h-3 w-3 text-green-600" />
-                    </div>
-                    <div>
-                      <p className="font-medium text-gray-900">Low Maintenance</p>
-                      <p className="text-sm text-gray-600">
-                        No coupling agents, no wear parts - reliable operation with minimal upkeep
-                      </p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            {/* One-Click Reporting */}
-            <div className="bg-white rounded-xl shadow-lg border border-gray-100 p-8 mb-12">
-              <div className="grid md:grid-cols-2 gap-8 items-center">
-                <div>
-                  <div className="inline-flex items-center gap-2 bg-primary/10 text-primary rounded-full px-4 py-2 text-sm font-medium mb-4">
-                    <BarChart3 className="h-4 w-4" />
-                    Comprehensive Analytics
-                  </div>
-                  <h3 className="text-2xl font-bold text-gray-900 mb-4">One-Click Complete Reports</h3>
-                  <p className="text-gray-600 mb-6">
-                    Our customers love the ability to generate complete inspection reports with a single click. See
-                    exactly which weld seams are causing problems, how many welds across how many products are defective
-                    on average, and track quality trends over time.
-                  </p>
-                  <ul className="space-y-3">
-                    <li className="flex items-center gap-3 text-gray-700">
-                      <CheckCircle className="h-5 w-5 text-primary flex-shrink-0" />
-                      Identify problematic welds instantly
-                    </li>
-                    <li className="flex items-center gap-3 text-gray-700">
-                      <CheckCircle className="h-5 w-5 text-primary flex-shrink-0" />
-                      Average defect rates across products
-                    </li>
-                    <li className="flex items-center gap-3 text-gray-700">
-                      <CheckCircle className="h-5 w-5 text-primary flex-shrink-0" />
-                      Historical trend analysis
-                    </li>
-                    <li className="flex items-center gap-3 text-gray-700">
-                      <CheckCircle className="h-5 w-5 text-primary flex-shrink-0" />
-                      Export to PDF, CSV, or integrate via API
-                    </li>
-                  </ul>
-                </div>
-                <div className="bg-gray-50 rounded-lg p-6">
-                  <div className="space-y-4">
-                    <div className="flex justify-between items-center">
-                      <span className="text-sm font-medium text-gray-600">Inspection Rate</span>
-                      <span className="text-sm font-bold text-primary">100%</span>
-                    </div>
-                    <div className="h-2 bg-gray-200 rounded-full overflow-hidden">
-                      <div className="h-full bg-primary rounded-full" style={{ width: "100%" }}></div>
-                    </div>
-                    <div className="flex justify-between items-center">
-                      <span className="text-sm font-medium text-gray-600">OK Rate (Today)</span>
-                      <span className="text-sm font-bold text-green-600">98.7%</span>
-                    </div>
-                    <div className="h-2 bg-gray-200 rounded-full overflow-hidden">
-                      <div className="h-full bg-green-500 rounded-full" style={{ width: "98.7%" }}></div>
-                    </div>
-                    <div className="flex justify-between items-center">
-                      <span className="text-sm font-medium text-gray-600">Parts Inspected</span>
-                      <span className="text-sm font-bold text-gray-900">12,847</span>
-                    </div>
-                    <div className="flex justify-between items-center">
-                      <span className="text-sm font-medium text-gray-600">Welds Analyzed</span>
-                      <span className="text-sm font-bold text-gray-900">154,164</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            {/* One-Click Reporting */}
-            <div className="grid md:grid-cols-3 gap-6">
-              <div className="bg-white rounded-xl shadow-md border border-gray-100 p-6 text-center">
-                <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mx-auto mb-4">
-                  <Settings className="h-6 w-6 text-primary" />
-                </div>
-                <h4 className="font-bold text-gray-900 mb-2">Drop-in Solution</h4>
-                <p className="text-sm text-gray-600">
-                  Ready to integrate into any robot cell without extensive modifications
-                </p>
-              </div>
-              <div className="bg-white rounded-xl shadow-md border border-gray-100 p-6 text-center">
-                <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mx-auto mb-4">
-                  <Clock className="h-6 w-6 text-primary" />
-                </div>
-                <h4 className="font-bold text-gray-900 mb-2">Real-Time Results</h4>
-                <p className="text-sm text-gray-600">
-                  Operates in production cycle time with instant pass/fail decisions
-                </p>
-              </div>
-              <div className="bg-white rounded-xl shadow-md border border-gray-100 p-6 text-center">
-                <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mx-auto mb-4">
-                  <Shield className="h-6 w-6 text-primary" />
-                </div>
-                <h4 className="font-bold text-gray-900 mb-2">Consistent Quality</h4>
-                <p className="text-sm text-gray-600">Eliminates human error with objective, repeatable inspections</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Inspection scope according to ISO 5817 */}
-      <WeldScope locale="en" />
-
-      {/* Capability document and budget quote */}
-      <CapabilityRequest locale="en" page="Weld Inspector" variant="weld" />
-
       {/* Implementation Process */}
       <section className="bg-gray-50 py-20">
         <div className="container px-4 sm:px-6 lg:px-8">
@@ -1264,6 +1264,7 @@ export default function WeldSeamScannerPage() {
           </div>
         </div>
       </section>
+
     </main>
   )
 }

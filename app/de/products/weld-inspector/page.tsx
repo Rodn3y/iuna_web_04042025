@@ -98,8 +98,422 @@ export default function WeldSeamScannerPage() {
         </div>
       </section>
 
+      {/* System, not a toolkit */}
+      <section className="bg-gray-50 py-20">
+        <div className="container px-4 sm:px-6 lg:px-8">
+          <div className="mx-auto max-w-3xl text-center mb-12">
+            <span className="inline-block px-4 py-1 rounded-full bg-primary/10 text-primary text-sm font-medium mb-4">
+              System statt Baukasten
+            </span>
+            <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">Komplettsystem statt Baukasten</h2>
+            <p className="mt-4 text-lg text-gray-600">Viele KI-Angebote für die Schweißnahtprüfung sind Software-Frameworks oder Smart-Kameras: Sie bekommen die Werkzeuge, konfigurieren, labeln und trainieren aber selbst, und ob die Prüfung zuverlässig funktioniert, zeigt sich erst im eigenen Projekt. Von IUNA bekommen Sie eine Schweißnahtprüfung, die in Ihrer Produktion läuft.</p>
+          </div>
+          <div className="mx-auto grid max-w-5xl gap-8 md:grid-cols-2">
+            <div className="rounded-2xl border border-gray-200 bg-white p-8">
+              <h3 className="text-xl font-bold text-gray-900">Software-Framework oder Smart-Kamera</h3>
+              <p className="mt-1 text-sm text-gray-500">Sie konfigurieren und trainieren selbst</p>
+              <ul className="mt-6 space-y-3">
+                  <li className="flex items-start gap-3">
+                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-gray-400"></span>
+                    <span className="text-gray-600">Kameras und Beleuchtung auswählen und das System selbst einrichten</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-gray-400"></span>
+                    <span className="text-gray-600">Bilddaten sammeln, labeln und die Modelle selbst trainieren</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-gray-400"></span>
+                    <span className="text-gray-600">Begrenzte Rechenleistung einer Smart-Kamera beschränkt die Größe der KI-Modelle</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-gray-400"></span>
+                    <span className="text-gray-600">Anbindung an SPS und Linie, Inbetriebnahme und Ergebnis bleiben bei Ihnen</span>
+                  </li>
+              </ul>
+            </div>
+            <div className="rounded-2xl border-2 border-primary bg-primary/5 p-8 shadow-lg">
+              <h3 className="text-xl font-bold text-gray-900">IUNA Weld Inspector</h3>
+              <p className="mt-1 text-sm font-medium text-primary">Komplettsystem aus einer Hand</p>
+              <ul className="mt-6 space-y-3">
+                  <li className="flex items-start gap-3">
+                    <Check className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
+                    <span className="text-gray-800">Kameras, Beleuchtung, KI-Server und SPS: Hardware von uns ausgewählt und geliefert</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <Check className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
+                    <span className="text-gray-800">Prüfsoftware und vortrainierte KI-Foundation-Modelle: die meisten Fehler ohne Anlernen erkennbar</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <Check className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
+                    <span className="text-gray-800">IUNA AI Server mit NVIDIA-GPU führt weit größere neuronale Netze aus als eine Smart-Kamera</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <Check className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
+                    <span className="text-gray-800">Machbarkeit vorab an Ihren Musterteilen gezeigt, Inbetriebnahme durch uns oder unsere Integrationspartner</span>
+                  </li>
+              </ul>
+            </div>
+          </div>
+          <p className="mx-auto mt-10 max-w-3xl text-center text-lg font-medium text-gray-900">Ob durch uns oder einen unserer Integrationspartner: Die Inbetriebnahme endet erst, wenn die automatisierte Schweißnahtprüfung in Ihrer Produktion läuft.</p>
+        </div>
+      </section>
+
+      {/* Video Section */}
+      <section className="bg-white py-20">
+        <div className="container px-4 sm:px-6 lg:px-8">
+          <div className="mx-auto max-w-3xl text-center mb-10">
+            <span className="inline-block px-4 py-1 rounded-full bg-primary/10 text-primary text-sm font-medium mb-4">
+              Im Einsatz
+            </span>
+            <h2 className="text-4xl font-bold tracking-tight text-gray-900">Der Weld Inspector in einer Prüfzelle für Sitzstrukturen</h2>
+            <p className="mt-4 text-lg text-gray-600">So prüft der Weld Inspector die Schweißnähte einer Sitzstruktur automatisch, direkt in der Produktionszelle.</p>
+          </div>
+          <div className="mx-auto max-w-4xl">
+            <YouTubeLite
+              videoId="sKVWE_th-1E"
+              title="Video: der Weld Inspector im Betrieb"
+              consentNote="Das Video wird erst beim Abspielen von YouTube geladen."
+              poster="/images/seat-structure-mag-welding.jpg"
+            />
+            <p className="mt-6 text-center">
+              <Link href="/de/use-cases/schweissnahtpruefung-sitzstruktur" className="text-primary font-medium hover:underline">
+                Mehr zum Use Case Sitzstruktur &rarr;
+              </Link>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Advantages Section */}
+      <section className="bg-gray-50 py-24">
+        <div className="container px-4 sm:px-6 lg:px-8">
+          <div className="mx-auto max-w-6xl">
+            <div className="text-center mb-16">
+              <h2 className="text-3xl md:text-4xl font-bold tracking-tight text-gray-900">
+                Vorteile der automatisierten visuellen Schweißnahtprüfung
+              </h2>
+              <p className="mt-4 text-lg text-gray-600 max-w-3xl mx-auto">
+                Erfahren Sie, warum führende Hersteller den IUNA AI Weld Inspector gegenüber laserbasierten und
+                Ultraschall-Systemen bevorzugen
+              </p>
+            </div>
+
+            {/* Speed Highlight */}
+            <div className="bg-primary rounded-2xl p-8 md:p-12 text-white mb-12">
+              <div className="grid md:grid-cols-2 gap-8 items-center">
+                <div>
+                  <div className="inline-flex items-center gap-2 bg-white/20 rounded-full px-4 py-2 text-sm font-medium mb-4">
+                    <Zap className="h-4 w-4" />
+                    Blitzschnell
+                  </div>
+                  <h3 className="text-2xl md:text-3xl font-bold mb-4">Bildaufnahme in weniger als 0,5 Sekunden</h3>
+                  <p className="text-white/90 text-lg">
+                    Der AI Weld Inspector fliegt über die Naht (oder das Bauteil bewegt sich an der Kamera vorbei), und
+                    das Ergebnis liegt sofort vor. Wir bremsen Ihre Produktionslinie nicht - wir halten mit ihr Schritt.
+                  </p>
+                </div>
+                <div className="flex justify-center">
+                  <div className="relative">
+                    <div className="text-8xl md:text-9xl font-bold text-white/20">&lt;0,5s</div>
+                    <div className="absolute inset-0 flex items-center justify-center">
+                      <div className="text-center">
+                        <div className="text-5xl md:text-6xl font-bold">100%</div>
+                        <div className="text-lg font-medium">Inline-Prüfung</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Comparison Cards */}
+            <div className="grid md:grid-cols-2 gap-8 mb-12">
+              {/* vs Laser */}
+              <div className="bg-white rounded-xl shadow-lg border border-gray-100 overflow-hidden">
+                <div className="bg-gray-900 text-white px-6 py-4 flex items-center gap-2">
+                  <div className="flex gap-1.5">
+                    <div className="w-3 h-3 rounded-full bg-red-500"></div>
+                    <div className="w-3 h-3 rounded-full bg-yellow-500"></div>
+                    <div className="w-3 h-3 rounded-full bg-green-500"></div>
+                  </div>
+                  <span className="text-gray-400 text-sm ml-2">IUNA Control Center</span>
+                </div>
+                <div className="relative aspect-[16/10]">
+                  <Image
+                    src="/images/iuna-ai-weld-inspector-user-interface-3d-viewer.png"
+                    alt="IUNA AI Weld Inspector Benutzeroberfläche mit 3D-Viewer für Schweißnahtprüfungsergebnisse"
+                    fill
+                    className="object-cover"
+                  />
+                </div>
+              </div>
+
+              {/* vs Ultrasound */}
+              <div className="bg-white rounded-xl shadow-lg border border-gray-100 overflow-hidden">
+                <div className="bg-gray-900 text-white px-6 py-4">
+                  <h3 className="text-xl font-bold flex items-center gap-2">
+                    <CheckCircle className="h-5 w-5 text-green-400" />
+                    vs. Ultraschallprüfung
+                  </h3>
+                </div>
+                <div className="p-6 space-y-4">
+                  <div className="flex items-start gap-3">
+                    <div className="mt-1 h-5 w-5 rounded-full bg-green-100 flex items-center justify-center flex-shrink-0">
+                      <CheckCircle className="h-3 w-3 text-green-600" />
+                    </div>
+                    <div>
+                      <p className="font-medium text-gray-900">100% Inline-Prüfung</p>
+                      <p className="text-sm text-gray-600">
+                        Wir prüfen jedes einzelne Teil im Takt - keine Offline-Stichproben erforderlich
+                      </p>
+                    </div>
+                  </div>
+                  <div className="flex items-start gap-3">
+                    <div className="mt-1 h-5 w-5 rounded-full bg-green-100 flex items-center justify-center flex-shrink-0">
+                      <CheckCircle className="h-3 w-3 text-green-600" />
+                    </div>
+                    <div>
+                      <p className="font-medium text-gray-900">Keine Bauteilkontamination</p>
+                      <p className="text-sm text-gray-600">
+                        Berührungslose Prüfung hält Ihre Bauteile sauber für den nächsten Prozess
+                      </p>
+                    </div>
+                  </div>
+                  <div className="flex items-start gap-3">
+                    <div className="mt-1 h-5 w-5 rounded-full bg-green-100 flex items-center justify-center flex-shrink-0">
+                      <CheckCircle className="h-3 w-3 text-green-600" />
+                    </div>
+                    <div>
+                      <p className="font-medium text-gray-900">Wartungsarm</p>
+                      <p className="text-sm text-gray-600">
+                        Keine Koppelmittel, keine Verschleißteile - zuverlässiger Betrieb mit minimalem Aufwand
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* One-Click Reporting */}
+            <div className="bg-white rounded-xl shadow-lg border border-gray-100 p-8 mb-12">
+              <div className="grid md:grid-cols-2 gap-8 items-center">
+                <div>
+                  <div className="inline-flex items-center gap-2 bg-primary/10 text-primary rounded-full px-4 py-2 text-sm font-medium mb-4">
+                    <BarChart3 className="h-4 w-4" />
+                    Umfassende Analysen
+                  </div>
+                  <h3 className="text-2xl font-bold text-gray-900 mb-4">Komplette Reports mit einem Klick</h3>
+                  <p className="text-gray-600 mb-6">
+                    Unsere Kunden schätzen die Möglichkeit, mit einem einzigen Klick vollständige Inspektionsberichte zu
+                    generieren. Sehen Sie genau, welche Schweißnähte Probleme verursachen, wie viele Nähte an wie vielen
+                    Produkten durchschnittlich fehlerhaft sind, und verfolgen Sie Qualitätstrends über die Zeit.
+                  </p>
+                  <ul className="space-y-3">
+                    <li className="flex items-center gap-3 text-gray-700">
+                      <CheckCircle className="h-5 w-5 text-primary flex-shrink-0" />
+                      Problematische Nähte sofort identifizieren
+                    </li>
+                    <li className="flex items-center gap-3 text-gray-700">
+                      <CheckCircle className="h-5 w-5 text-primary flex-shrink-0" />
+                      Durchschnittliche Fehlerraten über Produkte
+                    </li>
+                    <li className="flex items-center gap-3 text-gray-700">
+                      <CheckCircle className="h-5 w-5 text-primary flex-shrink-0" />
+                      Historische Trendanalyse
+                    </li>
+                    <li className="flex items-center gap-3 text-gray-700">
+                      <CheckCircle className="h-5 w-5 text-primary flex-shrink-0" />
+                      Export als PDF, CSV oder Integration via API
+                    </li>
+                  </ul>
+                </div>
+                <div className="bg-gray-50 rounded-lg p-6">
+                  <div className="space-y-4">
+                    <div className="flex justify-between items-center">
+                      <span className="text-sm font-medium text-gray-600">Prüfrate</span>
+                      <span className="text-sm font-bold text-primary">100%</span>
+                    </div>
+                    <div className="h-2 bg-gray-200 rounded-full overflow-hidden">
+                      <div className="h-full bg-primary rounded-full" style={{ width: "100%" }}></div>
+                    </div>
+                    <div className="flex justify-between items-center">
+                      <span className="text-sm font-medium text-gray-600">OK-Rate (Heute)</span>
+                      <span className="text-sm font-bold text-green-600">98,7%</span>
+                    </div>
+                    <div className="h-2 bg-gray-200 rounded-full overflow-hidden">
+                      <div className="h-full bg-green-500 rounded-full" style={{ width: "98.7%" }}></div>
+                    </div>
+                    <div className="flex justify-between items-center">
+                      <span className="text-sm font-medium text-gray-600">Geprüfte Teile</span>
+                      <span className="text-sm font-bold text-gray-900">12.847</span>
+                    </div>
+                    <div className="flex justify-between items-center">
+                      <span className="text-sm font-medium text-gray-600">Analysierte Nähte</span>
+                      <span className="text-sm font-bold text-gray-900">154.164</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Drop-in Solution */}
+            <div className="grid md:grid-cols-3 gap-6">
+              <div className="bg-white rounded-xl shadow-md border border-gray-100 p-6 text-center">
+                <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mx-auto mb-4">
+                  <Settings className="h-6 w-6 text-primary" />
+                </div>
+                <h4 className="font-bold text-gray-900 mb-2">Drop-in-Lösung</h4>
+                <p className="text-sm text-gray-600">
+                  Bereit zur Integration in jede Roboterzelle ohne umfangreiche Anpassungen
+                </p>
+              </div>
+              <div className="bg-white rounded-xl shadow-md border border-gray-100 p-6 text-center">
+                <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mx-auto mb-4">
+                  <Clock className="h-6 w-6 text-primary" />
+                </div>
+                <h4 className="font-bold text-gray-900 mb-2">Echtzeit-Ergebnisse</h4>
+                <p className="text-sm text-gray-600">
+                  Arbeitet im Produktionstakt mit sofortigen OK/NOK-Entscheidungen
+                </p>
+              </div>
+              <div className="bg-white rounded-xl shadow-md border border-gray-100 p-6 text-center">
+                <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mx-auto mb-4">
+                  <Shield className="h-6 w-6 text-primary" />
+                </div>
+                <h4 className="font-bold text-gray-900 mb-2">Konstante Qualität</h4>
+                <p className="text-sm text-gray-600">
+                  Eliminiert menschliche Fehler durch objektive, wiederholbare Prüfungen
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-white py-20">
+        <div className="container px-4 sm:px-6 lg:px-8">
+          {/* Section Header */}
+          <div className="text-center mb-16">
+            <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+              Intelligente Schweißnahtanalyse
+            </h2>
+            <p className="text-lg text-gray-600 max-w-3xl mx-auto">
+              Für die automatisierte Schweißnahtkontrolle kombiniert unsere Software Deep-Learning-basierte KI-Modelle
+              mit regelbasierten Algorithmen und ermöglicht so eine präzise Fehlererkennung sowie eine genaue Messung
+              der Schweißnahtabmessungen in Millimetern.
+            </p>
+          </div>
+
+          {/* Main Feature Grid */}
+          <div className="grid gap-8 lg:grid-cols-2 mb-16">
+            {/* Left Column - I.O./N.I.O. Comparison */}
+            <div className="bg-white rounded-2xl shadow-lg overflow-hidden">
+              <div className="relative aspect-[3/2]">
+                <Image
+                  src="/images/weld-seam-comparison-new.png"
+                  alt="IUNA Weld Inspector - Vergleich von OK (I.O.) und fehlerhaften (N.I.O.) Schweißnähten"
+                  fill
+                  className="object-cover"
+                />
+              </div>
+              <div className="p-6">
+                <h3 className="text-xl font-semibold text-gray-900 mb-3">Automatische Fehlererkennung</h3>
+                <p className="text-gray-600 mb-4">
+                  Automatische Klassifizierung von Schweißnähten als OK (I.O.) oder NICHT OK (N.I.O.) basierend auf
+                  trainierten KI-Modellen, die erkennen:
+                </p>
+                <ul className="space-y-2">
+                  <li className="flex items-center text-gray-600">
+                    <Check className="h-4 w-4 text-primary mr-2 flex-shrink-0" />
+                    <span>Risse, Poren und Blasenlöcher</span>
+                  </li>
+                  <li className="flex items-center text-gray-600">
+                    <Check className="h-4 w-4 text-primary mr-2 flex-shrink-0" />
+                    <span>Durchbrand und Spritzer</span>
+                  </li>
+                  <li className="flex items-center text-gray-600">
+                    <Check className="h-4 w-4 text-primary mr-2 flex-shrink-0" />
+                    <span>Asymmetrie und geometrische Abweichungen</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            {/* Right Column - Tolerance & Segmentation */}
+            <div className="bg-white rounded-2xl shadow-lg overflow-hidden">
+              <div className="relative aspect-[3/2]">
+                <Image
+                  src="/images/weld-seam-tolerance.png"
+                  alt="IUNA Weld Inspector - Toleranz- und Segmentierungsanalyse"
+                  fill
+                  className="object-cover"
+                />
+              </div>
+              <div className="p-6">
+                <h3 className="text-xl font-semibold text-gray-900 mb-3">Toleranz- & Segmentierungsanalyse</h3>
+                <p className="text-gray-600 mb-4">
+                  Regelbasierte Algorithmen verifizieren Position und Abmessungen der Schweißnaht gegen vordefinierte
+                  Toleranzbereiche:
+                </p>
+                <ul className="space-y-2">
+                  <li className="flex items-center text-gray-600">
+                    <Check className="h-4 w-4 text-primary mr-2 flex-shrink-0" />
+                    <span>Präzise Positionsverifizierung</span>
+                  </li>
+                  <li className="flex items-center text-gray-600">
+                    <Check className="h-4 w-4 text-primary mr-2 flex-shrink-0" />
+                    <span>Automatische Toleranzbereichsprüfung</span>
+                  </li>
+                  <li className="flex items-center text-gray-600">
+                    <Check className="h-4 w-4 text-primary mr-2 flex-shrink-0" />
+                    <span>KI-gestützte Segmentierung</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          {/* Precision Measurement Highlight */}
+          <div className="bg-white rounded-2xl shadow-lg overflow-hidden">
+            <div className="grid lg:grid-cols-2 items-center">
+              <div className="relative aspect-[3/2] lg:aspect-auto lg:h-full">
+                <Image
+                  src="/images/weld-seam-measure-mm.jpg"
+                  alt="IUNA Weld Inspector - Präzise Schweißnahtmessung in Millimetern"
+                  fill
+                  className="object-cover"
+                />
+              </div>
+              <div className="p-8 lg:p-12">
+                <div className="inline-flex items-center px-3 py-1 rounded-full bg-primary/10 text-primary text-sm font-medium mb-4">
+                  <Ruler className="h-4 w-4 mr-2" />
+                  Präzisionsmessung
+                </div>
+                <h3 className="text-2xl font-bold text-gray-900 mb-4">Schweißnahtabmessungen in Millimetern</h3>
+                <p className="text-gray-600 mb-6">
+                  Der hybride Ansatz aus Deep Learning und regelbasierten Algorithmen ermöglicht die präzise Messung von
+                  Schweißnahtlänge und -breite direkt in Millimetern. Wir können auch direkt an der Bauteilkante messen,
+                  um sicherzustellen, dass die Naht symmetrisch zur Kante liegt und die tatsächliche Anbindung
+                  gewährleistet ist. Dies liefert genaue Maßdaten für die Qualitätsdokumentation und Prozessoptimierung.
+                </p>
+                <div className="grid grid-cols-2 gap-4">
+                  <div className="bg-gray-50 rounded-lg p-4">
+                    <div className="text-2xl font-bold text-primary mb-1">{`<0,5mm`}</div>
+                    <div className="text-sm text-gray-600">Messgenauigkeit</div>
+                  </div>
+                  <div className="bg-gray-50 rounded-lg p-4">
+                    <div className="text-2xl font-bold text-primary mb-1">100%</div>
+                    <div className="text-sm text-gray-600">Dokumentierte Ergebnisse</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Overview Section - ISO standards with expandable descriptions */}
-      <section className="bg-gradient-to-b from-gray-50 to-white py-20">
+      <section className="bg-gray-50 py-20">
         <div className="container px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
             <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
@@ -375,216 +789,14 @@ export default function WeldSeamScannerPage() {
         </div>
       </section>
 
-      <section className="bg-gray-50 py-20">
-        <div className="container px-4 sm:px-6 lg:px-8">
-          {/* Section Header */}
-          <div className="text-center mb-16">
-            <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
-              Intelligente Schweißnahtanalyse
-            </h2>
-            <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-              Für die automatisierte Schweißnahtkontrolle kombiniert unsere Software Deep-Learning-basierte KI-Modelle
-              mit regelbasierten Algorithmen und ermöglicht so eine präzise Fehlererkennung sowie eine genaue Messung
-              der Schweißnahtabmessungen in Millimetern.
-            </p>
-          </div>
+      {/* Inspection scope according to ISO 5817 */}
+      <WeldScope locale="de" />
 
-          {/* Main Feature Grid */}
-          <div className="grid gap-8 lg:grid-cols-2 mb-16">
-            {/* Left Column - I.O./N.I.O. Comparison */}
-            <div className="bg-white rounded-2xl shadow-lg overflow-hidden">
-              <div className="relative aspect-[3/2]">
-                <Image
-                  src="/images/weld-seam-comparison-new.png"
-                  alt="IUNA Weld Inspector - Vergleich von OK (I.O.) und fehlerhaften (N.I.O.) Schweißnähten"
-                  fill
-                  className="object-cover"
-                />
-              </div>
-              <div className="p-6">
-                <h3 className="text-xl font-semibold text-gray-900 mb-3">Automatische Fehlererkennung</h3>
-                <p className="text-gray-600 mb-4">
-                  Automatische Klassifizierung von Schweißnähten als OK (I.O.) oder NICHT OK (N.I.O.) basierend auf
-                  trainierten KI-Modellen, die erkennen:
-                </p>
-                <ul className="space-y-2">
-                  <li className="flex items-center text-gray-600">
-                    <Check className="h-4 w-4 text-primary mr-2 flex-shrink-0" />
-                    <span>Risse, Poren und Blasenlöcher</span>
-                  </li>
-                  <li className="flex items-center text-gray-600">
-                    <Check className="h-4 w-4 text-primary mr-2 flex-shrink-0" />
-                    <span>Durchbrand und Spritzer</span>
-                  </li>
-                  <li className="flex items-center text-gray-600">
-                    <Check className="h-4 w-4 text-primary mr-2 flex-shrink-0" />
-                    <span>Asymmetrie und geometrische Abweichungen</span>
-                  </li>
-                </ul>
-              </div>
-            </div>
-
-            {/* Right Column - Tolerance & Segmentation */}
-            <div className="bg-white rounded-2xl shadow-lg overflow-hidden">
-              <div className="relative aspect-[3/2]">
-                <Image
-                  src="/images/weld-seam-tolerance.png"
-                  alt="IUNA Weld Inspector - Toleranz- und Segmentierungsanalyse"
-                  fill
-                  className="object-cover"
-                />
-              </div>
-              <div className="p-6">
-                <h3 className="text-xl font-semibold text-gray-900 mb-3">Toleranz- & Segmentierungsanalyse</h3>
-                <p className="text-gray-600 mb-4">
-                  Regelbasierte Algorithmen verifizieren Position und Abmessungen der Schweißnaht gegen vordefinierte
-                  Toleranzbereiche:
-                </p>
-                <ul className="space-y-2">
-                  <li className="flex items-center text-gray-600">
-                    <Check className="h-4 w-4 text-primary mr-2 flex-shrink-0" />
-                    <span>Präzise Positionsverifizierung</span>
-                  </li>
-                  <li className="flex items-center text-gray-600">
-                    <Check className="h-4 w-4 text-primary mr-2 flex-shrink-0" />
-                    <span>Automatische Toleranzbereichsprüfung</span>
-                  </li>
-                  <li className="flex items-center text-gray-600">
-                    <Check className="h-4 w-4 text-primary mr-2 flex-shrink-0" />
-                    <span>KI-gestützte Segmentierung</span>
-                  </li>
-                </ul>
-              </div>
-            </div>
-          </div>
-
-          {/* Precision Measurement Highlight */}
-          <div className="bg-white rounded-2xl shadow-lg overflow-hidden">
-            <div className="grid lg:grid-cols-2 items-center">
-              <div className="relative aspect-[3/2] lg:aspect-auto lg:h-full">
-                <Image
-                  src="/images/weld-seam-measure-mm.jpg"
-                  alt="IUNA Weld Inspector - Präzise Schweißnahtmessung in Millimetern"
-                  fill
-                  className="object-cover"
-                />
-              </div>
-              <div className="p-8 lg:p-12">
-                <div className="inline-flex items-center px-3 py-1 rounded-full bg-primary/10 text-primary text-sm font-medium mb-4">
-                  <Ruler className="h-4 w-4 mr-2" />
-                  Präzisionsmessung
-                </div>
-                <h3 className="text-2xl font-bold text-gray-900 mb-4">Schweißnahtabmessungen in Millimetern</h3>
-                <p className="text-gray-600 mb-6">
-                  Der hybride Ansatz aus Deep Learning und regelbasierten Algorithmen ermöglicht die präzise Messung von
-                  Schweißnahtlänge und -breite direkt in Millimetern. Wir können auch direkt an der Bauteilkante messen,
-                  um sicherzustellen, dass die Naht symmetrisch zur Kante liegt und die tatsächliche Anbindung
-                  gewährleistet ist. Dies liefert genaue Maßdaten für die Qualitätsdokumentation und Prozessoptimierung.
-                </p>
-                <div className="grid grid-cols-2 gap-4">
-                  <div className="bg-gray-50 rounded-lg p-4">
-                    <div className="text-2xl font-bold text-primary mb-1">{`<0,5mm`}</div>
-                    <div className="text-sm text-gray-600">Messgenauigkeit</div>
-                  </div>
-                  <div className="bg-gray-50 rounded-lg p-4">
-                    <div className="text-2xl font-bold text-primary mb-1">100%</div>
-                    <div className="text-sm text-gray-600">Dokumentierte Ergebnisse</div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Video Section */}
-      <section className="bg-white py-20">
-        <div className="container px-4 sm:px-6 lg:px-8">
-          <div className="mx-auto max-w-3xl text-center mb-10">
-            <span className="inline-block px-4 py-1 rounded-full bg-primary/10 text-primary text-sm font-medium mb-4">
-              Im Einsatz
-            </span>
-            <h2 className="text-4xl font-bold tracking-tight text-gray-900">Der Weld Inspector in einer Prüfzelle für Sitzstrukturen</h2>
-            <p className="mt-4 text-lg text-gray-600">So prüft der Weld Inspector die Schweißnähte einer Sitzstruktur automatisch, direkt in der Produktionszelle.</p>
-          </div>
-          <div className="mx-auto max-w-4xl">
-            <YouTubeLite
-              videoId="sKVWE_th-1E"
-              title="Video: der Weld Inspector im Betrieb"
-              consentNote="Das Video wird erst beim Abspielen von YouTube geladen."
-              poster="/images/seat-structure-mag-welding.jpg"
-            />
-            <p className="mt-6 text-center">
-              <Link href="/de/use-cases/schweissnahtpruefung-sitzstruktur" className="text-primary font-medium hover:underline">
-                Mehr zum Use Case Sitzstruktur &rarr;
-              </Link>
-            </p>
-          </div>
-        </div>
-      </section>
-
-      {/* System, not a toolkit */}
-      <section className="bg-gray-50 py-20">
-        <div className="container px-4 sm:px-6 lg:px-8">
-          <div className="mx-auto max-w-3xl text-center mb-12">
-            <span className="inline-block px-4 py-1 rounded-full bg-primary/10 text-primary text-sm font-medium mb-4">
-              System statt Baukasten
-            </span>
-            <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">Komplettsystem statt Baukasten</h2>
-            <p className="mt-4 text-lg text-gray-600">Viele KI-Angebote für die Schweißnahtprüfung sind Software-Frameworks oder Smart-Kameras: Sie bekommen die Werkzeuge, konfigurieren, labeln und trainieren aber selbst, und ob die Prüfung zuverlässig funktioniert, zeigt sich erst im eigenen Projekt. Von IUNA bekommen Sie eine Schweißnahtprüfung, die in Ihrer Produktion läuft.</p>
-          </div>
-          <div className="mx-auto grid max-w-5xl gap-8 md:grid-cols-2">
-            <div className="rounded-2xl border border-gray-200 bg-white p-8">
-              <h3 className="text-xl font-bold text-gray-900">Software-Framework oder Smart-Kamera</h3>
-              <p className="mt-1 text-sm text-gray-500">Sie konfigurieren und trainieren selbst</p>
-              <ul className="mt-6 space-y-3">
-                  <li className="flex items-start gap-3">
-                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-gray-400"></span>
-                    <span className="text-gray-600">Kameras und Beleuchtung auswählen und das System selbst einrichten</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-gray-400"></span>
-                    <span className="text-gray-600">Bilddaten sammeln, labeln und die Modelle selbst trainieren</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-gray-400"></span>
-                    <span className="text-gray-600">Begrenzte Rechenleistung einer Smart-Kamera beschränkt die Größe der KI-Modelle</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-gray-400"></span>
-                    <span className="text-gray-600">Anbindung an SPS und Linie, Inbetriebnahme und Ergebnis bleiben bei Ihnen</span>
-                  </li>
-              </ul>
-            </div>
-            <div className="rounded-2xl border-2 border-primary bg-primary/5 p-8 shadow-lg">
-              <h3 className="text-xl font-bold text-gray-900">IUNA Weld Inspector</h3>
-              <p className="mt-1 text-sm font-medium text-primary">Komplettsystem aus einer Hand</p>
-              <ul className="mt-6 space-y-3">
-                  <li className="flex items-start gap-3">
-                    <Check className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
-                    <span className="text-gray-800">Kameras, Beleuchtung, KI-Server und SPS: Hardware von uns ausgewählt und geliefert</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <Check className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
-                    <span className="text-gray-800">Prüfsoftware und vortrainierte KI-Foundation-Modelle: die meisten Fehler ohne Anlernen erkennbar</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <Check className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
-                    <span className="text-gray-800">IUNA AI Server mit NVIDIA-GPU führt weit größere neuronale Netze aus als eine Smart-Kamera</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <Check className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
-                    <span className="text-gray-800">Machbarkeit vorab an Ihren Musterteilen gezeigt, Inbetriebnahme durch uns oder unsere Integrationspartner</span>
-                  </li>
-              </ul>
-            </div>
-          </div>
-          <p className="mx-auto mt-10 max-w-3xl text-center text-lg font-medium text-gray-900">Ob durch uns oder einen unserer Integrationspartner: Die Inbetriebnahme endet erst, wenn die automatisierte Schweißnahtprüfung in Ihrer Produktion läuft.</p>
-        </div>
-      </section>
+      {/* Capability document and budget quote */}
+      <CapabilityRequest locale="de" page="Weld Inspector" variant="weld" />
 
       {/* System Components Section */}
-      <section className="bg-gradient-to-b from-gray-50 to-white py-24">
+      <section className="bg-gray-50 py-24">
         <div className="container px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-4xl text-center mb-16">
             <span className="inline-block px-4 py-1 rounded-full bg-primary/10 text-primary text-sm font-medium mb-4">
@@ -810,7 +1022,7 @@ export default function WeldSeamScannerPage() {
       </section>
 
       {/* Flexible Systemintegrations-Optionen Section */}
-      <section className="bg-gradient-to-b from-white to-gray-50 py-24">
+      <section className="bg-white py-24">
         <div className="container px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-4xl text-center mb-12">
             <h2 className="text-3xl font-bold tracking-tight text-gray-900">Flexible Systemintegrations-Optionen</h2>
@@ -945,219 +1157,7 @@ export default function WeldSeamScannerPage() {
         </div>
       </section>
 
-      {/* Advantages Section */}
-      <section className="bg-gradient-to-b from-gray-50 to-white py-24">
-        <div className="container px-4 sm:px-6 lg:px-8">
-          <div className="mx-auto max-w-6xl">
-            <div className="text-center mb-16">
-              <h2 className="text-3xl md:text-4xl font-bold tracking-tight text-gray-900">
-                Vorteile der automatisierten visuellen Schweißnahtprüfung
-              </h2>
-              <p className="mt-4 text-lg text-gray-600 max-w-3xl mx-auto">
-                Erfahren Sie, warum führende Hersteller den IUNA AI Weld Inspector gegenüber laserbasierten und
-                Ultraschall-Systemen bevorzugen
-              </p>
-            </div>
-
-            {/* Speed Highlight */}
-            <div className="bg-primary rounded-2xl p-8 md:p-12 text-white mb-12">
-              <div className="grid md:grid-cols-2 gap-8 items-center">
-                <div>
-                  <div className="inline-flex items-center gap-2 bg-white/20 rounded-full px-4 py-2 text-sm font-medium mb-4">
-                    <Zap className="h-4 w-4" />
-                    Blitzschnell
-                  </div>
-                  <h3 className="text-2xl md:text-3xl font-bold mb-4">Bildaufnahme in weniger als 0,5 Sekunden</h3>
-                  <p className="text-white/90 text-lg">
-                    Der AI Weld Inspector fliegt über die Naht (oder das Bauteil bewegt sich an der Kamera vorbei), und
-                    das Ergebnis liegt sofort vor. Wir bremsen Ihre Produktionslinie nicht - wir halten mit ihr Schritt.
-                  </p>
-                </div>
-                <div className="flex justify-center">
-                  <div className="relative">
-                    <div className="text-8xl md:text-9xl font-bold text-white/20">&lt;0,5s</div>
-                    <div className="absolute inset-0 flex items-center justify-center">
-                      <div className="text-center">
-                        <div className="text-5xl md:text-6xl font-bold">100%</div>
-                        <div className="text-lg font-medium">Inline-Prüfung</div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            {/* Comparison Cards */}
-            <div className="grid md:grid-cols-2 gap-8 mb-12">
-              {/* vs Laser */}
-              <div className="bg-white rounded-xl shadow-lg border border-gray-100 overflow-hidden">
-                <div className="bg-gray-900 text-white px-6 py-4 flex items-center gap-2">
-                  <div className="flex gap-1.5">
-                    <div className="w-3 h-3 rounded-full bg-red-500"></div>
-                    <div className="w-3 h-3 rounded-full bg-yellow-500"></div>
-                    <div className="w-3 h-3 rounded-full bg-green-500"></div>
-                  </div>
-                  <span className="text-gray-400 text-sm ml-2">IUNA Control Center</span>
-                </div>
-                <div className="relative aspect-[16/10]">
-                  <Image
-                    src="/images/iuna-ai-weld-inspector-user-interface-3d-viewer.png"
-                    alt="IUNA AI Weld Inspector Benutzeroberfläche mit 3D-Viewer für Schweißnahtprüfungsergebnisse"
-                    fill
-                    className="object-cover"
-                  />
-                </div>
-              </div>
-
-              {/* vs Ultrasound */}
-              <div className="bg-white rounded-xl shadow-lg border border-gray-100 overflow-hidden">
-                <div className="bg-gray-900 text-white px-6 py-4">
-                  <h3 className="text-xl font-bold flex items-center gap-2">
-                    <CheckCircle className="h-5 w-5 text-green-400" />
-                    vs. Ultraschallprüfung
-                  </h3>
-                </div>
-                <div className="p-6 space-y-4">
-                  <div className="flex items-start gap-3">
-                    <div className="mt-1 h-5 w-5 rounded-full bg-green-100 flex items-center justify-center flex-shrink-0">
-                      <CheckCircle className="h-3 w-3 text-green-600" />
-                    </div>
-                    <div>
-                      <p className="font-medium text-gray-900">100% Inline-Prüfung</p>
-                      <p className="text-sm text-gray-600">
-                        Wir prüfen jedes einzelne Teil im Takt - keine Offline-Stichproben erforderlich
-                      </p>
-                    </div>
-                  </div>
-                  <div className="flex items-start gap-3">
-                    <div className="mt-1 h-5 w-5 rounded-full bg-green-100 flex items-center justify-center flex-shrink-0">
-                      <CheckCircle className="h-3 w-3 text-green-600" />
-                    </div>
-                    <div>
-                      <p className="font-medium text-gray-900">Keine Bauteilkontamination</p>
-                      <p className="text-sm text-gray-600">
-                        Berührungslose Prüfung hält Ihre Bauteile sauber für den nächsten Prozess
-                      </p>
-                    </div>
-                  </div>
-                  <div className="flex items-start gap-3">
-                    <div className="mt-1 h-5 w-5 rounded-full bg-green-100 flex items-center justify-center flex-shrink-0">
-                      <CheckCircle className="h-3 w-3 text-green-600" />
-                    </div>
-                    <div>
-                      <p className="font-medium text-gray-900">Wartungsarm</p>
-                      <p className="text-sm text-gray-600">
-                        Keine Koppelmittel, keine Verschleißteile - zuverlässiger Betrieb mit minimalem Aufwand
-                      </p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            {/* One-Click Reporting */}
-            <div className="bg-white rounded-xl shadow-lg border border-gray-100 p-8 mb-12">
-              <div className="grid md:grid-cols-2 gap-8 items-center">
-                <div>
-                  <div className="inline-flex items-center gap-2 bg-primary/10 text-primary rounded-full px-4 py-2 text-sm font-medium mb-4">
-                    <BarChart3 className="h-4 w-4" />
-                    Umfassende Analysen
-                  </div>
-                  <h3 className="text-2xl font-bold text-gray-900 mb-4">Komplette Reports mit einem Klick</h3>
-                  <p className="text-gray-600 mb-6">
-                    Unsere Kunden schätzen die Möglichkeit, mit einem einzigen Klick vollständige Inspektionsberichte zu
-                    generieren. Sehen Sie genau, welche Schweißnähte Probleme verursachen, wie viele Nähte an wie vielen
-                    Produkten durchschnittlich fehlerhaft sind, und verfolgen Sie Qualitätstrends über die Zeit.
-                  </p>
-                  <ul className="space-y-3">
-                    <li className="flex items-center gap-3 text-gray-700">
-                      <CheckCircle className="h-5 w-5 text-primary flex-shrink-0" />
-                      Problematische Nähte sofort identifizieren
-                    </li>
-                    <li className="flex items-center gap-3 text-gray-700">
-                      <CheckCircle className="h-5 w-5 text-primary flex-shrink-0" />
-                      Durchschnittliche Fehlerraten über Produkte
-                    </li>
-                    <li className="flex items-center gap-3 text-gray-700">
-                      <CheckCircle className="h-5 w-5 text-primary flex-shrink-0" />
-                      Historische Trendanalyse
-                    </li>
-                    <li className="flex items-center gap-3 text-gray-700">
-                      <CheckCircle className="h-5 w-5 text-primary flex-shrink-0" />
-                      Export als PDF, CSV oder Integration via API
-                    </li>
-                  </ul>
-                </div>
-                <div className="bg-gray-50 rounded-lg p-6">
-                  <div className="space-y-4">
-                    <div className="flex justify-between items-center">
-                      <span className="text-sm font-medium text-gray-600">Prüfrate</span>
-                      <span className="text-sm font-bold text-primary">100%</span>
-                    </div>
-                    <div className="h-2 bg-gray-200 rounded-full overflow-hidden">
-                      <div className="h-full bg-primary rounded-full" style={{ width: "100%" }}></div>
-                    </div>
-                    <div className="flex justify-between items-center">
-                      <span className="text-sm font-medium text-gray-600">OK-Rate (Heute)</span>
-                      <span className="text-sm font-bold text-green-600">98,7%</span>
-                    </div>
-                    <div className="h-2 bg-gray-200 rounded-full overflow-hidden">
-                      <div className="h-full bg-green-500 rounded-full" style={{ width: "98.7%" }}></div>
-                    </div>
-                    <div className="flex justify-between items-center">
-                      <span className="text-sm font-medium text-gray-600">Geprüfte Teile</span>
-                      <span className="text-sm font-bold text-gray-900">12.847</span>
-                    </div>
-                    <div className="flex justify-between items-center">
-                      <span className="text-sm font-medium text-gray-600">Analysierte Nähte</span>
-                      <span className="text-sm font-bold text-gray-900">154.164</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            {/* Drop-in Solution */}
-            <div className="grid md:grid-cols-3 gap-6">
-              <div className="bg-white rounded-xl shadow-md border border-gray-100 p-6 text-center">
-                <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mx-auto mb-4">
-                  <Settings className="h-6 w-6 text-primary" />
-                </div>
-                <h4 className="font-bold text-gray-900 mb-2">Drop-in-Lösung</h4>
-                <p className="text-sm text-gray-600">
-                  Bereit zur Integration in jede Roboterzelle ohne umfangreiche Anpassungen
-                </p>
-              </div>
-              <div className="bg-white rounded-xl shadow-md border border-gray-100 p-6 text-center">
-                <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mx-auto mb-4">
-                  <Clock className="h-6 w-6 text-primary" />
-                </div>
-                <h4 className="font-bold text-gray-900 mb-2">Echtzeit-Ergebnisse</h4>
-                <p className="text-sm text-gray-600">
-                  Arbeitet im Produktionstakt mit sofortigen OK/NOK-Entscheidungen
-                </p>
-              </div>
-              <div className="bg-white rounded-xl shadow-md border border-gray-100 p-6 text-center">
-                <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mx-auto mb-4">
-                  <Shield className="h-6 w-6 text-primary" />
-                </div>
-                <h4 className="font-bold text-gray-900 mb-2">Konstante Qualität</h4>
-                <p className="text-sm text-gray-600">
-                  Eliminiert menschliche Fehler durch objektive, wiederholbare Prüfungen
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Inspection scope according to ISO 5817 */}
-      <WeldScope locale="de" />
-
-      {/* Capability document and budget quote */}
-      <CapabilityRequest locale="de" page="Weld Inspector" variant="weld" />
-
-      {/* Implementation Process - Duplicated, ensure it's intended */}
+      {/* Implementation Process */}
       <section className="bg-gray-50 py-20">
         <div className="container px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-3xl text-center mb-16">
@@ -1253,6 +1253,7 @@ export default function WeldSeamScannerPage() {
           </div>
         </div>
       </section>
+
     </main>
   )
 }

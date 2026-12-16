@@ -102,9 +102,6 @@ export default function WeldSeamScannerPage() {
       <section className="bg-gray-50 py-20">
         <div className="container px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-3xl text-center mb-12">
-            <span className="inline-block px-4 py-1 rounded-full bg-primary/10 text-primary text-sm font-medium mb-4">
-              System statt Baukasten
-            </span>
             <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">Komplettsystem statt Baukasten</h2>
             <p className="mt-4 text-lg text-gray-600">Viele KI-Angebote für die Schweißnahtprüfung sind Software-Frameworks oder Smart-Kameras: Sie bekommen die Werkzeuge, konfigurieren, labeln und trainieren aber selbst, und ob die Prüfung zuverlässig funktioniert, zeigt sich erst im eigenen Projekt. Von IUNA bekommen Sie eine Schweißnahtprüfung, die in Ihrer Produktion läuft.</p>
           </div>

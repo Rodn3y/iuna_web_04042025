@@ -101,9 +101,6 @@ export default function WeldSeamScannerPage() {
       <section className="bg-gray-50 py-20">
         <div className="container px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-3xl text-center mb-12">
-            <span className="inline-block px-4 py-1 rounded-full bg-primary/10 text-primary text-sm font-medium mb-4">
-              A system, not a toolkit
-            </span>
             <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">A complete system, not a toolkit</h2>
             <p className="mt-4 text-lg text-gray-600">Many AI offerings for weld inspection are software frameworks or smart cameras: you get the tools, but configuring, labelling and training are up to you, and whether the inspection works reliably only becomes clear in your own project. With IUNA you get a weld inspection that runs in your production.</p>
           </div>

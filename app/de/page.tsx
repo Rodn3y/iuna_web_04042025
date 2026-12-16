@@ -5,6 +5,7 @@ import { Button } from "@/components/ui/button"
 import LogoCarousel from "@/components/logo-carousel"
 import { pageMetadata } from "@/lib/seo"
 import { UseCaseLinks } from "@/components/use-case-links"
+import { YouTubeLite } from "@/components/youtube-lite"
 
 export const metadata = pageMetadata({
   path: "/",
@@ -207,15 +208,12 @@ export default function Home() {
               </Link>
             </div>
             <div className="order-1 md:order-2">
-              <div className="relative rounded-lg overflow-hidden shadow-xl">
-                <Image
-                  src="/images/weld-seam-tolerance.png"
-                  alt="IUNA Weld Inspector - Automatisiertes Schweißnaht-Inspektionssystem"
-                  width={800}
-                  height={600}
-                  className="w-full h-auto"
-                />
-              </div>
+              <YouTubeLite
+                videoId="sKVWE_th-1E"
+                title="Video: der Weld Inspector im Betrieb"
+                consentNote="Prüfzelle für Sitzstrukturen. Das Video wird erst beim Abspielen von YouTube geladen."
+                poster="/images/seat-structure-mag-welding.jpg"
+              />
             </div>
           </div>
 
@@ -224,8 +222,8 @@ export default function Home() {
             <div>
               <div className="relative rounded-lg overflow-hidden shadow-xl">
                 <Image
-                  src="/images/ai-scanner.png"
-                  alt="IUNA Assembly Inspector - Roboter-Sichtsystem zur Inspektion von Automobilkomponenten"
+                  src="/images/presence-check.jpeg"
+                  alt="IUNA Assembly Inspector: KI-Anwesenheitskontrolle markiert die geprüften Muttern auf dem Werkstückträger"
                   width={800}
                   height={600}
                   className="w-full h-auto"

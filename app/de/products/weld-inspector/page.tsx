@@ -34,6 +34,7 @@ import { useState } from "react"
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion"
 import { UseCaseLinks } from "@/components/use-case-links"
 import { ProductFaq } from "@/components/product-faq"
+import { YouTubeLite } from "@/components/youtube-lite"
 
 const integrationOptions = [
   {
@@ -491,6 +492,32 @@ export default function WeldSeamScannerPage() {
                 </div>
               </div>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Video Section */}
+      <section className="bg-white py-20">
+        <div className="container px-4 sm:px-6 lg:px-8">
+          <div className="mx-auto max-w-3xl text-center mb-10">
+            <span className="inline-block px-4 py-1 rounded-full bg-primary/10 text-primary text-sm font-medium mb-4">
+              Im Einsatz
+            </span>
+            <h2 className="text-4xl font-bold tracking-tight text-gray-900">Der Weld Inspector in einer Prüfzelle für Sitzstrukturen</h2>
+            <p className="mt-4 text-lg text-gray-600">So prüft der Weld Inspector die Schweißnähte einer Sitzstruktur automatisch, direkt in der Produktionszelle.</p>
+          </div>
+          <div className="mx-auto max-w-4xl">
+            <YouTubeLite
+              videoId="sKVWE_th-1E"
+              title="Video: der Weld Inspector im Betrieb"
+              consentNote="Das Video wird erst beim Abspielen von YouTube geladen."
+              poster="/images/seat-structure-mag-welding.jpg"
+            />
+            <p className="mt-6 text-center">
+              <Link href="/de/use-cases/schweissnahtpruefung-sitzstruktur" className="text-primary font-medium hover:underline">
+                Mehr zum Use Case Sitzstruktur &rarr;
+              </Link>
+            </p>
           </div>
         </div>
       </section>

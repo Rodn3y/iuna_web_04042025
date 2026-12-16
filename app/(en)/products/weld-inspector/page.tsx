@@ -34,6 +34,7 @@ import { useState } from "react"
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion"
 import { UseCaseLinks } from "@/components/use-case-links"
 import { ProductFaq } from "@/components/product-faq"
+import { YouTubeLite } from "@/components/youtube-lite"
 
 const integrationOptions = [
   {
@@ -487,6 +488,32 @@ export default function WeldSeamScannerPage() {
                 </div>
               </div>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Video Section */}
+      <section className="bg-white py-20">
+        <div className="container px-4 sm:px-6 lg:px-8">
+          <div className="mx-auto max-w-3xl text-center mb-10">
+            <span className="inline-block px-4 py-1 rounded-full bg-primary/10 text-primary text-sm font-medium mb-4">
+              See it in action
+            </span>
+            <h2 className="text-4xl font-bold tracking-tight text-gray-900">The Weld Inspector in a seat-structure cell</h2>
+            <p className="mt-4 text-lg text-gray-600">See how the Weld Inspector checks the weld seams of a seat structure automatically, directly in the production cell.</p>
+          </div>
+          <div className="mx-auto max-w-4xl">
+            <YouTubeLite
+              videoId="sKVWE_th-1E"
+              title="Video: the Weld Inspector in operation"
+              consentNote="The video is loaded from YouTube when you press play."
+              poster="/images/seat-structure-mag-welding.jpg"
+            />
+            <p className="mt-6 text-center">
+              <Link href="/use-cases/seat-structure-weld-inspection" className="text-primary font-medium hover:underline">
+                More about the seat-structure use case &rarr;
+              </Link>
+            </p>
           </div>
         </div>
       </section>

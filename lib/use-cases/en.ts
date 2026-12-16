@@ -416,7 +416,7 @@ export const useCasesEn: Record<UseCaseId, UseCaseContent> = {
     solutionTitle: "The solution: AI models trained on your parts",
     solution: [
       "The IUNA Assembly Inspector combines high-resolution industrial cameras with AI models that we train individually on your parts. The system learns what a correctly installed part looks like and reliably detects when something is missing or misplaced.",
-      "Several features are checked in a single image. Thanks to multi-GPU processing the system also meets short cycle times.",
+      "Several features are checked in a single image. The system is designed to meet your cycle time.",
     ],
     steps: [
       "The part reaches the inspection position and the camera is triggered.",

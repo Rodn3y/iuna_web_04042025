@@ -134,7 +134,7 @@ export default function AssemblyInspectorPage() {
                   </li>
                   <li className="flex items-start gap-3">
                     <Check className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
-                    <span className="text-gray-800">IUNA Assembly Server with NVIDIA GPUs runs far larger neural networks than a smart camera</span>
+                    <span className="text-gray-800">IUNA AI Server with NVIDIA GPU runs far larger neural networks than a smart camera</span>
                   </li>
                   <li className="flex items-start gap-3">
                     <Check className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
@@ -203,8 +203,8 @@ export default function AssemblyInspectorPage() {
               </div>
               <h3 className="text-lg font-bold text-gray-900 mb-2">Fast Cycle Times</h3>
               <p className="text-gray-600">
-                Due to Multi-GPU processing the Assembly Inspector can process large amounts of data very fast and
-                comply short cycle times.
+                You tell us your cycle time and we design the system to meet it, for example with a powerful NVIDIA
+                GPU and a fast camera connection.
               </p>
             </div>
 
@@ -769,6 +769,14 @@ export default function AssemblyInspectorPage() {
                 <li className="flex items-center">
                   <Check className="h-5 w-5 text-primary mr-2" />
                   <span className="text-gray-600">Yaskawa</span>
+                </li>
+                <li className="flex items-center">
+                  <Check className="h-5 w-5 text-primary mr-2" />
+                  <span className="text-gray-600">Universal Robots (UR)</span>
+                </li>
+                <li className="flex items-center">
+                  <Check className="h-5 w-5 text-primary mr-2" />
+                  <span className="text-gray-600">Dobot</span>
                 </li>
               </ul>
             </div>

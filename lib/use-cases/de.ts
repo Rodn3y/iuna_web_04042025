@@ -419,7 +419,7 @@ export const useCasesDe: Record<UseCaseId, UseCaseContent> = {
     solutionTitle: "Die Lösung: KI-Modelle, trainiert auf Ihre Bauteile",
     solution: [
       "Der IUNA Assembly Inspector kombiniert hochauflösende Industriekameras mit KI-Modellen, die wir individuell auf Ihre Bauteile trainieren. Das System lernt, wie ein korrekt verbautes Teil aussieht, und erkennt zuverlässig, wenn etwas fehlt oder falsch sitzt.",
-      "Mehrere Merkmale werden in einer einzigen Aufnahme geprüft. Durch Multi-GPU-Verarbeitung hält das System auch kurze Taktzeiten ein.",
+      "Mehrere Merkmale werden in einer einzigen Aufnahme geprüft. Das System wird so ausgelegt, dass es Ihre Taktzeit einhält.",
     ],
     steps: [
       "Das Bauteil erreicht die Prüfposition, die Kamera löst aus.",

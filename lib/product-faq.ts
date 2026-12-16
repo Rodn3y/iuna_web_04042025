@@ -52,7 +52,7 @@ export const productFaq: Record<
         {
           question: "Can the system be integrated into existing production lines?",
           answer:
-            "Yes. We supply the PLC and support PROFINET and EtherNet/IP as well as all major robot brands. The camera can be mounted on a robot, inspect parts presented by a handling robot, or work in a fully static multi-camera setup without any robot.",
+            "Yes. We supply the PLC and support PROFINET and EtherNet/IP as well as all major robot brands such as KUKA, FANUC, ABB, Yaskawa, Universal Robots (UR) and Dobot. The camera can be mounted on a robot, inspect parts presented by a handling robot, or work in a fully static multi-camera setup without any robot.",
         },
       ],
     },
@@ -97,7 +97,7 @@ export const productFaq: Record<
         {
           question: "Lässt sich das System in bestehende Anlagen integrieren?",
           answer:
-            "Ja. Wir liefern die SPS mit und unterstützen PROFINET und EtherNet/IP sowie alle großen Roboterhersteller. Die Kamera kann am Roboter montiert sein, Teile prüfen, die ein Handling-Roboter präsentiert, oder als rein statisches Multi-Kamera-Setup ganz ohne Roboter arbeiten.",
+            "Ja. Wir liefern die SPS mit und unterstützen PROFINET und EtherNet/IP sowie alle großen Roboterhersteller wie KUKA, FANUC, ABB, Yaskawa, Universal Robots (UR) und Dobot. Die Kamera kann am Roboter montiert sein, Teile prüfen, die ein Handling-Roboter präsentiert, oder als rein statisches Multi-Kamera-Setup ganz ohne Roboter arbeiten.",
         },
       ],
     },
@@ -114,7 +114,7 @@ export const productFaq: Record<
         {
           question: "How does it differ from a smart camera or an AI software framework?",
           answer:
-            "With a smart camera or a software framework you configure the inspection yourself: select cameras and lighting, collect and label images and train the models. A smart camera also has limited computing power for large AI models. With the IUNA Assembly Inspector you get hardware, software and AI models trained for your parts from one source. The IUNA Assembly Server uses NVIDIA GPUs.",
+            "With a smart camera or a software framework you configure the inspection yourself: select cameras and lighting, collect and label images and train the models. A smart camera also has limited computing power for large AI models. With the IUNA Assembly Inspector you get hardware, software and AI models trained for your parts from one source. The IUNA AI Server uses a powerful NVIDIA GPU.",
         },
         {
           question: "How many parts does the AI need for training?",
@@ -129,12 +129,12 @@ export const productFaq: Record<
         {
           question: "Can the system be integrated into existing production lines?",
           answer:
-            "Yes. We supply the PLC and support PROFINET and EtherNet/IP as well as all major robot brands such as KUKA, FANUC, ABB and Yaskawa. The camera can be mounted on a robot or work in a static multi-camera setup without any robot.",
+            "Yes. We supply the PLC and support PROFINET and EtherNet/IP as well as all major robot brands such as KUKA, FANUC, ABB, Yaskawa, Universal Robots (UR) and Dobot. The camera can be mounted on a robot or work in a static multi-camera setup without any robot.",
         },
         {
           question: "Is the system fast enough for short cycle times?",
           answer:
-            "Yes. The IUNA Assembly Server processes the images on several GPUs in parallel, so even large amounts of image data are evaluated within short cycle times.",
+            "Yes. You tell us your cycle time and we design the system to meet it. There are several ways to increase the data throughput, for example a powerful NVIDIA GPU, a direct 5GigE connection to the camera or a CoaXPress camera.",
         },
       ],
     },
@@ -149,7 +149,7 @@ export const productFaq: Record<
         {
           question: "Was ist der Unterschied zu einer Smart-Kamera oder einem KI-Software-Framework?",
           answer:
-            "Mit einer Smart-Kamera oder einem Software-Framework richten Sie die Prüfung selbst ein: Kameras und Beleuchtung auswählen, Bilder sammeln und labeln und die Modelle trainieren. Eine Smart-Kamera hat zudem nur begrenzte Rechenleistung für große KI-Modelle. Mit dem IUNA Assembly Inspector bekommen Sie Hardware, Software und für Ihre Teile trainierte KI-Modelle aus einer Hand. Der IUNA Assembly Server nutzt NVIDIA-GPUs.",
+            "Mit einer Smart-Kamera oder einem Software-Framework richten Sie die Prüfung selbst ein: Kameras und Beleuchtung auswählen, Bilder sammeln und labeln und die Modelle trainieren. Eine Smart-Kamera hat zudem nur begrenzte Rechenleistung für große KI-Modelle. Mit dem IUNA Assembly Inspector bekommen Sie Hardware, Software und für Ihre Teile trainierte KI-Modelle aus einer Hand. Der IUNA AI Server nutzt eine starke NVIDIA-GPU.",
         },
         {
           question: "Wie viele Teile braucht die KI für das Training?",
@@ -164,12 +164,12 @@ export const productFaq: Record<
         {
           question: "Lässt sich das System in bestehende Produktionslinien integrieren?",
           answer:
-            "Ja. Wir liefern die SPS mit und unterstützen PROFINET und EtherNet/IP sowie alle großen Robotermarken wie KUKA, FANUC, ABB und Yaskawa. Die Kamera kann am Roboter montiert sein oder in einem statischen Mehrkamera-Aufbau ohne Roboter arbeiten.",
+            "Ja. Wir liefern die SPS mit und unterstützen PROFINET und EtherNet/IP sowie alle großen Robotermarken wie KUKA, FANUC, ABB, Yaskawa, Universal Robots (UR) und Dobot. Die Kamera kann am Roboter montiert sein oder in einem statischen Mehrkamera-Aufbau ohne Roboter arbeiten.",
         },
         {
           question: "Ist das System schnell genug für kurze Taktzeiten?",
           answer:
-            "Ja. Der IUNA Assembly Server verarbeitet die Bilder auf mehreren GPUs parallel, sodass auch große Bildmengen innerhalb kurzer Taktzeiten ausgewertet werden.",
+            "Ja. Sie nennen uns Ihre Taktzeit, und wir legen das System so aus, dass es sie einhält. Dafür gibt es mehrere Möglichkeiten, den Datendurchsatz zu erhöhen, zum Beispiel eine starke NVIDIA-GPU, eine 5GigE-Direktverbindung zur Kamera oder eine CoaXPress-Kamera.",
         },
       ],
     },

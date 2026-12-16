@@ -135,7 +135,7 @@ export default function AssemblyInspectorPage() {
                   </li>
                   <li className="flex items-start gap-3">
                     <Check className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
-                    <span className="text-gray-800">IUNA Assembly Server mit NVIDIA-GPUs führt weit größere neuronale Netze aus als eine Smart-Kamera</span>
+                    <span className="text-gray-800">IUNA AI Server mit NVIDIA-GPU führt weit größere neuronale Netze aus als eine Smart-Kamera</span>
                   </li>
                   <li className="flex items-start gap-3">
                     <Check className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
@@ -204,8 +204,8 @@ export default function AssemblyInspectorPage() {
               </div>
               <h3 className="text-lg font-bold text-gray-900 mb-2">Schnelle Taktzeiten</h3>
               <p className="text-gray-600">
-                Durch Multi-GPU-Verarbeitung kann der Assembly Inspector große Datenmengen sehr schnell verarbeiten und
-                kurze Taktzeiten einhalten.
+                Sie nennen uns Ihre Taktzeit, wir legen das System darauf aus, zum Beispiel mit einer starken
+                NVIDIA-GPU und einer schnellen Kameraanbindung.
               </p>
             </div>
 
@@ -496,7 +496,7 @@ export default function AssemblyInspectorPage() {
               </div>
               <h3 className="text-2xl font-bold text-gray-900 mb-4">Intuitive Benutzeroberfläche</h3>
               <p className="text-gray-600 mb-6">
-                Die Benutzeroberfläche wird direkt auf dem IUNA Assembly Server gehostet und kann über jeden Webbrowser
+                Die Benutzeroberfläche wird direkt auf dem IUNA AI Server gehostet und kann über jeden Webbrowser
                 von jedem PC mit Netzwerkverbindung zum Server aufgerufen werden. Keine zusätzliche Softwareinstallation
                 erforderlich.
               </p>
@@ -574,13 +574,13 @@ export default function AssemblyInspectorPage() {
               </div>
             </div>
 
-            {/* IUNA Assembly Server */}
+            {/* IUNA AI Server */}
             <div className="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-100 hover:shadow-xl transition-shadow">
               <div className="flex items-center gap-6 p-6">
                 <div className="relative w-28 h-28 flex-shrink-0">
                   <Image
                     src="/images/ai-station.png"
-                    alt="IUNA Assembly Server für visuelle Inspektion"
+                    alt="IUNA AI Server für visuelle Inspektion"
                     fill
                     className="object-contain"
                   />
@@ -590,7 +590,7 @@ export default function AssemblyInspectorPage() {
                     <Server className="h-4 w-4" />
                     <span className="text-sm">Verarbeitungseinheit</span>
                   </div>
-                  <h3 className="text-lg font-bold text-gray-900 mb-2">IUNA Assembly Server</h3>
+                  <h3 className="text-lg font-bold text-gray-900 mb-2">IUNA AI Server</h3>
                   <ul className="space-y-1 text-sm text-gray-600">
                     <li className="flex items-center gap-2">
                       <Check className="h-4 w-4 text-green-500 flex-shrink-0" />
@@ -777,6 +777,14 @@ export default function AssemblyInspectorPage() {
                   <Check className="h-5 w-5 text-primary mr-2" />
                   <span className="text-gray-600">Yaskawa</span>
                 </li>
+                <li className="flex items-center">
+                  <Check className="h-5 w-5 text-primary mr-2" />
+                  <span className="text-gray-600">Universal Robots (UR)</span>
+                </li>
+                <li className="flex items-center">
+                  <Check className="h-5 w-5 text-primary mr-2" />
+                  <span className="text-gray-600">Dobot</span>
+                </li>
               </ul>
             </div>
           </div>
@@ -835,7 +843,7 @@ export default function AssemblyInspectorPage() {
               </div>
               <h3 className="text-lg font-bold text-gray-900 mb-2">Systeminstallation</h3>
               <p className="text-gray-600">
-                Wir installieren die komplette Hardware inkl. Industriekamera, IUNA Assembly Server, SPS, Lichttechnik
+                Wir installieren die komplette Hardware inkl. Industriekamera, IUNA AI Server, SPS, Lichttechnik
                 und bei Bedarf Prüfzelle vor Ort.
               </p>
             </div>

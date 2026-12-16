@@ -1125,6 +1125,14 @@ export default function WeldSeamScannerPage() {
                   <Check className="h-5 w-5 text-primary mr-2" />
                   <span className="text-gray-600">Yaskawa</span>
                 </li>
+                <li className="flex items-center">
+                  <Check className="h-5 w-5 text-primary mr-2" />
+                  <span className="text-gray-600">Universal Robots (UR)</span>
+                </li>
+                <li className="flex items-center">
+                  <Check className="h-5 w-5 text-primary mr-2" />
+                  <span className="text-gray-600">Dobot</span>
+                </li>
               </ul>
             </div>
           </div>

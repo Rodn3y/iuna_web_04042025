@@ -6,8 +6,6 @@ import {
   Zap,
   Shield,
   Cpu,
-  DollarSign,
-  Target,
   Gauge,
   Camera,
   Eye,
@@ -150,71 +148,41 @@ export default function AssemblyInspectorPage() {
       {/* Advantages Section */}
       <section className="bg-white py-20">
         <div className="container px-4 sm:px-6 lg:px-8">
-          <div className="mx-auto max-w-3xl text-center mb-16">
-            <h2 className="text-3xl font-bold tracking-tight text-gray-900">
-              Advantages of the IUNA Assembly Inspector
-            </h2>
-            <p className="mt-4 text-lg text-gray-600">
-              The IUNA Assembly Inspector offers numerous advantages for your production
-            </p>
+          <div className="mx-auto max-w-3xl text-center mb-12">
+            <h2 className="text-3xl font-bold tracking-tight text-gray-900">Advantages of the IUNA Assembly Inspector</h2>
           </div>
 
-          <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
-            <div className="bg-white p-6 rounded-lg shadow-md">
-              <div className="h-12 w-12 rounded-lg bg-gray-100 flex items-center justify-center mb-4">
-                <Target className="h-6 w-6 text-primary" />
-              </div>
-              <h3 className="text-lg font-bold text-gray-900 mb-2">Maximum Precision</h3>
-              <p className="text-gray-600">
-                Our AI models are trained for highest precision and provide reliable inspection results.
-              </p>
-            </div>
-
-            <div className="bg-white p-6 rounded-lg shadow-md">
-              <div className="h-12 w-12 rounded-lg bg-gray-100 flex items-center justify-center mb-4">
-                <Zap className="h-6 w-6 text-primary" />
-              </div>
-              <h3 className="text-lg font-bold text-gray-900 mb-2">Fast Integration</h3>
-              <p className="text-gray-600">Our systems can be seamlessly integrated into existing production lines.</p>
-            </div>
-
+          <div className="mx-auto grid max-w-5xl gap-8 md:grid-cols-2">
             <div className="bg-white p-6 rounded-lg shadow-md">
               <div className="h-12 w-12 rounded-lg bg-gray-100 flex items-center justify-center mb-4">
                 <Shield className="h-6 w-6 text-primary" />
               </div>
-              <h3 className="text-lg font-bold text-gray-900 mb-2">Reliable Results</h3>
-              <p className="text-gray-600">Consistent quality control through objective AI-based inspection.</p>
+              <h3 className="text-lg font-bold text-gray-900 mb-2">Every part inspected, not just samples</h3>
+              <p className="text-gray-600">The Assembly Inspector checks every part directly in the line, always by the same criteria and independent of shift and inspector.</p>
             </div>
 
             <div className="bg-white p-6 rounded-lg shadow-md">
               <div className="h-12 w-12 rounded-lg bg-gray-100 flex items-center justify-center mb-4">
-                <DollarSign className="h-6 w-6 text-primary" />
+                <Eye className="h-6 w-6 text-primary" />
               </div>
-              <h3 className="text-lg font-bold text-gray-900 mb-2">Cost Efficiency</h3>
-              <p className="text-gray-600">
-                With the Assembly Inspector you save working time and money. At the same time, costs are predictable and
-                transparent.
-              </p>
+              <h3 className="text-lg font-bold text-gray-900 mb-2">Many features in a single image</h3>
+              <p className="text-gray-600">Presence, position, dimensions, text and codes are checked in one cycle. You do not need a separate system for each inspection task.</p>
             </div>
 
             <div className="bg-white p-6 rounded-lg shadow-md">
               <div className="h-12 w-12 rounded-lg bg-gray-100 flex items-center justify-center mb-4">
                 <Gauge className="h-6 w-6 text-primary" />
               </div>
-              <h3 className="text-lg font-bold text-gray-900 mb-2">Fast Cycle Times</h3>
-              <p className="text-gray-600">
-                You tell us your cycle time and we design the system to meet it.
-              </p>
+              <h3 className="text-lg font-bold text-gray-900 mb-2">Designed for your cycle time</h3>
+              <p className="text-gray-600">You tell us your cycle time and we design the system to meet it.</p>
             </div>
 
             <div className="bg-white p-6 rounded-lg shadow-md">
               <div className="h-12 w-12 rounded-lg bg-gray-100 flex items-center justify-center mb-4">
-                <Cpu className="h-6 w-6 text-primary" />
+                <Zap className="h-6 w-6 text-primary" />
               </div>
-              <h3 className="text-lg font-bold text-gray-900 mb-2">Custom AI Models</h3>
-              <p className="text-gray-600">
-                Our AI models are individually trained and optimized for your specific requirements.
-              </p>
+              <h3 className="text-lg font-bold text-gray-900 mb-2">Fits into your existing line</h3>
+              <p className="text-gray-600">We supply the PLC. The system supports PROFINET and EtherNet/IP and works with a camera on the robot or as a static multi-camera setup.</p>
             </div>
           </div>
         </div>

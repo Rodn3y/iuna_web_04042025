@@ -6,8 +6,6 @@ import {
   Zap,
   Shield,
   Cpu,
-  DollarSign,
-  Target,
   Gauge,
   Camera,
   Eye,
@@ -151,71 +149,41 @@ export default function AssemblyInspectorPage() {
       {/* Advantages Section */}
       <section className="bg-white py-20">
         <div className="container px-4 sm:px-6 lg:px-8">
-          <div className="mx-auto max-w-3xl text-center mb-16">
+          <div className="mx-auto max-w-3xl text-center mb-12">
             <h2 className="text-3xl font-bold tracking-tight text-gray-900">Vorteile des IUNA Assembly Inspector</h2>
-            <p className="mt-4 text-lg text-gray-600">
-              Der IUNA Assembly Inspector bietet zahlreiche Vorteile für Ihre Produktion
-            </p>
           </div>
 
-          <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
-            <div className="bg-white p-6 rounded-lg shadow-md">
-              <div className="h-12 w-12 rounded-lg bg-gray-100 flex items-center justify-center mb-4">
-                <Target className="h-6 w-6 text-primary" />
-              </div>
-              <h3 className="text-lg font-bold text-gray-900 mb-2">Maximale Präzision</h3>
-              <p className="text-gray-600">
-                Unsere KI-Modelle sind für höchste Präzision trainiert und liefern zuverlässige Inspektionsergebnisse.
-              </p>
-            </div>
-
-            <div className="bg-white p-6 rounded-lg shadow-md">
-              <div className="h-12 w-12 rounded-lg bg-gray-100 flex items-center justify-center mb-4">
-                <Zap className="h-6 w-6 text-primary" />
-              </div>
-              <h3 className="text-lg font-bold text-gray-900 mb-2">Schnelle Integration</h3>
-              <p className="text-gray-600">
-                Unsere Systeme können nahtlos in bestehende Produktionslinien integriert werden.
-              </p>
-            </div>
-
+          <div className="mx-auto grid max-w-5xl gap-8 md:grid-cols-2">
             <div className="bg-white p-6 rounded-lg shadow-md">
               <div className="h-12 w-12 rounded-lg bg-gray-100 flex items-center justify-center mb-4">
                 <Shield className="h-6 w-6 text-primary" />
               </div>
-              <h3 className="text-lg font-bold text-gray-900 mb-2">Zuverlässige Ergebnisse</h3>
-              <p className="text-gray-600">Konsistente Qualitätskontrolle durch objektive KI-basierte Inspektion.</p>
+              <h3 className="text-lg font-bold text-gray-900 mb-2">Jedes Teil geprüft statt Stichprobe</h3>
+              <p className="text-gray-600">Der Assembly Inspector prüft jedes Teil direkt in der Linie, immer nach denselben Kriterien und unabhängig von Schicht und Prüfer.</p>
             </div>
 
             <div className="bg-white p-6 rounded-lg shadow-md">
               <div className="h-12 w-12 rounded-lg bg-gray-100 flex items-center justify-center mb-4">
-                <DollarSign className="h-6 w-6 text-primary" />
+                <Eye className="h-6 w-6 text-primary" />
               </div>
-              <h3 className="text-lg font-bold text-gray-900 mb-2">Kosteneffizienz</h3>
-              <p className="text-gray-600">
-                Mit dem Assembly Inspector sparen Sie Arbeitszeit und Geld. Gleichzeitig sind die Kosten kalkulierbar
-                und transparent.
-              </p>
+              <h3 className="text-lg font-bold text-gray-900 mb-2">Viele Merkmale in einer Aufnahme</h3>
+              <p className="text-gray-600">Anwesenheit, Position, Maße, Schrift und Codes werden in einem Zyklus geprüft. Sie brauchen dafür kein eigenes System je Prüfaufgabe.</p>
             </div>
 
             <div className="bg-white p-6 rounded-lg shadow-md">
               <div className="h-12 w-12 rounded-lg bg-gray-100 flex items-center justify-center mb-4">
                 <Gauge className="h-6 w-6 text-primary" />
               </div>
-              <h3 className="text-lg font-bold text-gray-900 mb-2">Schnelle Taktzeiten</h3>
-              <p className="text-gray-600">
-                Sie nennen uns Ihre Taktzeit, und wir legen das System so aus, dass es sie einhält.
-              </p>
+              <h3 className="text-lg font-bold text-gray-900 mb-2">Auf Ihre Taktzeit ausgelegt</h3>
+              <p className="text-gray-600">Sie nennen uns Ihre Taktzeit, und wir legen das System so aus, dass es sie einhält.</p>
             </div>
 
             <div className="bg-white p-6 rounded-lg shadow-md">
               <div className="h-12 w-12 rounded-lg bg-gray-100 flex items-center justify-center mb-4">
-                <Cpu className="h-6 w-6 text-primary" />
+                <Zap className="h-6 w-6 text-primary" />
               </div>
-              <h3 className="text-lg font-bold text-gray-900 mb-2">Individuelle KI-Modelle</h3>
-              <p className="text-gray-600">
-                Unsere KI-Modelle werden individuell für Ihre spezifischen Anforderungen trainiert und optimiert.
-              </p>
+              <h3 className="text-lg font-bold text-gray-900 mb-2">Passt in Ihre bestehende Linie</h3>
+              <p className="text-gray-600">Die SPS liefern wir mit. Das System spricht PROFINET und EtherNet/IP und arbeitet mit Kamera am Roboter oder als statischer Mehrkamera-Aufbau.</p>
             </div>
           </div>
         </div>

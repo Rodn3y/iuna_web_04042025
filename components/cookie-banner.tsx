@@ -14,9 +14,10 @@ export default function CookieBanner() {
   const { hasConsented, isLoaded, isEU, acceptAll, acceptNecessary, savePreferences } = useCookieConsent()
   const [showDetails, setShowDetails] = useState(false)
   const [preferences, setPreferences] = useState<CookieConsent>({
+    // Optional categories start switched off: pre-ticked boxes are not valid consent under the GDPR.
     necessary: true,
-    functional: true,
-    analytics: true,
+    functional: false,
+    analytics: false,
     marketing: false,
   })
 

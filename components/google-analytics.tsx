@@ -1,7 +1,6 @@
 "use client"
 
 import { useEffect, useState } from "react"
-import { usePathname } from "next/navigation"
 import { useCookieConsent } from "./cookie-consent-provider"
 
 function ensureGtag() {
@@ -16,7 +15,6 @@ function ensureGtag() {
 }
 
 export default function GoogleAnalytics({ GA_MEASUREMENT_ID }: { GA_MEASUREMENT_ID: string }) {
-  const pathname = usePathname()
   const { consent, isLoaded, isEU } = useCookieConsent()
   const [gaLoaded, setGaLoaded] = useState(false)
 
@@ -68,14 +66,15 @@ export default function GoogleAnalytics({ GA_MEASUREMENT_ID }: { GA_MEASUREMENT_
     document.head.appendChild(script)
   }, [shouldLoadGA, GA_MEASUREMENT_ID, hasAnalyticsConsent, consent?.marketing])
 
-  // Track page views when pathname changes and GA is loaded
+  // Configure GA once. This sends the first page_view. Later client-side page changes are
+  // counted by GA4 enhanced measurement ("page changes based on browser history events",
+  // switched on in the GA4 data stream). Calling config again on every route change would
+  // count those page views twice.
   useEffect(() => {
-    if (pathname && gaLoaded && typeof window !== "undefined" && window.gtag) {
-      window.gtag("config", GA_MEASUREMENT_ID, {
-        page_path: pathname,
-      })
+    if (gaLoaded && typeof window !== "undefined" && window.gtag) {
+      window.gtag("config", GA_MEASUREMENT_ID)
     }
-  }, [pathname, GA_MEASUREMENT_ID, gaLoaded])
+  }, [GA_MEASUREMENT_ID, gaLoaded])
 
   // Update consent when it changes
   useEffect(() => {

@@ -5,6 +5,7 @@ import Image from "next/image"
 import { Linkedin, Twitter, Youtube, Mail, Phone, MapPin } from "lucide-react"
 import { usePathname } from "next/navigation"
 import { useCaseBases, useCasePath } from "@/lib/use-cases/routes"
+import { useCookieConsent } from "@/components/cookie-consent-provider"
 
 export default function Footer() {
   // Client component to get the pathname
@@ -16,6 +17,8 @@ function FooterContent() {
   const pathname = usePathname()
   const isGerman = pathname.startsWith("/de")
   const locale = isGerman ? "de" : "en"
+  // Lets EU visitors reopen the cookie banner to change or withdraw their consent (GDPR Art. 7(3)).
+  const { isEU, resetConsent } = useCookieConsent()
 
   // Helper function to get the correct path based on language
   const getLocalizedPath = (path: string) => {
@@ -170,6 +173,11 @@ function FooterContent() {
               <Link href={getLocalizedPath("/imprint")} className="hover:text-white">
                 {isGerman ? "Impressum" : "Imprint"}
               </Link>
+              {isEU && (
+                <button type="button" onClick={resetConsent} className="hover:text-white">
+                  {isGerman ? "Cookie-Einstellungen" : "Cookie settings"}
+                </button>
+              )}
             </div>
           </div>
         </div>

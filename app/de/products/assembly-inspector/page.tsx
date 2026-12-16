@@ -204,8 +204,7 @@ export default function AssemblyInspectorPage() {
               </div>
               <h3 className="text-lg font-bold text-gray-900 mb-2">Schnelle Taktzeiten</h3>
               <p className="text-gray-600">
-                Sie nennen uns Ihre Taktzeit, wir legen das System darauf aus, zum Beispiel mit einer starken
-                NVIDIA-GPU und einer schnellen Kameraanbindung.
+                Sie nennen uns Ihre Taktzeit, und wir legen das System so aus, dass es sie einhält.
               </p>
             </div>
 

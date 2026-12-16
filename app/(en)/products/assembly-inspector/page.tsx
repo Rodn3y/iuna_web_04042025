@@ -203,8 +203,7 @@ export default function AssemblyInspectorPage() {
               </div>
               <h3 className="text-lg font-bold text-gray-900 mb-2">Fast Cycle Times</h3>
               <p className="text-gray-600">
-                You tell us your cycle time and we design the system to meet it, for example with a powerful NVIDIA
-                GPU and a fast camera connection.
+                You tell us your cycle time and we design the system to meet it.
               </p>
             </div>
 

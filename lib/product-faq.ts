@@ -29,7 +29,7 @@ export const productFaq: Record<"weld-inspector", Record<Locale, { title: string
         {
           question: "How small are the deviations the system detects?",
           answer:
-            "The tolerance zone is set per weld according to your specification. The system reliably detects deviations of approx. 1 mm or more. Under ideal conditions and at the most sensitive setting, deviations down to approx. 0.5 mm are possible. These values apply at a resolution of 20 pixels per millimetre.",
+            "The tolerance zone is set per weld according to your specification. The system reliably detects deviations of approx. 1 mm or more. Under ideal conditions and at the most sensitive setting, deviations down to approx. 0.5 mm are possible.",
         },
         {
           question: "Why is a camera-based weld inspection faster than a laser sensor?",
@@ -74,7 +74,7 @@ export const productFaq: Record<"weld-inspector", Record<Locale, { title: string
         {
           question: "Wie kleine Abweichungen erkennt das System?",
           answer:
-            "Die Toleranzzone wird je Naht nach Ihrer Spezifikation eingestellt. Das System erkennt Abweichungen ab ca. 1 mm zuverlässig. Bei idealen Bedingungen und maximal empfindlicher Einstellung sind Abweichungen bis ca. 0,5 mm erkennbar. Diese Werte gelten bei einer Auflösung von 20 Pixel pro Millimeter.",
+            "Die Toleranzzone wird je Naht nach Ihrer Spezifikation eingestellt. Das System erkennt Abweichungen ab ca. 1 mm zuverlässig. Bei idealen Bedingungen und maximal empfindlicher Einstellung sind Abweichungen bis ca. 0,5 mm erkennbar.",
         },
         {
           question: "Warum ist die Schweißnahtkontrolle mit Kamera schneller als mit Lasersensor?",

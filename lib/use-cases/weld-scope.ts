@@ -140,14 +140,13 @@ export const scopeCopy: Record<
     yes: "Yes",
     noIso: "Additional check (not in ISO)",
     toleranceNote:
-      "Tolerance zone: for every weld, an inner and an outer boundary are defined around the nominal contour. The system checks whether the detected weld contour stays between them. The width of the zone is set per weld according to your specification. The system reliably detects deviations of approx. 1 mm or more, for example a weld that is 1 mm too short. Under ideal conditions and at the most sensitive setting, deviations down to approx. 0.5 mm are possible. These values apply at a resolution of 20 pixels per millimetre.",
+      "Tolerance zone: for every weld, an inner and an outer boundary are defined around the nominal contour. The system checks whether the detected weld contour stays between them. The width of the zone is set per weld according to your specification. The system reliably detects deviations of approx. 1 mm or more, for example a weld that is 1 mm too short. Under ideal conditions and at the most sensitive setting, deviations down to approx. 0.5 mm are possible.",
     assumptionsTitle: "Ideal conditions for the image acquisition",
     assumptionsNote:
       "These are ideal conditions. Seams that do not meet them can still be checked for presence, but small defects may be poorly visible or not visible there and may go undetected.",
     assumptions: [
       "Viewing angle for butt welds: 90° ± 15°",
       "Viewing angle for fillet welds: 45° ± 15°",
-      "Spatial resolution of at least 20 pixels per millimetre",
     ],
     notCoveredTitle: "What a camera-based surface inspection does not cover",
     notCoveredIntro:
@@ -164,14 +163,13 @@ export const scopeCopy: Record<
     yes: "Ja",
     noIso: "Zusatzprüfung (nicht in ISO)",
     toleranceNote:
-      "Toleranzzone: Für jede Naht werden eine innere und eine äußere Grenze um die Sollkontur festgelegt. Das System prüft, ob die erkannte Nahtkontur dazwischen liegt. Die Breite der Zone wird je Naht nach Ihrer Spezifikation eingestellt. Das System erkennt Abweichungen ab ca. 1 mm zuverlässig, zum Beispiel eine um 1 mm zu kurze Naht. Bei idealen Bedingungen und maximal empfindlicher Einstellung sind Abweichungen bis ca. 0,5 mm erkennbar. Diese Werte gelten bei einer Auflösung von 20 Pixel pro Millimeter.",
+      "Toleranzzone: Für jede Naht werden eine innere und eine äußere Grenze um die Sollkontur festgelegt. Das System prüft, ob die erkannte Nahtkontur dazwischen liegt. Die Breite der Zone wird je Naht nach Ihrer Spezifikation eingestellt. Das System erkennt Abweichungen ab ca. 1 mm zuverlässig, zum Beispiel eine um 1 mm zu kurze Naht. Bei idealen Bedingungen und maximal empfindlicher Einstellung sind Abweichungen bis ca. 0,5 mm erkennbar.",
     assumptionsTitle: "Idealbedingungen für die Bildaufnahme",
     assumptionsNote:
       "Das sind die Idealbedingungen. Nähte, die sie nicht erfüllen, prüfen wir trotzdem auf Anwesenheit. Kleine Fehler können dort aber schlecht oder gar nicht sichtbar sein und unerkannt bleiben.",
     assumptions: [
       "Blickwinkel bei Stumpfnähten: 90° ± 15°",
       "Blickwinkel bei Kehlnähten: 45° ± 15°",
-      "Ortsauflösung von mindestens 20 Pixel pro Millimeter",
     ],
     notCoveredTitle: "Was eine kamerabasierte Oberflächenprüfung nicht abdeckt",
     notCoveredIntro:

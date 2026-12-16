@@ -14,7 +14,12 @@ export const productFaq: Record<"weld-inspector", Record<Locale, { title: string
         {
           question: "What is the IUNA Weld Inspector?",
           answer:
-            "The IUNA Weld Inspector is a turnkey automated weld inspection system. It combines industrial camera, lighting, IUNA AI Server, PLC and AI software, inspects every weld inline in production and reports the result directly to the line control.",
+            "The IUNA Weld Inspector is a complete automated weld inspection system: industrial camera, lighting, IUNA AI Server, PLC, inspection software and pre-trained AI models from one source. We commission it in your line, it inspects every weld inline in production and reports the result directly to the line control.",
+        },
+        {
+          question: "What is the difference to an AI software framework for weld inspection?",
+          answer:
+            "With a software framework you build the inspection yourself: select cameras and lighting, collect and label images, train models and integrate them into your line. With the IUNA Weld Inspector you get hardware, software and pre-trained foundation models from one source, and we take responsibility for commissioning until the inspection is running in your production.",
         },
         {
           question: "Which welding processes and standards does the weld inspection system cover?",
@@ -54,7 +59,12 @@ export const productFaq: Record<"weld-inspector", Record<Locale, { title: string
         {
           question: "Was ist der IUNA Weld Inspector?",
           answer:
-            "Der IUNA Weld Inspector ist ein schlüsselfertiges System für die automatisierte Schweißnahtprüfung. Er kombiniert Industriekamera, Beleuchtung, IUNA AI Server, SPS und KI-Software, prüft jede Naht inline in der Produktion und meldet das Ergebnis direkt an die Anlagensteuerung.",
+            "Der IUNA Weld Inspector ist ein Komplettsystem für die automatisierte Schweißnahtprüfung: Industriekamera, Beleuchtung, IUNA AI Server, SPS, Prüfsoftware und vortrainierte KI-Modelle aus einer Hand. Wir nehmen es in Ihrer Linie in Betrieb, es prüft jede Naht inline in der Produktion und meldet das Ergebnis direkt an die Anlagensteuerung.",
+        },
+        {
+          question: "Was ist der Unterschied zu einem KI-Software-Framework für die Schweißnahtprüfung?",
+          answer:
+            "Mit einem Software-Framework entwickeln Sie die Prüfung selbst: Kameras und Beleuchtung auswählen, Bilder sammeln und labeln, Modelle trainieren und in die Linie integrieren. Mit dem IUNA Weld Inspector bekommen Sie Hardware, Software und vortrainierte Foundation-Modelle aus einer Hand, und wir verantworten die Inbetriebnahme bis zur laufenden Prüfung in Ihrer Produktion.",
         },
         {
           question: "Welche Schweißverfahren und Normen deckt die Schweißnahtkontrolle ab?",

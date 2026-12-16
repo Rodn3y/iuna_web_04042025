@@ -90,10 +90,71 @@ export default function WeldSeamScannerPage() {
           </h1>
           <div className="mt-4 h-1 w-32 bg-primary md:mt-6 md:w-48"></div>
           <p className="mt-4 max-w-2xl text-lg text-gray-200 sm:text-xl md:text-2xl font-normal md:mt-6">
-            Schlüsselfertige Komplettlösung aus Industriekamera, Beleuchtung, SPS und KI-Software. Sie ersetzt die
-            manuelle Sichtprüfung durch eine automatisierte, objektive Schweißnahtkontrolle jeder Naht.
+            Komplettsystem für die Inline-Prüfung: Kameras, Beleuchtung, Software und vortrainierte KI-Modelle aus
+            einer Hand, Inbetriebnahme durch uns. Es ersetzt die manuelle Sichtprüfung durch eine automatisierte,
+            objektive Schweißnahtkontrolle jeder Naht.
           </p>
           <BudgetQuoteHeroButtons locale="de" />
+        </div>
+      </section>
+
+      {/* System, not a toolkit */}
+      <section className="bg-white py-20">
+        <div className="container px-4 sm:px-6 lg:px-8">
+          <div className="mx-auto max-w-3xl text-center mb-12">
+            <span className="inline-block px-4 py-1 rounded-full bg-primary/10 text-primary text-sm font-medium mb-4">
+              System statt Baukasten
+            </span>
+            <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">Komplettsystem statt Software-Baukasten</h2>
+            <p className="mt-4 text-lg text-gray-600">Viele KI-Angebote für die Schweißnahtprüfung sind Software-Frameworks: Sie bekommen Werkzeuge und entwickeln die Prüfung selbst, von der Kameraauswahl über das Modelltraining bis zur Anbindung an die Linie. Von IUNA bekommen Sie eine Schweißnahtprüfung, die in Ihrer Produktion läuft.</p>
+          </div>
+          <div className="mx-auto grid max-w-5xl gap-8 md:grid-cols-2">
+            <div className="rounded-2xl border border-gray-200 bg-gray-50 p-8">
+              <h3 className="text-xl font-bold text-gray-900">Software-Baukasten</h3>
+              <p className="mt-1 text-sm text-gray-500">Sie entwickeln die Prüfung selbst</p>
+              <ul className="mt-6 space-y-3">
+                  <li className="flex items-start gap-3">
+                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-gray-400"></span>
+                    <span className="text-gray-600">Kameras und Beleuchtung selbst auswählen und beschaffen</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-gray-400"></span>
+                    <span className="text-gray-600">Bilddaten sammeln, labeln und Modelle von Grund auf trainieren</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-gray-400"></span>
+                    <span className="text-gray-600">Anbindung an SPS und Linie selbst entwickeln</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-gray-400"></span>
+                    <span className="text-gray-600">Inbetriebnahme und Verantwortung bleiben bei Ihnen</span>
+                  </li>
+              </ul>
+            </div>
+            <div className="rounded-2xl border-2 border-primary bg-primary/5 p-8 shadow-lg">
+              <h3 className="text-xl font-bold text-gray-900">IUNA Weld Inspector</h3>
+              <p className="mt-1 text-sm font-medium text-primary">Komplettsystem aus einer Hand</p>
+              <ul className="mt-6 space-y-3">
+                  <li className="flex items-start gap-3">
+                    <Check className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
+                    <span className="text-gray-800">Kameras, Beleuchtung, KI-Server und SPS: Hardware von uns ausgewählt und geliefert</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <Check className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
+                    <span className="text-gray-800">Prüfsoftware und vortrainierte KI-Foundation-Modelle</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <Check className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
+                    <span className="text-gray-800">Die meisten Fehler ohne Anlernen erkennbar, Feinabstimmung auf Ihre Teile</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <Check className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
+                    <span className="text-gray-800">Inbetriebnahme durch uns, bis die Prüfung in Ihrer Linie läuft</span>
+                  </li>
+              </ul>
+            </div>
+          </div>
+          <p className="mx-auto mt-10 max-w-3xl text-center text-lg font-medium text-gray-900">Wir verantworten die Inbetriebnahme bis zur laufenden automatisierten Schweißnahtprüfung in Ihrer Produktion.</p>
         </div>
       </section>
 
@@ -533,8 +594,8 @@ export default function WeldSeamScannerPage() {
               Modulares Design für maximale Flexibilität
             </h2>
             <p className="mt-4 text-lg text-gray-600 max-w-2xl mx-auto">
-              Unser komplettes schlüsselfertiges System umfasst alle Hardware- und Softwarekomponenten für zuverlässige
-              Schweißnahtprüfung
+              Das Komplettsystem umfasst alle Hardware- und Softwarekomponenten für eine zuverlässige
+              Schweißnahtprüfung, alles aus einer Hand
             </p>
           </div>
 
@@ -859,14 +920,14 @@ export default function WeldSeamScannerPage() {
             </div>
           </div>
 
-          {/* Turnkey Solution */}
+          {/* Complete system from one source */}
           <div className="mt-12 max-w-4xl mx-auto bg-primary/10 p-8 rounded-lg">
-            <h3 className="text-xl font-bold text-gray-900 mb-4 text-center">Komplette Turnkey-Lösung</h3>
+            <h3 className="text-xl font-bold text-gray-900 mb-4 text-center">Alles aus einer Hand: schlüsselfertig in Ihre Linie</h3>
             <p className="text-gray-600 text-center mb-6">
               Wir liefern das komplette Hardware-Paket inklusive Industriekameratechnik und Zubehör wie Objektive und
-              Stative, Lichtquellen, SPS und bei Bedarf die Umhausung (Prüfzelle). Wir übernehmen auch die
-              Vor-Ort-Inbetriebnahme, sodass Sie das komplette betriebsbereite System ohne Vorkenntnisse in Ihre
-              Fertigung integrieren können.
+              Stative, Lichtquellen, SPS und bei Bedarf die Umhausung (Prüfzelle), zusammen mit der Prüfsoftware und
+              vortrainierten KI-Modellen. Die Inbetriebnahme in Ihrer Linie übernehmen wir selbst, so erhalten Sie eine
+              produktionsreife Schweißnahtprüfung, ohne eigenes KI- oder Bildverarbeitungs-Know-how aufbauen zu müssen.
             </p>
             <div className="flex flex-wrap justify-center gap-4">
               <span className="bg-white px-4 py-2 rounded-full text-sm text-gray-700 shadow-sm">Industriekameras</span>

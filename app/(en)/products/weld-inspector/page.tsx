@@ -89,10 +89,71 @@ export default function WeldSeamScannerPage() {
           </h1>
           <div className="mt-4 h-1 w-32 bg-primary md:mt-6 md:w-48"></div>
           <p className="mt-4 max-w-2xl text-lg text-gray-200 sm:text-xl md:text-2xl font-normal md:mt-6">
-            A turnkey weld inspection system combining industrial camera, lighting, PLC and AI software. It replaces
-            manual visual weld inspection with automated, objective checks of every weld.
+            A complete inline weld inspection system: cameras, lighting, software and pre-trained AI models from one
+            source, commissioned in your line by us. It replaces manual visual weld inspection with automated,
+            objective checks of every weld.
           </p>
           <BudgetQuoteHeroButtons locale="en" />
+        </div>
+      </section>
+
+      {/* System, not a toolkit */}
+      <section className="bg-white py-20">
+        <div className="container px-4 sm:px-6 lg:px-8">
+          <div className="mx-auto max-w-3xl text-center mb-12">
+            <span className="inline-block px-4 py-1 rounded-full bg-primary/10 text-primary text-sm font-medium mb-4">
+              A system, not a toolkit
+            </span>
+            <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">A complete system, not a software framework</h2>
+            <p className="mt-4 text-lg text-gray-600">Many AI offerings for weld inspection are software frameworks: you get tools and build the inspection yourself, from camera selection to model training to line integration. With IUNA you get a weld inspection that runs in your production.</p>
+          </div>
+          <div className="mx-auto grid max-w-5xl gap-8 md:grid-cols-2">
+            <div className="rounded-2xl border border-gray-200 bg-gray-50 p-8">
+              <h3 className="text-xl font-bold text-gray-900">Software framework</h3>
+              <p className="mt-1 text-sm text-gray-500">You build the inspection yourself</p>
+              <ul className="mt-6 space-y-3">
+                  <li className="flex items-start gap-3">
+                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-gray-400"></span>
+                    <span className="text-gray-600">Choose and buy cameras and lighting yourself</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-gray-400"></span>
+                    <span className="text-gray-600">Collect and label image data, train models from scratch</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-gray-400"></span>
+                    <span className="text-gray-600">Develop the integration into your PLC and line</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-gray-400"></span>
+                    <span className="text-gray-600">Commissioning and responsibility stay with you</span>
+                  </li>
+              </ul>
+            </div>
+            <div className="rounded-2xl border-2 border-primary bg-primary/5 p-8 shadow-lg">
+              <h3 className="text-xl font-bold text-gray-900">IUNA Weld Inspector</h3>
+              <p className="mt-1 text-sm font-medium text-primary">Complete system from one source</p>
+              <ul className="mt-6 space-y-3">
+                  <li className="flex items-start gap-3">
+                    <Check className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
+                    <span className="text-gray-800">Cameras, lighting, AI server and PLC: hardware selected and supplied by us</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <Check className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
+                    <span className="text-gray-800">Inspection software and pre-trained AI foundation models</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <Check className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
+                    <span className="text-gray-800">Most defects detected without prior training, fine-tuning to your parts</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <Check className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
+                    <span className="text-gray-800">Commissioned in your line by us, through to a running inspection</span>
+                  </li>
+              </ul>
+            </div>
+          </div>
+          <p className="mx-auto mt-10 max-w-3xl text-center text-lg font-medium text-gray-900">We take responsibility for commissioning until the automated weld inspection is running in your production.</p>
         </div>
       </section>
 
@@ -527,8 +588,8 @@ export default function WeldSeamScannerPage() {
             </span>
             <h2 className="text-4xl font-bold tracking-tight text-gray-900">Modular design for maximum flexibility</h2>
             <p className="mt-4 text-lg text-gray-600 max-w-2xl mx-auto">
-              Our complete turnkey system includes all hardware and software components for reliable weld seam
-              inspection
+              The complete system includes all hardware and software components for reliable weld seam inspection,
+              from one source
             </p>
           </div>
 
@@ -849,14 +910,14 @@ export default function WeldSeamScannerPage() {
             </div>
           </div>
 
-          {/* Turnkey Solution */}
+          {/* Complete system from one source */}
           <div className="mt-12 max-w-4xl mx-auto bg-primary/10 p-8 rounded-lg">
-            <h3 className="text-xl font-bold text-gray-900 mb-4 text-center">Complete Turnkey Solution</h3>
+            <h3 className="text-xl font-bold text-gray-900 mb-4 text-center">Production-ready from one source: a turnkey system</h3>
             <p className="text-gray-600 text-center mb-6">
               We deliver the complete hardware package including industrial camera technology and accessories such as
-              lenses and tripods, light sources, PLC, and if required, the enclosure (inspection cell). We also handle
-              on-site commissioning, so you can integrate the complete ready-to-use system into your production without
-              any prior knowledge.
+              lenses and tripods, light sources, PLC, and if required, the enclosure (inspection cell), together with
+              the inspection software and pre-trained AI models. We commission the system in your line ourselves, so you
+              get a production-ready weld inspection without building any AI or vision know-how in-house.
             </p>
             <div className="flex flex-wrap justify-center gap-4">
               <span className="bg-white px-4 py-2 rounded-full text-sm text-gray-700 shadow-sm">

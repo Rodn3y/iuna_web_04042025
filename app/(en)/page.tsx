@@ -5,6 +5,7 @@ import { Button } from "@/components/ui/button"
 import LogoCarousel from "@/components/logo-carousel"
 import { pageMetadata } from "@/lib/seo"
 import { UseCaseLinks } from "@/components/use-case-links"
+import { YouTubeLite } from "@/components/youtube-lite"
 
 export const metadata = pageMetadata({
   path: "/",
@@ -205,15 +206,12 @@ export default function Home() {
               </Link>
             </div>
             <div className="order-1 md:order-2">
-              <div className="relative rounded-lg overflow-hidden shadow-xl">
-                <Image
-                  src="/images/weld-seam-tolerance.png"
-                  alt="IUNA Weld Inspector - Automated weld seam inspection system"
-                  width={800}
-                  height={600}
-                  className="w-full h-auto"
-                />
-              </div>
+              <YouTubeLite
+                videoId="sKVWE_th-1E"
+                title="Video: the Weld Inspector in operation"
+                consentNote="Seat-structure cell. The video is loaded from YouTube when you press play."
+                poster="/images/seat-structure-mag-welding.jpg"
+              />
             </div>
           </div>
 
@@ -222,8 +220,8 @@ export default function Home() {
             <div>
               <div className="relative rounded-lg overflow-hidden shadow-xl">
                 <Image
-                  src="/images/ai-scanner.png"
-                  alt="IUNA Assembly Inspector - Robotic vision system inspecting automotive components"
+                  src="/images/presence-check.jpeg"
+                  alt="IUNA Assembly Inspector: AI presence check marks the inspected nuts on a workpiece carrier"
                   width={800}
                   height={600}
                   className="w-full h-auto"

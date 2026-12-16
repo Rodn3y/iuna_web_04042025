@@ -6,7 +6,10 @@ export interface FaqEntry {
 }
 
 /** FAQ of the product pages. Rendered visibly and as FAQPage structured data. */
-export const productFaq: Record<"weld-inspector", Record<Locale, { title: string; entries: FaqEntry[] }>> = {
+export const productFaq: Record<
+  "weld-inspector" | "assembly-inspector",
+  Record<Locale, { title: string; entries: FaqEntry[] }>
+> = {
   "weld-inspector": {
     en: {
       title: "Frequently asked questions about automated weld inspection",
@@ -95,6 +98,78 @@ export const productFaq: Record<"weld-inspector", Record<Locale, { title: string
           question: "Lässt sich das System in bestehende Anlagen integrieren?",
           answer:
             "Ja. Wir liefern die SPS mit und unterstützen PROFINET und EtherNet/IP sowie alle großen Roboterhersteller. Die Kamera kann am Roboter montiert sein, Teile prüfen, die ein Handling-Roboter präsentiert, oder als rein statisches Multi-Kamera-Setup ganz ohne Roboter arbeiten.",
+        },
+      ],
+    },
+  },
+  "assembly-inspector": {
+    en: {
+      title: "Frequently asked questions about automated assembly inspection",
+      entries: [
+        {
+          question: "What does the IUNA Assembly Inspector check?",
+          answer:
+            "The IUNA Assembly Inspector is a complete camera-based system for automated assembly inspection. It checks whether components are present and correctly positioned, measures dimensions, reads text with OCR and reads codes, inline in production.",
+        },
+        {
+          question: "How does it differ from a smart camera or an AI software framework?",
+          answer:
+            "With a smart camera or a software framework you configure the inspection yourself: select cameras and lighting, collect and label images and train the models. A smart camera also has limited computing power for large AI models. With the IUNA Assembly Inspector you get hardware, software and AI models trained for your parts from one source. The IUNA Assembly Server uses NVIDIA GPUs.",
+        },
+        {
+          question: "How many parts does the AI need for training?",
+          answer:
+            "It depends on the inspection task. Ideally we receive about 10 good parts and 10 defective parts, if they are available. We label the images with our own tools and train the AI models for you.",
+        },
+        {
+          question: "Who commissions the system?",
+          answer:
+            "Commissioning is done by us or by one of our integration partners. It is only complete when the automated inspection is running in your production.",
+        },
+        {
+          question: "Can the system be integrated into existing production lines?",
+          answer:
+            "Yes. We supply the PLC and support PROFINET and EtherNet/IP as well as all major robot brands such as KUKA, FANUC, ABB and Yaskawa. The camera can be mounted on a robot or work in a static multi-camera setup without any robot.",
+        },
+        {
+          question: "Is the system fast enough for short cycle times?",
+          answer:
+            "Yes. The IUNA Assembly Server processes the images on several GPUs in parallel, so even large amounts of image data are evaluated within short cycle times.",
+        },
+      ],
+    },
+    de: {
+      title: "Häufige Fragen zur automatisierten Montagekontrolle",
+      entries: [
+        {
+          question: "Was prüft der IUNA Assembly Inspector?",
+          answer:
+            "Der IUNA Assembly Inspector ist ein kamerabasiertes Komplettsystem für die automatisierte Montagekontrolle. Er prüft, ob Bauteile vorhanden und richtig positioniert sind, misst Maße, liest Schrift per OCR und liest Codes, inline in der Produktion.",
+        },
+        {
+          question: "Was ist der Unterschied zu einer Smart-Kamera oder einem KI-Software-Framework?",
+          answer:
+            "Mit einer Smart-Kamera oder einem Software-Framework richten Sie die Prüfung selbst ein: Kameras und Beleuchtung auswählen, Bilder sammeln und labeln und die Modelle trainieren. Eine Smart-Kamera hat zudem nur begrenzte Rechenleistung für große KI-Modelle. Mit dem IUNA Assembly Inspector bekommen Sie Hardware, Software und für Ihre Teile trainierte KI-Modelle aus einer Hand. Der IUNA Assembly Server nutzt NVIDIA-GPUs.",
+        },
+        {
+          question: "Wie viele Teile braucht die KI für das Training?",
+          answer:
+            "Das hängt von der Prüfaufgabe ab. Im Idealfall erhalten wir rund 10 Gutteile und 10 Fehlerteile, sofern sie verfügbar sind. Wir labeln die Bilder mit unseren eigenen Werkzeugen und trainieren die KI-Modelle für Sie.",
+        },
+        {
+          question: "Wer nimmt das System in Betrieb?",
+          answer:
+            "Die Inbetriebnahme übernehmen wir oder einer unserer Integrationspartner. Sie endet erst, wenn die automatisierte Prüfung in Ihrer Produktion läuft.",
+        },
+        {
+          question: "Lässt sich das System in bestehende Produktionslinien integrieren?",
+          answer:
+            "Ja. Wir liefern die SPS mit und unterstützen PROFINET und EtherNet/IP sowie alle großen Robotermarken wie KUKA, FANUC, ABB und Yaskawa. Die Kamera kann am Roboter montiert sein oder in einem statischen Mehrkamera-Aufbau ohne Roboter arbeiten.",
+        },
+        {
+          question: "Ist das System schnell genug für kurze Taktzeiten?",
+          answer:
+            "Ja. Der IUNA Assembly Server verarbeitet die Bilder auf mehreren GPUs parallel, sodass auch große Bildmengen innerhalb kurzer Taktzeiten ausgewertet werden.",
         },
       ],
     },

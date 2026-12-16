@@ -4,9 +4,9 @@ import { pageMetadata } from "@/lib/seo"
 export const metadata = pageMetadata({
   path: "/products/assembly-inspector",
   locale: "de",
-  title: "IUNA Assembly Inspector | KI-Vision-System für die Montageprüfung",
+  title: "Automatisierte Montagekontrolle mit KI | IUNA Assembly Inspector",
   description:
-    "Der IUNA Assembly Inspector prüft automatisch Vollständigkeit, korrekte Position und Maße montierter Bauteile mit KI-basierter Bildverarbeitung.",
+    "Automatisierte Montagekontrolle mit KI: Der IUNA Assembly Inspector ist ein Komplettsystem aus Kameras, Software und KI-Modellen aus einer Hand für Anwesenheit, Maße, OCR und Codes.",
 })
 
 export default function AssemblyInspectorLayout({ children }: { children: React.ReactNode }) {

@@ -1148,29 +1148,6 @@ export default function WeldSeamScannerPage() {
               </ul>
             </div>
           </div>
-
-          {/* Complete system from one source */}
-          <div className="mt-12 max-w-4xl mx-auto bg-primary/10 p-8 rounded-lg">
-            <h3 className="text-xl font-bold text-gray-900 mb-4 text-center">Production-ready from one source: a turnkey system</h3>
-            <p className="text-gray-600 text-center mb-6">
-              We deliver the complete hardware package including industrial camera technology and accessories such as
-              lenses and tripods, light sources, PLC, and if required, the enclosure (inspection cell), together with
-              the inspection software and pre-trained AI models. We or our integration partners commission the system in your line, so you
-              get a production-ready weld inspection without building any AI or vision know-how in-house.
-            </p>
-            <div className="flex flex-wrap justify-center gap-4">
-              <span className="bg-white px-4 py-2 rounded-full text-sm text-gray-700 shadow-sm">
-                Industrial Cameras
-              </span>
-              <span className="bg-white px-4 py-2 rounded-full text-sm text-gray-700 shadow-sm">Lenses & Tripods</span>
-              <span className="bg-white px-4 py-2 rounded-full text-sm text-gray-700 shadow-sm">Light Sources</span>
-              <span className="bg-white px-4 py-2 rounded-full text-sm text-gray-700 shadow-sm">PLC Integration</span>
-              <span className="bg-white px-4 py-2 rounded-full text-sm text-gray-700 shadow-sm">Inspection Cell</span>
-              <span className="bg-white px-4 py-2 rounded-full text-sm text-gray-700 shadow-sm">
-                On-Site Commissioning
-              </span>
-            </div>
-          </div>
         </div>
       </section>
 

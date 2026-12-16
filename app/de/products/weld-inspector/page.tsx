@@ -1136,29 +1136,6 @@ export default function WeldSeamScannerPage() {
               </ul>
             </div>
           </div>
-
-          {/* Complete system from one source */}
-          <div className="mt-12 max-w-4xl mx-auto bg-primary/10 p-8 rounded-lg">
-            <h3 className="text-xl font-bold text-gray-900 mb-4 text-center">Alles aus einer Hand: schlüsselfertig in Ihre Linie</h3>
-            <p className="text-gray-600 text-center mb-6">
-              Wir liefern das komplette Hardware-Paket inklusive Industriekameratechnik und Zubehör wie Objektive und
-              Stative, Lichtquellen, SPS und bei Bedarf die Umhausung (Prüfzelle), zusammen mit der Prüfsoftware und
-              vortrainierten KI-Modellen. Die Inbetriebnahme in Ihrer Linie übernehmen wir oder unsere Integrationspartner, so erhalten Sie eine
-              produktionsreife Schweißnahtprüfung, ohne eigenes KI- oder Bildverarbeitungs-Know-how aufbauen zu müssen.
-            </p>
-            <div className="flex flex-wrap justify-center gap-4">
-              <span className="bg-white px-4 py-2 rounded-full text-sm text-gray-700 shadow-sm">Industriekameras</span>
-              <span className="bg-white px-4 py-2 rounded-full text-sm text-gray-700 shadow-sm">
-                Objektive & Stative
-              </span>
-              <span className="bg-white px-4 py-2 rounded-full text-sm text-gray-700 shadow-sm">Lichtquellen</span>
-              <span className="bg-white px-4 py-2 rounded-full text-sm text-gray-700 shadow-sm">SPS-Integration</span>
-              <span className="bg-white px-4 py-2 rounded-full text-sm text-gray-700 shadow-sm">Prüfzelle</span>
-              <span className="bg-white px-4 py-2 rounded-full text-sm text-gray-700 shadow-sm">
-                Vor-Ort-Inbetriebnahme
-              </span>
-            </div>
-          </div>
         </div>
       </section>
 

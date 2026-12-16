@@ -220,28 +220,8 @@ export default function AssemblyInspectorPage() {
         </div>
       </section>
 
-      {/* Overview Section */}
-      <section className="bg-gray-50 py-20">
-        <div className="container px-4 sm:px-6 lg:px-8">
-          <h2 className="text-3xl font-bold tracking-tight text-gray-900">
-            The intelligent camera system for your quality assurance
-          </h2>
-          <div className="mt-6 prose prose-lg max-w-none text-gray-600">
-            <p>
-              With the IUNA Assembly Inspector, we offer you a system that can be used flexibly in quality assurance.
-              Each Assembly Inspector is individually configured for your manufacturing process. By optimally
-              coordinating software and hardware, we maximize the reliability of the inspection.
-            </p>
-            <p>
-              For our Assembly Inspector, we combine high-resolution industrial cameras and customized AI models. This
-              allows us to offer you automated testing with maximum precision.
-            </p>
-          </div>
-        </div>
-      </section>
-
       {/* Areas of Application Section */}
-      <section className="bg-white py-20">
+      <section className="bg-gray-50 py-20">
         <div className="container px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-3xl text-center mb-16">
             <h2 className="text-3xl font-bold tracking-tight text-gray-900">Areas of Application</h2>
@@ -445,7 +425,7 @@ export default function AssemblyInspectorPage() {
       </section>
 
       {/* System Components Section */}
-      <section className="bg-gray-50 py-20">
+      <section className="bg-white py-20">
         <div className="container px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-3xl text-center mb-16">
             <span className="inline-block px-4 py-1 rounded-full bg-primary/10 text-primary text-sm font-medium mb-4">
@@ -663,7 +643,7 @@ export default function AssemblyInspectorPage() {
       </section>
 
       {/* Flexible System Integration Options Section */}
-      <section className="bg-white py-24">
+      <section className="bg-gray-50 py-24">
         <div className="container px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-4xl text-center mb-12">
             <h2 className="text-3xl font-bold tracking-tight text-gray-900">Flexible System Integration Options</h2>
@@ -780,35 +760,11 @@ export default function AssemblyInspectorPage() {
               </ul>
             </div>
           </div>
-
-          {/* Complete system from one source */}
-          <div className="mt-12 max-w-4xl mx-auto bg-primary/10 p-8 rounded-lg">
-            <h3 className="text-xl font-bold text-gray-900 mb-4 text-center">Production-ready from one source: a turnkey system</h3>
-            <p className="text-gray-600 text-center mb-6">
-              We deliver the complete hardware package including industrial camera technology and accessories such as
-              lenses and tripods, light sources, PLC, and if required, the enclosure (inspection cell), together with
-              the inspection software and AI models trained for your parts. We or our integration partners commission
-              the system in your line, so you get a production-ready inspection without building any AI or vision
-              know-how in-house.
-            </p>
-            <div className="flex flex-wrap justify-center gap-4">
-              <span className="bg-white px-4 py-2 rounded-full text-sm text-gray-700 shadow-sm">
-                Industrial Cameras
-              </span>
-              <span className="bg-white px-4 py-2 rounded-full text-sm text-gray-700 shadow-sm">Lenses & Tripods</span>
-              <span className="bg-white px-4 py-2 rounded-full text-sm text-gray-700 shadow-sm">Light Sources</span>
-              <span className="bg-white px-4 py-2 rounded-full text-sm text-gray-700 shadow-sm">PLC Integration</span>
-              <span className="bg-white px-4 py-2 rounded-full text-sm text-gray-700 shadow-sm">Inspection Cell</span>
-              <span className="bg-white px-4 py-2 rounded-full text-sm text-gray-700 shadow-sm">
-                On-Site Commissioning
-              </span>
-            </div>
-          </div>
         </div>
       </section>
 
       {/* Implementation Process Section */}
-      <section className="bg-gray-50 py-20">
+      <section className="bg-white py-20">
         <div className="container px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-3xl text-center mb-16">
             <h2 className="text-3xl font-bold tracking-tight text-gray-900">Our Implementation Process</h2>

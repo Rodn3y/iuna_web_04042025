@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     locale: "de",
     title: "Automatisierte Schweißnahtprüfung mit KI | IUNA Weld Inspector",
     description:
-      "Automatisierte Schweißnahtprüfung mit KI: Komplettsystem aus Kameras, Software und vortrainierten KI-Modellen aus einer Hand, Inbetriebnahme durch IUNA. Schweißnahtkontrolle nach ISO 5817.",
+      "Automatisierte Schweißnahtprüfung mit KI: Komplettsystem aus Kameras, Software und vortrainierten KI-Modellen aus einer Hand, Inbetriebnahme durch IUNA oder Integrationspartner. Schweißnahtkontrolle nach ISO 5817.",
   }),
   keywords: [
     "automatisierte Schweißnahtprüfung",

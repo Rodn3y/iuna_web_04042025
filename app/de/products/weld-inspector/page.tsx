@@ -91,7 +91,7 @@ export default function WeldSeamScannerPage() {
           <div className="mt-4 h-1 w-32 bg-primary md:mt-6 md:w-48"></div>
           <p className="mt-4 max-w-2xl text-lg text-gray-200 sm:text-xl md:text-2xl font-normal md:mt-6">
             Komplettsystem für die Inline-Prüfung: Kameras, Beleuchtung, Software und vortrainierte KI-Modelle aus
-            einer Hand, Inbetriebnahme durch uns. Es ersetzt die manuelle Sichtprüfung durch eine automatisierte,
+            einer Hand, in Betrieb genommen durch uns oder unsere Integrationspartner. Es ersetzt die manuelle Sichtprüfung durch eine automatisierte,
             objektive Schweißnahtkontrolle jeder Naht.
           </p>
           <BudgetQuoteHeroButtons locale="de" />
@@ -149,12 +149,12 @@ export default function WeldSeamScannerPage() {
                   </li>
                   <li className="flex items-start gap-3">
                     <Check className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
-                    <span className="text-gray-800">Inbetriebnahme durch uns, bis die Prüfung in Ihrer Linie läuft</span>
+                    <span className="text-gray-800">Inbetriebnahme durch uns oder unsere Integrationspartner, bis die Prüfung in Ihrer Linie läuft</span>
                   </li>
               </ul>
             </div>
           </div>
-          <p className="mx-auto mt-10 max-w-3xl text-center text-lg font-medium text-gray-900">Wir verantworten die Inbetriebnahme bis zur laufenden automatisierten Schweißnahtprüfung in Ihrer Produktion.</p>
+          <p className="mx-auto mt-10 max-w-3xl text-center text-lg font-medium text-gray-900">Ob durch uns oder einen unserer Integrationspartner: Die Inbetriebnahme endet erst, wenn die automatisierte Schweißnahtprüfung in Ihrer Produktion läuft.</p>
         </div>
       </section>
 
@@ -926,7 +926,7 @@ export default function WeldSeamScannerPage() {
             <p className="text-gray-600 text-center mb-6">
               Wir liefern das komplette Hardware-Paket inklusive Industriekameratechnik und Zubehör wie Objektive und
               Stative, Lichtquellen, SPS und bei Bedarf die Umhausung (Prüfzelle), zusammen mit der Prüfsoftware und
-              vortrainierten KI-Modellen. Die Inbetriebnahme in Ihrer Linie übernehmen wir selbst, so erhalten Sie eine
+              vortrainierten KI-Modellen. Die Inbetriebnahme in Ihrer Linie übernehmen wir oder unsere Integrationspartner, so erhalten Sie eine
               produktionsreife Schweißnahtprüfung, ohne eigenes KI- oder Bildverarbeitungs-Know-how aufbauen zu müssen.
             </p>
             <div className="flex flex-wrap justify-center gap-4">

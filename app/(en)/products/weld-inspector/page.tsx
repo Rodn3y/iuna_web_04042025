@@ -90,7 +90,7 @@ export default function WeldSeamScannerPage() {
           <div className="mt-4 h-1 w-32 bg-primary md:mt-6 md:w-48"></div>
           <p className="mt-4 max-w-2xl text-lg text-gray-200 sm:text-xl md:text-2xl font-normal md:mt-6">
             A complete inline weld inspection system: cameras, lighting, software and pre-trained AI models from one
-            source, commissioned in your line by us. It replaces manual visual weld inspection with automated,
+            source, commissioned in your line by us or our integration partners. It replaces manual visual weld inspection with automated,
             objective checks of every weld.
           </p>
           <BudgetQuoteHeroButtons locale="en" />
@@ -148,12 +148,12 @@ export default function WeldSeamScannerPage() {
                   </li>
                   <li className="flex items-start gap-3">
                     <Check className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
-                    <span className="text-gray-800">Commissioned in your line by us, through to a running inspection</span>
+                    <span className="text-gray-800">Commissioned by us or our integration partners, through to a running inspection</span>
                   </li>
               </ul>
             </div>
           </div>
-          <p className="mx-auto mt-10 max-w-3xl text-center text-lg font-medium text-gray-900">We take responsibility for commissioning until the automated weld inspection is running in your production.</p>
+          <p className="mx-auto mt-10 max-w-3xl text-center text-lg font-medium text-gray-900">Whether by us or one of our integration partners: commissioning is only complete when the automated weld inspection is running in your production.</p>
         </div>
       </section>
 
@@ -916,7 +916,7 @@ export default function WeldSeamScannerPage() {
             <p className="text-gray-600 text-center mb-6">
               We deliver the complete hardware package including industrial camera technology and accessories such as
               lenses and tripods, light sources, PLC, and if required, the enclosure (inspection cell), together with
-              the inspection software and pre-trained AI models. We commission the system in your line ourselves, so you
+              the inspection software and pre-trained AI models. We or our integration partners commission the system in your line, so you
               get a production-ready weld inspection without building any AI or vision know-how in-house.
             </p>
             <div className="flex flex-wrap justify-center gap-4">

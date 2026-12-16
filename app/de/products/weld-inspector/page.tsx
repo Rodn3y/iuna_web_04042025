@@ -98,66 +98,6 @@ export default function WeldSeamScannerPage() {
         </div>
       </section>
 
-      {/* System, not a toolkit */}
-      <section className="bg-white py-20">
-        <div className="container px-4 sm:px-6 lg:px-8">
-          <div className="mx-auto max-w-3xl text-center mb-12">
-            <span className="inline-block px-4 py-1 rounded-full bg-primary/10 text-primary text-sm font-medium mb-4">
-              System statt Baukasten
-            </span>
-            <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">Komplettsystem statt Software-Baukasten</h2>
-            <p className="mt-4 text-lg text-gray-600">Viele KI-Angebote für die Schweißnahtprüfung sind Software-Frameworks: Sie bekommen Werkzeuge und entwickeln die Prüfung selbst, von der Kameraauswahl über das Modelltraining bis zur Anbindung an die Linie. Von IUNA bekommen Sie eine Schweißnahtprüfung, die in Ihrer Produktion läuft.</p>
-          </div>
-          <div className="mx-auto grid max-w-5xl gap-8 md:grid-cols-2">
-            <div className="rounded-2xl border border-gray-200 bg-gray-50 p-8">
-              <h3 className="text-xl font-bold text-gray-900">Software-Baukasten</h3>
-              <p className="mt-1 text-sm text-gray-500">Sie entwickeln die Prüfung selbst</p>
-              <ul className="mt-6 space-y-3">
-                  <li className="flex items-start gap-3">
-                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-gray-400"></span>
-                    <span className="text-gray-600">Kameras und Beleuchtung selbst auswählen und beschaffen</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-gray-400"></span>
-                    <span className="text-gray-600">Bilddaten sammeln, labeln und Modelle von Grund auf trainieren</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-gray-400"></span>
-                    <span className="text-gray-600">Anbindung an SPS und Linie selbst entwickeln</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-gray-400"></span>
-                    <span className="text-gray-600">Inbetriebnahme und Verantwortung bleiben bei Ihnen</span>
-                  </li>
-              </ul>
-            </div>
-            <div className="rounded-2xl border-2 border-primary bg-primary/5 p-8 shadow-lg">
-              <h3 className="text-xl font-bold text-gray-900">IUNA Weld Inspector</h3>
-              <p className="mt-1 text-sm font-medium text-primary">Komplettsystem aus einer Hand</p>
-              <ul className="mt-6 space-y-3">
-                  <li className="flex items-start gap-3">
-                    <Check className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
-                    <span className="text-gray-800">Kameras, Beleuchtung, KI-Server und SPS: Hardware von uns ausgewählt und geliefert</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <Check className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
-                    <span className="text-gray-800">Prüfsoftware und vortrainierte KI-Foundation-Modelle</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <Check className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
-                    <span className="text-gray-800">Die meisten Fehler ohne Anlernen erkennbar, Feinabstimmung auf Ihre Teile</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <Check className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
-                    <span className="text-gray-800">Inbetriebnahme durch uns oder unsere Integrationspartner, bis die Prüfung in Ihrer Linie läuft</span>
-                  </li>
-              </ul>
-            </div>
-          </div>
-          <p className="mx-auto mt-10 max-w-3xl text-center text-lg font-medium text-gray-900">Ob durch uns oder einen unserer Integrationspartner: Die Inbetriebnahme endet erst, wenn die automatisierte Schweißnahtprüfung in Ihrer Produktion läuft.</p>
-        </div>
-      </section>
-
       {/* Overview Section - ISO standards with expandable descriptions */}
       <section className="bg-gradient-to-b from-gray-50 to-white py-20">
         <div className="container px-4 sm:px-6 lg:px-8">
@@ -580,6 +520,66 @@ export default function WeldSeamScannerPage() {
               </Link>
             </p>
           </div>
+        </div>
+      </section>
+
+      {/* System, not a toolkit */}
+      <section className="bg-gray-50 py-20">
+        <div className="container px-4 sm:px-6 lg:px-8">
+          <div className="mx-auto max-w-3xl text-center mb-12">
+            <span className="inline-block px-4 py-1 rounded-full bg-primary/10 text-primary text-sm font-medium mb-4">
+              System statt Baukasten
+            </span>
+            <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">Komplettsystem statt Baukasten</h2>
+            <p className="mt-4 text-lg text-gray-600">Viele KI-Angebote für die Schweißnahtprüfung sind Software-Frameworks oder Smart-Kameras: Sie bekommen die Werkzeuge, konfigurieren, labeln und trainieren aber selbst, und ob die Prüfung zuverlässig funktioniert, zeigt sich erst im eigenen Projekt. Von IUNA bekommen Sie eine Schweißnahtprüfung, die in Ihrer Produktion läuft.</p>
+          </div>
+          <div className="mx-auto grid max-w-5xl gap-8 md:grid-cols-2">
+            <div className="rounded-2xl border border-gray-200 bg-white p-8">
+              <h3 className="text-xl font-bold text-gray-900">Software-Framework oder Smart-Kamera</h3>
+              <p className="mt-1 text-sm text-gray-500">Sie konfigurieren und trainieren selbst</p>
+              <ul className="mt-6 space-y-3">
+                  <li className="flex items-start gap-3">
+                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-gray-400"></span>
+                    <span className="text-gray-600">Kameras und Beleuchtung auswählen und das System selbst einrichten</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-gray-400"></span>
+                    <span className="text-gray-600">Bilddaten sammeln, labeln und die Modelle selbst trainieren</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-gray-400"></span>
+                    <span className="text-gray-600">Begrenzte Rechenleistung einer Smart-Kamera beschränkt die Größe der KI-Modelle</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-gray-400"></span>
+                    <span className="text-gray-600">Anbindung an SPS und Linie, Inbetriebnahme und Ergebnis bleiben bei Ihnen</span>
+                  </li>
+              </ul>
+            </div>
+            <div className="rounded-2xl border-2 border-primary bg-primary/5 p-8 shadow-lg">
+              <h3 className="text-xl font-bold text-gray-900">IUNA Weld Inspector</h3>
+              <p className="mt-1 text-sm font-medium text-primary">Komplettsystem aus einer Hand</p>
+              <ul className="mt-6 space-y-3">
+                  <li className="flex items-start gap-3">
+                    <Check className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
+                    <span className="text-gray-800">Kameras, Beleuchtung, KI-Server und SPS: Hardware von uns ausgewählt und geliefert</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <Check className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
+                    <span className="text-gray-800">Prüfsoftware und vortrainierte KI-Foundation-Modelle: die meisten Fehler ohne Anlernen erkennbar</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <Check className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
+                    <span className="text-gray-800">IUNA AI Server mit NVIDIA-GPU führt weit größere neuronale Netze aus als eine Smart-Kamera</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <Check className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
+                    <span className="text-gray-800">Machbarkeit vorab an Ihren Musterteilen gezeigt, Inbetriebnahme durch uns oder unsere Integrationspartner</span>
+                  </li>
+              </ul>
+            </div>
+          </div>
+          <p className="mx-auto mt-10 max-w-3xl text-center text-lg font-medium text-gray-900">Ob durch uns oder einen unserer Integrationspartner: Die Inbetriebnahme endet erst, wenn die automatisierte Schweißnahtprüfung in Ihrer Produktion läuft.</p>
         </div>
       </section>
 

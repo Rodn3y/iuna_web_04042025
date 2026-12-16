@@ -97,66 +97,6 @@ export default function WeldSeamScannerPage() {
         </div>
       </section>
 
-      {/* System, not a toolkit */}
-      <section className="bg-white py-20">
-        <div className="container px-4 sm:px-6 lg:px-8">
-          <div className="mx-auto max-w-3xl text-center mb-12">
-            <span className="inline-block px-4 py-1 rounded-full bg-primary/10 text-primary text-sm font-medium mb-4">
-              A system, not a toolkit
-            </span>
-            <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">A complete system, not a software framework</h2>
-            <p className="mt-4 text-lg text-gray-600">Many AI offerings for weld inspection are software frameworks: you get tools and build the inspection yourself, from camera selection to model training to line integration. With IUNA you get a weld inspection that runs in your production.</p>
-          </div>
-          <div className="mx-auto grid max-w-5xl gap-8 md:grid-cols-2">
-            <div className="rounded-2xl border border-gray-200 bg-gray-50 p-8">
-              <h3 className="text-xl font-bold text-gray-900">Software framework</h3>
-              <p className="mt-1 text-sm text-gray-500">You build the inspection yourself</p>
-              <ul className="mt-6 space-y-3">
-                  <li className="flex items-start gap-3">
-                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-gray-400"></span>
-                    <span className="text-gray-600">Choose and buy cameras and lighting yourself</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-gray-400"></span>
-                    <span className="text-gray-600">Collect and label image data, train models from scratch</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-gray-400"></span>
-                    <span className="text-gray-600">Develop the integration into your PLC and line</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-gray-400"></span>
-                    <span className="text-gray-600">Commissioning and responsibility stay with you</span>
-                  </li>
-              </ul>
-            </div>
-            <div className="rounded-2xl border-2 border-primary bg-primary/5 p-8 shadow-lg">
-              <h3 className="text-xl font-bold text-gray-900">IUNA Weld Inspector</h3>
-              <p className="mt-1 text-sm font-medium text-primary">Complete system from one source</p>
-              <ul className="mt-6 space-y-3">
-                  <li className="flex items-start gap-3">
-                    <Check className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
-                    <span className="text-gray-800">Cameras, lighting, AI server and PLC: hardware selected and supplied by us</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <Check className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
-                    <span className="text-gray-800">Inspection software and pre-trained AI foundation models</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <Check className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
-                    <span className="text-gray-800">Most defects detected without prior training, fine-tuning to your parts</span>
-                  </li>
-                  <li className="flex items-start gap-3">
-                    <Check className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
-                    <span className="text-gray-800">Commissioned by us or our integration partners, through to a running inspection</span>
-                  </li>
-              </ul>
-            </div>
-          </div>
-          <p className="mx-auto mt-10 max-w-3xl text-center text-lg font-medium text-gray-900">Whether by us or one of our integration partners: commissioning is only complete when the automated weld inspection is running in your production.</p>
-        </div>
-      </section>
-
       {/* Overview Section - ISO standards with expandable descriptions */}
       <section className="bg-gradient-to-b from-gray-50 to-white py-20">
         <div className="container px-4 sm:px-6 lg:px-8">
@@ -576,6 +516,66 @@ export default function WeldSeamScannerPage() {
               </Link>
             </p>
           </div>
+        </div>
+      </section>
+
+      {/* System, not a toolkit */}
+      <section className="bg-gray-50 py-20">
+        <div className="container px-4 sm:px-6 lg:px-8">
+          <div className="mx-auto max-w-3xl text-center mb-12">
+            <span className="inline-block px-4 py-1 rounded-full bg-primary/10 text-primary text-sm font-medium mb-4">
+              A system, not a toolkit
+            </span>
+            <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">A complete system, not a toolkit</h2>
+            <p className="mt-4 text-lg text-gray-600">Many AI offerings for weld inspection are software frameworks or smart cameras: you get the tools, but configuring, labelling and training are up to you, and whether the inspection works reliably only becomes clear in your own project. With IUNA you get a weld inspection that runs in your production.</p>
+          </div>
+          <div className="mx-auto grid max-w-5xl gap-8 md:grid-cols-2">
+            <div className="rounded-2xl border border-gray-200 bg-white p-8">
+              <h3 className="text-xl font-bold text-gray-900">Software framework or smart camera</h3>
+              <p className="mt-1 text-sm text-gray-500">You configure and train it yourself</p>
+              <ul className="mt-6 space-y-3">
+                  <li className="flex items-start gap-3">
+                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-gray-400"></span>
+                    <span className="text-gray-600">Select cameras and lighting and set up the system yourself</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-gray-400"></span>
+                    <span className="text-gray-600">Collect and label image data, train the models yourself</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-gray-400"></span>
+                    <span className="text-gray-600">Limited computing power of a smart camera restricts the size of the AI models</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-gray-400"></span>
+                    <span className="text-gray-600">Integration into PLC and line, commissioning and the outcome stay with you</span>
+                  </li>
+              </ul>
+            </div>
+            <div className="rounded-2xl border-2 border-primary bg-primary/5 p-8 shadow-lg">
+              <h3 className="text-xl font-bold text-gray-900">IUNA Weld Inspector</h3>
+              <p className="mt-1 text-sm font-medium text-primary">Complete system from one source</p>
+              <ul className="mt-6 space-y-3">
+                  <li className="flex items-start gap-3">
+                    <Check className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
+                    <span className="text-gray-800">Cameras, lighting, AI server and PLC: hardware selected and supplied by us</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <Check className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
+                    <span className="text-gray-800">Inspection software and pre-trained AI foundation models: most defects detected without prior training</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <Check className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
+                    <span className="text-gray-800">IUNA AI Server with NVIDIA GPU runs far larger neural networks than a smart camera</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <Check className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
+                    <span className="text-gray-800">Feasibility shown on your sample parts in advance, commissioning by us or our integration partners</span>
+                  </li>
+              </ul>
+            </div>
+          </div>
+          <p className="mx-auto mt-10 max-w-3xl text-center text-lg font-medium text-gray-900">Whether by us or one of our integration partners: commissioning is only complete when the automated weld inspection is running in your production.</p>
         </div>
       </section>
 

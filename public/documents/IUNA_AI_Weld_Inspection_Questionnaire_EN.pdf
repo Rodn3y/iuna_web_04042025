@@ -886,7 +886,7 @@ endobj
 /Annots [ 9 0 R 12 0 R 15 0 R 18 0 R 21 0 R 24 0 R 31 0 R 32 0 R 33 0 R 34 0 R 
   35 0 R 36 0 R 37 0 R 38 0 R 39 0 R 40 0 R 41 0 R 42 0 R 45 0 R 48 0 R 
   51 0 R 54 0 R 57 0 R 58 0 R 59 0 R 60 0 R 61 0 R 62 0 R 63 0 R 64 0 R 
-  65 0 R 66 0 R 67 0 R 68 0 R 69 0 R 70 0 R 71 0 R 74 0 R ] /Contents 224 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 223 0 R /Resources <<
+  65 0 R 66 0 R 67 0 R 68 0 R 69 0 R 70 0 R 71 0 R 74 0 R ] /Contents 227 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 226 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ] /XObject <<
 /FormXob.9116e599d322358dffa72cbde3bfa24c 3 0 R
 >>
@@ -2143,7 +2143,7 @@ endobj
   114 0 R 115 0 R 116 0 R 117 0 R 118 0 R 119 0 R 120 0 R 121 0 R 122 0 R 123 0 R 
   124 0 R 127 0 R 128 0 R 129 0 R 130 0 R 133 0 R 136 0 R 139 0 R 142 0 R 145 0 R 
   146 0 R 147 0 R 148 0 R 149 0 R 150 0 R 151 0 R 152 0 R 153 0 R 154 0 R 155 0 R 
-  156 0 R 157 0 R 158 0 R 159 0 R 160 0 R 161 0 R 162 0 R 163 0 R 166 0 R 169 0 R ] /Contents 225 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 223 0 R /Resources <<
+  156 0 R 157 0 R 158 0 R 159 0 R 160 0 R 161 0 R 162 0 R 163 0 R 166 0 R 169 0 R ] /Contents 228 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 226 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ] /XObject <<
 /FormXob.9f7d3041dc72824994740481f504c9e2 76 0 R
 >>
@@ -2168,7 +2168,7 @@ endobj
 >> /F 4 /FT /Btn /Ff 0 
   /H /N /MK <<
 /BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 220 0 R /Rect [ 42 658.8898 52 668.8898 ] /Subtype /Widget /T (c_99) 
+>> /P 223 0 R /Rect [ 42 658.8898 52 668.8898 ] /Subtype /Widget /T (c_99) 
   /TU (Preferred setup: Separate inspection cell with dedicated camera robot\(s\)) /Type /Annot /V /Off
 >>
 endobj
@@ -2187,7 +2187,7 @@ endobj
 >> /F 4 /FT /Btn /Ff 0 
   /H /N /MK <<
 /BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 220 0 R /Rect [ 171.8189 658.8898 181.8189 668.8898 ] /Subtype /Widget /T (c_100) 
+>> /P 223 0 R /Rect [ 171.8189 658.8898 181.8189 668.8898 ] /Subtype /Widget /T (c_100) 
   /TU (Preferred setup: Static camera, part presented by a robot) /Type /Annot /V /Off
 >>
 endobj
@@ -2206,7 +2206,7 @@ endobj
 >> /F 4 /FT /Btn /Ff 0 
   /H /N /MK <<
 /BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 220 0 R /Rect [ 301.6378 658.8898 311.6378 668.8898 ] /Subtype /Widget /T (c_101) 
+>> /P 223 0 R /Rect [ 301.6378 658.8898 311.6378 668.8898 ] /Subtype /Widget /T (c_101) 
   /TU (Preferred setup: Static multi-camera setup \(no robot\)) /Type /Annot /V /Off
 >>
 endobj
@@ -2225,7 +2225,7 @@ endobj
 >> /F 4 /FT /Btn /Ff 0 
   /H /N /MK <<
 /BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 220 0 R /Rect [ 431.4567 658.8898 441.4567 668.8898 ] /Subtype /Widget /T (c_102) 
+>> /P 223 0 R /Rect [ 431.4567 658.8898 441.4567 668.8898 ] /Subtype /Widget /T (c_102) 
   /TU (Preferred setup: Camera on the welding or handling robot) /Type /Annot /V /Off
 >>
 endobj
@@ -2244,65 +2244,33 @@ endobj
 >> /F 4 /FT /Btn /Ff 0 
   /H /N /MK <<
 /BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 220 0 R /Rect [ 42 636.8898 52 646.8898 ] /Subtype /Widget /T (c_103) 
+>> /P 223 0 R /Rect [ 42 636.8898 52 646.8898 ] /Subtype /Widget /T (c_103) 
   /TU (Preferred setup: Open / please recommend) /Type /Annot /V /Off
 >>
 endobj
 176 0 obj
-<<
-/AP <<
-/D <<
-/Off 28 0 R /Yes 27 0 R
->> /N <<
-/Off 26 0 R /Yes 25 0 R
->> /R <<
-/Off 30 0 R /Yes 29 0 R
->>
->> /AS /Off /BS <<
-/S /S /W .6
->> /F 4 /FT /Btn /Ff 0 
-  /H /N /MK <<
-/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 220 0 R /Rect [ 42 604.8898 52 614.8898 ] /Subtype /Widget /T (c_104) 
-  /TU (Who builds or modifies the cell?: IUNA AI \(turnkey cell\)) /Type /Annot /V /Off
->>
+<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 6 0 R >>
 endobj
 177 0 obj
 <<
-/AP <<
-/D <<
-/Off 28 0 R /Yes 27 0 R
->> /N <<
-/Off 26 0 R /Yes 25 0 R
->> /R <<
-/Off 30 0 R /Yes 29 0 R
+/BBox [ 0 0 70 14 ] /Filter [ /FlateDecode ] /FormType 1 /Length 121 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 176 0 R>> >> 
+  /Subtype /Form /Type /XObject
 >>
->> /AS /Off /BS <<
-/S /S /W .6
->> /F 4 /FT /Btn /Ff 0 
-  /H /N /MK <<
-/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 220 0 R /Rect [ 169.8189 604.8898 179.8189 614.8898 ] /Subtype /Widget /T (c_105) 
-  /TU (Who builds or modifies the cell?: Our system integrator) /Type /Annot /V /Off
->>
+stream
+xúç;AC˚ú¬'I&ÛIÀ
+mµâ P¿Ò…Pÿñ%?ô√C’¬5≥Ié◊ùÇ.–,W∫˜1¨Têñƒ∞ÓUqZI∏·ì^0’ÇZ¯œΩiw˛bø-†')¶ZO@5-z‰’º[ÈHám°à≈Åendstream
 endobj
 178 0 obj
 <<
 /AP <<
-/D <<
-/Off 28 0 R /Yes 27 0 R
->> /N <<
-/Off 26 0 R /Yes 25 0 R
->> /R <<
-/Off 30 0 R /Yes 29 0 R
->>
->> /AS /Off /BS <<
+/N 177 0 R
+>> /BS <<
 /S /S /W .6
->> /F 4 /FT /Btn /Ff 0 
-  /H /N /MK <<
-/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 220 0 R /Rect [ 297.6378 604.8898 307.6378 614.8898 ] /Subtype /Widget /T (c_106) 
-  /TU (Who builds or modifies the cell?: We do it ourselves) /Type /Annot /V /Off
+>> /DA (/Helv 9 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
+  /Ff 0 /MK <<
+/BC [ .788235 .803922 .827451 ] /BG [ .94902 .952941 .960784 ]
+>> /MaxLen 100 /P 223 0 R /Rect [ 483.2756 634.8898 553.2756 648.8898 ] /Subtype /Widget 
+  /T (t_104) /TU (Expected number of cameras \(if known\)) /Type /Annot /V ()
 >>
 endobj
 179 0 obj
@@ -2320,32 +2288,65 @@ endobj
 >> /F 4 /FT /Btn /Ff 0 
   /H /N /MK <<
 /BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 220 0 R /Rect [ 425.4567 604.8898 435.4567 614.8898 ] /Subtype /Widget /T (c_107) 
-  /TU (Who builds or modifies the cell?: Not decided yet) /Type /Annot /V /Off
+>> /P 223 0 R /Rect [ 42 604.8898 52 614.8898 ] /Subtype /Widget /T (c_105) 
+  /TU (Who builds or modifies the cell?: IUNA AI \(turnkey cell\)) /Type /Annot /V /Off
 >>
 endobj
 180 0 obj
-<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 6 0 R >>
+<<
+/AP <<
+/D <<
+/Off 28 0 R /Yes 27 0 R
+>> /N <<
+/Off 26 0 R /Yes 25 0 R
+>> /R <<
+/Off 30 0 R /Yes 29 0 R
+>>
+>> /AS /Off /BS <<
+/S /S /W .6
+>> /F 4 /FT /Btn /Ff 0 
+  /H /N /MK <<
+/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
+>> /P 223 0 R /Rect [ 169.8189 604.8898 179.8189 614.8898 ] /Subtype /Widget /T (c_106) 
+  /TU (Who builds or modifies the cell?: Our system integrator) /Type /Annot /V /Off
+>>
 endobj
 181 0 obj
 <<
-/BBox [ 0 0 208.8648 17 ] /Filter [ /FlateDecode ] /FormType 1 /Length 137 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 180 0 R>> >> 
-  /Subtype /Form /Type /XObject
+/AP <<
+/D <<
+/Off 28 0 R /Yes 27 0 R
+>> /N <<
+/Off 26 0 R /Yes 25 0 R
+>> /R <<
+/Off 30 0 R /Yes 29 0 R
 >>
-stream
-xúUé1A˚º¬/Ÿlv/i9°´Æ !Ò†C‚(‡˘d;(l∂FÊ∞G”∞íŸer√v'Å@≈ŸªπFç^µ5î	€ïnƒìª÷v©°	pù¨úÓxßWÑ˛#:€Äºhw˛`øŒ†'V©d˚37G±Ê˛Bè<5é-t§√:”%;&&endstream
+>> /AS /Off /BS <<
+/S /S /W .6
+>> /F 4 /FT /Btn /Ff 0 
+  /H /N /MK <<
+/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
+>> /P 223 0 R /Rect [ 297.6378 604.8898 307.6378 614.8898 ] /Subtype /Widget /T (c_107) 
+  /TU (Who builds or modifies the cell?: We do it ourselves) /Type /Annot /V /Off
+>>
 endobj
 182 0 obj
 <<
 /AP <<
-/N 181 0 R
->> /BS <<
+/D <<
+/Off 28 0 R /Yes 27 0 R
+>> /N <<
+/Off 26 0 R /Yes 25 0 R
+>> /R <<
+/Off 30 0 R /Yes 29 0 R
+>>
+>> /AS /Off /BS <<
 /S /S /W .6
->> /DA (/Helv 9 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
-  /Ff 0 /MK <<
-/BC [ .788235 .803922 .827451 ] /BG [ .94902 .952941 .960784 ]
->> /MaxLen 100 /P 220 0 R /Rect [ 42 565.8898 250.8648 582.8898 ] /Subtype /Widget 
-  /T (t_108) /TU (Robot brand\(s\) in the cell) /Type /Annot /V ()
+>> /F 4 /FT /Btn /Ff 0 
+  /H /N /MK <<
+/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
+>> /P 223 0 R /Rect [ 425.4567 604.8898 435.4567 614.8898 ] /Subtype /Widget /T (c_108) 
+  /TU (Who builds or modifies the cell?: Not decided yet) /Type /Annot /V /Off
 >>
 endobj
 183 0 obj
@@ -2353,12 +2354,11 @@ endobj
 endobj
 184 0 obj
 <<
-/BBox [ 0 0 292.4108 17 ] /Filter [ /FlateDecode ] /FormType 1 /Length 139 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 183 0 R>> >> 
+/BBox [ 0 0 208.8648 17 ] /Filter [ /FlateDecode ] /FormType 1 /Length 137 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 183 0 R>> >> 
   /Subtype /Form /Type /XObject
 >>
 stream
-xúMé1¬@{øb_`l«wg∑D(U
-/ :$BœÁÆK±ªÕh¥úûb‡,ñÆ}´¥plO,ç]•U’‚QJ≠–ÜÌN‚aSáLi›÷º(.	W|{O±TéΩ√°ï}X>t∏˛p\g–õî#ñ¬≤„‘ª∞„7zıW„ŸBg:≠3˝@1&9endstream
+xúUé1A˚º¬/Ÿlv/i9°´Æ !Ò†C‚(‡˘d;(l∂FÊ∞G”∞íŸer√v'Å@≈ŸªπFç^µ5î	€ïnƒìª÷v©°	pù¨úÓxßWÑ˛#:€Äºhw˛`øŒ†'V©d˚37G±Ê˛Bè<5é-t§√:”%;&&endstream
 endobj
 185 0 obj
 <<
@@ -2369,65 +2369,33 @@ endobj
 >> /DA (/Helv 9 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
   /Ff 0 /MK <<
 /BC [ .788235 .803922 .827451 ] /BG [ .94902 .952941 .960784 ]
->> /MaxLen 100 /P 220 0 R /Rect [ 260.8648 565.8898 553.2756 582.8898 ] /Subtype /Widget 
-  /T (t_109) /TU (PLC and fieldbus \(e.g. Siemens / PROFINET\)) /Type /Annot /V ()
+>> /MaxLen 100 /P 223 0 R /Rect [ 42 565.8898 250.8648 582.8898 ] /Subtype /Widget 
+  /T (t_109) /TU (Robot brand\(s\) in the cell) /Type /Annot /V ()
 >>
 endobj
 186 0 obj
-<<
-/AP <<
-/D <<
-/Off 28 0 R /Yes 27 0 R
->> /N <<
-/Off 26 0 R /Yes 25 0 R
->> /R <<
-/Off 30 0 R /Yes 29 0 R
->>
->> /AS /Off /BS <<
-/S /S /W .6
->> /F 4 /FT /Btn /Ff 0 
-  /H /N /MK <<
-/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 220 0 R /Rect [ 42 534.8898 52 544.8898 ] /Subtype /Widget /T (c_110) 
-  /TU (Additional requirements: Rework / repair station with display) /Type /Annot /V /Off
->>
+<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 6 0 R >>
 endobj
 187 0 obj
 <<
-/AP <<
-/D <<
-/Off 28 0 R /Yes 27 0 R
->> /N <<
-/Off 26 0 R /Yes 25 0 R
->> /R <<
-/Off 30 0 R /Yes 29 0 R
+/BBox [ 0 0 292.4108 17 ] /Filter [ /FlateDecode ] /FormType 1 /Length 139 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 186 0 R>> >> 
+  /Subtype /Form /Type /XObject
 >>
->> /AS /Off /BS <<
-/S /S /W .6
->> /F 4 /FT /Btn /Ff 0 
-  /H /N /MK <<
-/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 220 0 R /Rect [ 297.6378 534.8898 307.6378 544.8898 ] /Subtype /Widget /T (c_111) 
-  /TU (Additional requirements: Data connection to MES / database) /Type /Annot /V /Off
->>
+stream
+xúMé1¬@{øb_`l«wg∑D(U
+/ :$BœÁÆK±ªÕh¥úûb‡,ñÆ}´¥plO,ç]•U’‚QJ≠–ÜÌN‚aSáLi›÷º(.	W|{O±TéΩ√°ï}X>t∏˛p\g–õî#ñ¬≤„‘ª∞„7zıW„ŸBg:≠3˝@1&9endstream
 endobj
 188 0 obj
 <<
 /AP <<
-/D <<
-/Off 28 0 R /Yes 27 0 R
->> /N <<
-/Off 26 0 R /Yes 25 0 R
->> /R <<
-/Off 30 0 R /Yes 29 0 R
->>
->> /AS /Off /BS <<
+/N 187 0 R
+>> /BS <<
 /S /S /W .6
->> /F 4 /FT /Btn /Ff 0 
-  /H /N /MK <<
-/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 220 0 R /Rect [ 42 519.8898 52 529.8898 ] /Subtype /Widget /T (c_112) 
-  /TU (Additional requirements: Part tracking \(QR / Data Matrix\)) /Type /Annot /V /Off
+>> /DA (/Helv 9 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
+  /Ff 0 /MK <<
+/BC [ .788235 .803922 .827451 ] /BG [ .94902 .952941 .960784 ]
+>> /MaxLen 100 /P 223 0 R /Rect [ 260.8648 565.8898 553.2756 582.8898 ] /Subtype /Widget 
+  /T (t_110) /TU (PLC and fieldbus \(e.g. Siemens / PROFINET\)) /Type /Annot /V ()
 >>
 endobj
 189 0 obj
@@ -2445,89 +2413,89 @@ endobj
 >> /F 4 /FT /Btn /Ff 0 
   /H /N /MK <<
 /BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 220 0 R /Rect [ 297.6378 519.8898 307.6378 529.8898 ] /Subtype /Widget /T (c_113) 
-  /TU (Additional requirements: Assembly checks \(holes, nuts, clips ...\)) /Type /Annot /V /Off
+>> /P 223 0 R /Rect [ 42 534.8898 52 544.8898 ] /Subtype /Widget /T (c_111) 
+  /TU (Additional requirements: Rework / repair station with display) /Type /Annot /V /Off
 >>
 endobj
 190 0 obj
-<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 6 0 R >>
+<<
+/AP <<
+/D <<
+/Off 28 0 R /Yes 27 0 R
+>> /N <<
+/Off 26 0 R /Yes 25 0 R
+>> /R <<
+/Off 30 0 R /Yes 29 0 R
+>>
+>> /AS /Off /BS <<
+/S /S /W .6
+>> /F 4 /FT /Btn /Ff 0 
+  /H /N /MK <<
+/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
+>> /P 223 0 R /Rect [ 297.6378 534.8898 307.6378 544.8898 ] /Subtype /Widget /T (c_112) 
+  /TU (Additional requirements: Data connection to MES / database) /Type /Annot /V /Off
+>>
 endobj
 191 0 obj
 <<
-/BBox [ 0 0 511.2756 17 ] /Filter [ /FlateDecode ] /FormType 1 /Length 138 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 190 0 R>> >> 
+/AP <<
+/D <<
+/Off 28 0 R /Yes 27 0 R
+>> /N <<
+/Off 26 0 R /Yes 25 0 R
+>> /R <<
+/Off 30 0 R /Yes 29 0 R
+>>
+>> /AS /Off /BS <<
+/S /S /W .6
+>> /F 4 /FT /Btn /Ff 0 
+  /H /N /MK <<
+/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
+>> /P 223 0 R /Rect [ 42 519.8898 52 529.8898 ] /Subtype /Widget /T (c_113) 
+  /TU (Additional requirements: Part tracking \(QR / Data Matrix\)) /Type /Annot /V /Off
+>>
+endobj
+192 0 obj
+<<
+/AP <<
+/D <<
+/Off 28 0 R /Yes 27 0 R
+>> /N <<
+/Off 26 0 R /Yes 25 0 R
+>> /R <<
+/Off 30 0 R /Yes 29 0 R
+>>
+>> /AS /Off /BS <<
+/S /S /W .6
+>> /F 4 /FT /Btn /Ff 0 
+  /H /N /MK <<
+/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
+>> /P 223 0 R /Rect [ 297.6378 519.8898 307.6378 529.8898 ] /Subtype /Widget /T (c_114) 
+  /TU (Additional requirements: Assembly checks \(holes, nuts, clips ...\)) /Type /Annot /V /Off
+>>
+endobj
+193 0 obj
+<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 6 0 R >>
+endobj
+194 0 obj
+<<
+/BBox [ 0 0 511.2756 17 ] /Filter [ /FlateDecode ] /FormType 1 /Length 138 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 193 0 R>> >> 
   /Subtype /Form /Type /XObject
 >>
 stream
 xúMé;¬@D{übN`Ï];ÎmâP™ $N tHÑéè∑K1˛iÙ<‹≠Kw/›4˚$-€ìWÂ“‹ªxé°Í–ÜÌN‚Q™ÉCj/Ià“ÃóÖÑ'|≥VπÊægTËƒ6(:\8Æ3ËM˘	C.¡±ÛÁ’òˆΩ2’H∂–ôNÎL9x&.endstream
 endobj
-192 0 obj
+195 0 obj
 <<
 /AP <<
-/N 191 0 R
+/N 194 0 R
 >> /BS <<
 /S /S /W .6
 >> /DA (/Helv 9 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
   /Ff 0 /MK <<
 /BC [ .788235 .803922 .827451 ] /BG [ .94902 .952941 .960784 ]
->> /MaxLen 100 /P 220 0 R /Rect [ 42 480.8898 553.2756 497.8898 ] /Subtype /Widget 
-  /T (t_114) /TU (Space constraints, light conditions, other remarks) /Type /Annot /V ()
->>
-endobj
-193 0 obj
-<<
-/AP <<
-/D <<
-/Off 28 0 R /Yes 27 0 R
->> /N <<
-/Off 26 0 R /Yes 25 0 R
->> /R <<
-/Off 30 0 R /Yes 29 0 R
->>
->> /AS /Off /BS <<
-/S /S /W .6
->> /F 4 /FT /Btn /Ff 0 
-  /H /N /MK <<
-/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 220 0 R /Rect [ 42 413.8898 52 423.8898 ] /Subtype /Widget /T (c_115) 
-  /TU (How are the welds inspected today?: Visual check by operators) /Type /Annot /V /Off
->>
-endobj
-194 0 obj
-<<
-/AP <<
-/D <<
-/Off 28 0 R /Yes 27 0 R
->> /N <<
-/Off 26 0 R /Yes 25 0 R
->> /R <<
-/Off 30 0 R /Yes 29 0 R
->>
->> /AS /Off /BS <<
-/S /S /W .6
->> /F 4 /FT /Btn /Ff 0 
-  /H /N /MK <<
-/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 220 0 R /Rect [ 212.4252 413.8898 222.4252 423.8898 ] /Subtype /Widget /T (c_116) 
-  /TU (How are the welds inspected today?: Random sampling / cut sections) /Type /Annot /V /Off
->>
-endobj
-195 0 obj
-<<
-/AP <<
-/D <<
-/Off 28 0 R /Yes 27 0 R
->> /N <<
-/Off 26 0 R /Yes 25 0 R
->> /R <<
-/Off 30 0 R /Yes 29 0 R
->>
->> /AS /Off /BS <<
-/S /S /W .6
->> /F 4 /FT /Btn /Ff 0 
-  /H /N /MK <<
-/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 220 0 R /Rect [ 382.8504 413.8898 392.8504 423.8898 ] /Subtype /Widget /T (c_117) 
-  /TU (How are the welds inspected today?: Laser / 3D system) /Type /Annot /V /Off
+>> /MaxLen 100 /P 223 0 R /Rect [ 42 480.8898 553.2756 497.8898 ] /Subtype /Widget 
+  /T (t_115) /TU (Space constraints, light conditions, other remarks) /Type /Annot /V ()
 >>
 endobj
 196 0 obj
@@ -2545,8 +2513,8 @@ endobj
 >> /F 4 /FT /Btn /Ff 0 
   /H /N /MK <<
 /BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 220 0 R /Rect [ 42 398.8898 52 408.8898 ] /Subtype /Widget /T (c_118) 
-  /TU (How are the welds inspected today?: Camera system) /Type /Annot /V /Off
+>> /P 223 0 R /Rect [ 42 413.8898 52 423.8898 ] /Subtype /Widget /T (c_116) 
+  /TU (How are the welds inspected today?: Visual check by operators) /Type /Annot /V /Off
 >>
 endobj
 197 0 obj
@@ -2564,32 +2532,65 @@ endobj
 >> /F 4 /FT /Btn /Ff 0 
   /H /N /MK <<
 /BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 220 0 R /Rect [ 212.4252 398.8898 222.4252 408.8898 ] /Subtype /Widget /T (c_119) 
-  /TU (How are the welds inspected today?: Not inspected) /Type /Annot /V /Off
+>> /P 223 0 R /Rect [ 212.4252 413.8898 222.4252 423.8898 ] /Subtype /Widget /T (c_117) 
+  /TU (How are the welds inspected today?: Random sampling / cut sections) /Type /Annot /V /Off
 >>
 endobj
 198 0 obj
-<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 6 0 R >>
+<<
+/AP <<
+/D <<
+/Off 28 0 R /Yes 27 0 R
+>> /N <<
+/Off 26 0 R /Yes 25 0 R
+>> /R <<
+/Off 30 0 R /Yes 29 0 R
+>>
+>> /AS /Off /BS <<
+/S /S /W .6
+>> /F 4 /FT /Btn /Ff 0 
+  /H /N /MK <<
+/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
+>> /P 223 0 R /Rect [ 382.8504 413.8898 392.8504 423.8898 ] /Subtype /Widget /T (c_118) 
+  /TU (How are the welds inspected today?: Laser / 3D system) /Type /Annot /V /Off
+>>
 endobj
 199 0 obj
 <<
-/BBox [ 0 0 441.2756 14 ] /Filter [ /FlateDecode ] /FormType 1 /Length 138 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 198 0 R>> >> 
-  /Subtype /Form /Type /XObject
+/AP <<
+/D <<
+/Off 28 0 R /Yes 27 0 R
+>> /N <<
+/Off 26 0 R /Yes 25 0 R
+>> /R <<
+/Off 30 0 R /Yes 29 0 R
 >>
-stream
-xúMé1AE{NÒOÄ0;LÎ∆lµÖ∆ƒ®ùâZËÒe¨∂¯‡ÁÒπ[óÓ^∫iˆIZ^wÃîKsÔ‚Æ™Õ„ïnƒ-¢Tá‘^í•ô+N	O¯d≠2ÀyÀ®–  õvÁ/ˆÎzR~¬ê’‡ÿ¯s´	L˚Öôj$[ËHáu¶8¯&+endstream
+>> /AS /Off /BS <<
+/S /S /W .6
+>> /F 4 /FT /Btn /Ff 0 
+  /H /N /MK <<
+/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
+>> /P 223 0 R /Rect [ 42 398.8898 52 408.8898 ] /Subtype /Widget /T (c_119) 
+  /TU (How are the welds inspected today?: Camera system) /Type /Annot /V /Off
+>>
 endobj
 200 0 obj
 <<
 /AP <<
-/N 199 0 R
->> /BS <<
+/D <<
+/Off 28 0 R /Yes 27 0 R
+>> /N <<
+/Off 26 0 R /Yes 25 0 R
+>> /R <<
+/Off 30 0 R /Yes 29 0 R
+>>
+>> /AS /Off /BS <<
 /S /S /W .6
->> /DA (/Helv 8 Tf .1 .1 .1 rg) /DV () /F 4 /FT /Tx 
-  /Ff 0 /MK <<
-/BC [ .788235 .803922 .827451 ] /BG [ .94902 .952941 .960784 ]
->> /MaxLen 100 /P 220 0 R /Rect [ 112 377.8898 553.2756 391.8898 ] /Subtype /Widget 
-  /T (t_120) /TU (How are the welds inspected today? other) /Type /Annot /V ()
+>> /F 4 /FT /Btn /Ff 0 
+  /H /N /MK <<
+/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
+>> /P 223 0 R /Rect [ 212.4252 398.8898 222.4252 408.8898 ] /Subtype /Widget /T (c_120) 
+  /TU (How are the welds inspected today?: Not inspected) /Type /Annot /V /Off
 >>
 endobj
 201 0 obj
@@ -2597,13 +2598,11 @@ endobj
 endobj
 202 0 obj
 <<
-/BBox [ 0 0 156.6486 17 ] /Filter [ /FlateDecode ] /FormType 1 /Length 137 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 201 0 R>> >> 
+/BBox [ 0 0 441.2756 14 ] /Filter [ /FlateDecode ] /FormType 1 /Length 138 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 201 0 R>> >> 
   /Subtype /Form /Type /XObject
 >>
 stream
-xúUé11{øb_`«Iúñ∫Í
-/ :$éûª€åFÀ›∫(∏Ìñb´47¨wR©\Õ´™XS 5¨W∫7wÕÏíªÜ¿µYI8Õ$\ÒéŒ
-˘WT∂!y—Ó¸¡~ô@OJ¨¯¶Î.éd!˛Bè85éÕt§√2—ÿ%endstream
+xúMé1AE{NÒOÄ0;LÎ∆lµÖ∆ƒ®ùâZËÒe¨∂¯‡ÁÒπ[óÓ^∫iˆIZ^wÃîKsÔ‚Æ™Õ„ïnƒ-¢Tá‘^í•ô+N	O¯d≠2ÀyÀ®–  õvÁ/ˆÎzR~¬ê’‡ÿ¯s´	L˚Öôj$[ËHáu¶8¯&+endstream
 endobj
 203 0 obj
 <<
@@ -2611,11 +2610,11 @@ endobj
 /N 202 0 R
 >> /BS <<
 /S /S /W .6
->> /DA (/Helv 9 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
+>> /DA (/Helv 8 Tf .1 .1 .1 rg) /DV () /F 4 /FT /Tx 
   /Ff 0 /MK <<
 /BC [ .788235 .803922 .827451 ] /BG [ .94902 .952941 .960784 ]
->> /MaxLen 100 /P 220 0 R /Rect [ 42 338.8898 198.6486 355.8898 ] /Subtype /Widget 
-  /T (t_121) /TU (Number of inspectors per shift \(approx.\)) /Type /Annot /V ()
+>> /MaxLen 100 /P 223 0 R /Rect [ 112 377.8898 553.2756 391.8898 ] /Subtype /Widget 
+  /T (t_121) /TU (How are the welds inspected today? other) /Type /Annot /V ()
 >>
 endobj
 204 0 obj
@@ -2623,12 +2622,13 @@ endobj
 endobj
 205 0 obj
 <<
-/BBox [ 0 0 344.627 17 ] /Filter [ /FlateDecode ] /FormType 1 /Length 137 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 204 0 R>> >> 
+/BBox [ 0 0 156.6486 17 ] /Filter [ /FlateDecode ] /FormType 1 /Length 137 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 204 0 R>> >> 
   /Subtype /Form /Type /XObject
 >>
 stream
-xúUé;¬@D{übN‡xmÔØ%B©R!q†C"p|÷cK÷¯Èq˜.
-ÓYªß±ã‘ÊÿÔ$ò;-Ω¥,÷≠"UÏW∫◊÷‘2∏çªéˇ¶’s¬i!·Ç˜òÜH‰èPÿÉÒ¢È¸¡aùAOJ¨àò+ÎO[iDˇBè°Zmt\g˙◊%≥endstream
+xúUé11{øb_`«Iúñ∫Í
+/ :$éûª€åFÀ›∫(∏Ìñb´47¨wR©\Õ´™XS 5¨W∫7wÕÏíªÜ¿µYI8Õ$\ÒéŒ
+˘WT∂!y—Ó¸¡~ô@OJ¨¯¶Î.éd!˛Bè85éÕt§√2—ÿ%endstream
 endobj
 206 0 obj
 <<
@@ -2639,65 +2639,33 @@ endobj
 >> /DA (/Helv 9 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
   /Ff 0 /MK <<
 /BC [ .788235 .803922 .827451 ] /BG [ .94902 .952941 .960784 ]
->> /MaxLen 100 /P 220 0 R /Rect [ 208.6486 338.8898 553.2756 355.8898 ] /Subtype /Widget 
-  /T (t_122) /TU (Main issue today \(escapes, false rejects, cost, documentation ...\)) /Type /Annot /V ()
+>> /MaxLen 100 /P 223 0 R /Rect [ 42 338.8898 198.6486 355.8898 ] /Subtype /Widget 
+  /T (t_122) /TU (Number of inspectors per shift \(approx.\)) /Type /Annot /V ()
 >>
 endobj
 207 0 obj
-<<
-/AP <<
-/D <<
-/Off 28 0 R /Yes 27 0 R
->> /N <<
-/Off 26 0 R /Yes 25 0 R
->> /R <<
-/Off 30 0 R /Yes 29 0 R
->>
->> /AS /Off /BS <<
-/S /S /W .6
->> /F 4 /FT /Btn /Ff 0 
-  /H /N /MK <<
-/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 220 0 R /Rect [ 42 262.2898 52 272.2898 ] /Subtype /Widget /T (c_123) 
-  /TU (Photos of the part and the welds) /Type /Annot /V /Off
->>
+<< /BaseFont /Helvetica /Subtype /Type1 /Name /Helv /Type /Font /Encoding 6 0 R >>
 endobj
 208 0 obj
 <<
-/AP <<
-/D <<
-/Off 28 0 R /Yes 27 0 R
->> /N <<
-/Off 26 0 R /Yes 25 0 R
->> /R <<
-/Off 30 0 R /Yes 29 0 R
+/BBox [ 0 0 344.627 17 ] /Filter [ /FlateDecode ] /FormType 1 /Length 137 /Matrix [ 1 0 0 1 0 0 ] /Resources << /ProcSet [/PDF /Text] /Font <</Helv 207 0 R>> >> 
+  /Subtype /Form /Type /XObject
 >>
->> /AS /Off /BS <<
-/S /S /W .6
->> /F 4 /FT /Btn /Ff 0 
-  /H /N /MK <<
-/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 220 0 R /Rect [ 212.4252 262.2898 222.4252 272.2898 ] /Subtype /Widget /T (c_124) 
-  /TU (Video of the current station / line) /Type /Annot /V /Off
->>
+stream
+xúUé;¬@D{übN‡xmÔØ%B©R!q†C"p|÷cK÷¯Èq˜.
+ÓYªß±ã‘ÊÿÔ$ò;-Ω¥,÷≠"UÏW∫◊÷‘2∏çªéˇ¶’s¬i!·Ç˜òÜH‰èPÿÉÒ¢È¸¡aùAOJ¨àò+ÎO[iDˇBè°Zmt\g˙◊%≥endstream
 endobj
 209 0 obj
 <<
 /AP <<
-/D <<
-/Off 28 0 R /Yes 27 0 R
->> /N <<
-/Off 26 0 R /Yes 25 0 R
->> /R <<
-/Off 30 0 R /Yes 29 0 R
->>
->> /AS /Off /BS <<
+/N 208 0 R
+>> /BS <<
 /S /S /W .6
->> /F 4 /FT /Btn /Ff 0 
-  /H /N /MK <<
-/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 220 0 R /Rect [ 382.8504 262.2898 392.8504 272.2898 ] /Subtype /Widget /T (c_125) 
-  /TU (CAD model \(STEP\)) /Type /Annot /V /Off
+>> /DA (/Helv 9 Tf 0 0 0 rg) /DV () /F 4 /FT /Tx 
+  /Ff 0 /MK <<
+/BC [ .788235 .803922 .827451 ] /BG [ .94902 .952941 .960784 ]
+>> /MaxLen 100 /P 223 0 R /Rect [ 208.6486 338.8898 553.2756 355.8898 ] /Subtype /Widget 
+  /T (t_123) /TU (Main issue today \(escapes, false rejects, cost, documentation ...\)) /Type /Annot /V ()
 >>
 endobj
 210 0 obj
@@ -2715,8 +2683,8 @@ endobj
 >> /F 4 /FT /Btn /Ff 0 
   /H /N /MK <<
 /BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 220 0 R /Rect [ 42 247.2898 52 257.2898 ] /Subtype /Widget /T (c_126) 
-  /TU (Drawing with weld specification) /Type /Annot /V /Off
+>> /P 223 0 R /Rect [ 42 262.2898 52 272.2898 ] /Subtype /Widget /T (c_124) 
+  /TU (Photos of the part and the welds) /Type /Annot /V /Off
 >>
 endobj
 211 0 obj
@@ -2734,8 +2702,8 @@ endobj
 >> /F 4 /FT /Btn /Ff 0 
   /H /N /MK <<
 /BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 220 0 R /Rect [ 212.4252 247.2898 222.4252 257.2898 ] /Subtype /Widget /T (c_127) 
-  /TU (Examples of typical defects) /Type /Annot /V /Off
+>> /P 223 0 R /Rect [ 212.4252 262.2898 222.4252 272.2898 ] /Subtype /Widget /T (c_125) 
+  /TU (Video of the current station / line) /Type /Annot /V /Off
 >>
 endobj
 212 0 obj
@@ -2753,8 +2721,8 @@ endobj
 >> /F 4 /FT /Btn /Ff 0 
   /H /N /MK <<
 /BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 220 0 R /Rect [ 382.8504 247.2898 392.8504 257.2898 ] /Subtype /Widget /T (c_128) 
-  /TU (Layout of the cell / line) /Type /Annot /V /Off
+>> /P 223 0 R /Rect [ 382.8504 262.2898 392.8504 272.2898 ] /Subtype /Widget /T (c_126) 
+  /TU (CAD model \(STEP\)) /Type /Annot /V /Off
 >>
 endobj
 213 0 obj
@@ -2772,8 +2740,8 @@ endobj
 >> /F 4 /FT /Btn /Ff 0 
   /H /N /MK <<
 /BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 220 0 R /Rect [ 42 212.2898 52 222.2898 ] /Subtype /Widget /T (c_129) 
-  /TU (Sample parts for a free demo at our site: Parts with real weld defects) /Type /Annot /V /Off
+>> /P 223 0 R /Rect [ 42 247.2898 52 257.2898 ] /Subtype /Widget /T (c_127) 
+  /TU (Drawing with weld specification) /Type /Annot /V /Off
 >>
 endobj
 214 0 obj
@@ -2791,8 +2759,8 @@ endobj
 >> /F 4 /FT /Btn /Ff 0 
   /H /N /MK <<
 /BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 220 0 R /Rect [ 212.4252 212.2898 222.4252 222.2898 ] /Subtype /Widget /T (c_130) 
-  /TU (Sample parts for a free demo at our site: Can provide OK parts only) /Type /Annot /V /Off
+>> /P 223 0 R /Rect [ 212.4252 247.2898 222.4252 257.2898 ] /Subtype /Widget /T (c_128) 
+  /TU (Examples of typical defects) /Type /Annot /V /Off
 >>
 endobj
 215 0 obj
@@ -2810,8 +2778,8 @@ endobj
 >> /F 4 /FT /Btn /Ff 0 
   /H /N /MK <<
 /BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 220 0 R /Rect [ 382.8504 212.2898 392.8504 222.2898 ] /Subtype /Widget /T (c_131) 
-  /TU (Sample parts for a free demo at our site: No samples available yet) /Type /Annot /V /Off
+>> /P 223 0 R /Rect [ 382.8504 247.2898 392.8504 257.2898 ] /Subtype /Widget /T (c_129) 
+  /TU (Layout of the cell / line) /Type /Annot /V /Off
 >>
 endobj
 216 0 obj
@@ -2829,8 +2797,8 @@ endobj
 >> /F 4 /FT /Btn /Ff 0 
   /H /N /MK <<
 /BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 220 0 R /Rect [ 42 153.6898 52 163.6898 ] /Subtype /Widget /T (c_132) 
-  /TU (Non-disclosure agreement \(NDA\) before sharing drawings, CAD or images: Not required at this stage) /Type /Annot /V /Off
+>> /P 223 0 R /Rect [ 42 212.2898 52 222.2898 ] /Subtype /Widget /T (c_130) 
+  /TU (Sample parts for a free demo at our site: Parts with real weld defects) /Type /Annot /V /Off
 >>
 endobj
 217 0 obj
@@ -2848,8 +2816,8 @@ endobj
 >> /F 4 /FT /Btn /Ff 0 
   /H /N /MK <<
 /BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 220 0 R /Rect [ 212.4252 153.6898 222.4252 163.6898 ] /Subtype /Widget /T (c_133) 
-  /TU (Non-disclosure agreement \(NDA\) before sharing drawings, CAD or images: We will send you our NDA) /Type /Annot /V /Off
+>> /P 223 0 R /Rect [ 212.4252 212.2898 222.4252 222.2898 ] /Subtype /Widget /T (c_131) 
+  /TU (Sample parts for a free demo at our site: Can provide OK parts only) /Type /Annot /V /Off
 >>
 endobj
 218 0 obj
@@ -2867,23 +2835,80 @@ endobj
 >> /F 4 /FT /Btn /Ff 0 
   /H /N /MK <<
 /BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
->> /P 220 0 R /Rect [ 382.8504 153.6898 392.8504 163.6898 ] /Subtype /Widget /T (c_134) 
-  /TU (Non-disclosure agreement \(NDA\) before sharing drawings, CAD or images: We use the IUNA AI NDA template) /Type /Annot /V /Off
+>> /P 223 0 R /Rect [ 382.8504 212.2898 392.8504 222.2898 ] /Subtype /Widget /T (c_132) 
+  /TU (Sample parts for a free demo at our site: No samples available yet) /Type /Annot /V /Off
 >>
 endobj
 219 0 obj
+<<
+/AP <<
+/D <<
+/Off 28 0 R /Yes 27 0 R
+>> /N <<
+/Off 26 0 R /Yes 25 0 R
+>> /R <<
+/Off 30 0 R /Yes 29 0 R
+>>
+>> /AS /Off /BS <<
+/S /S /W .6
+>> /F 4 /FT /Btn /Ff 0 
+  /H /N /MK <<
+/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
+>> /P 223 0 R /Rect [ 42 153.6898 52 163.6898 ] /Subtype /Widget /T (c_133) 
+  /TU (Non-disclosure agreement \(NDA\) before sharing drawings, CAD or images: Not required at this stage) /Type /Annot /V /Off
+>>
+endobj
+220 0 obj
+<<
+/AP <<
+/D <<
+/Off 28 0 R /Yes 27 0 R
+>> /N <<
+/Off 26 0 R /Yes 25 0 R
+>> /R <<
+/Off 30 0 R /Yes 29 0 R
+>>
+>> /AS /Off /BS <<
+/S /S /W .6
+>> /F 4 /FT /Btn /Ff 0 
+  /H /N /MK <<
+/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
+>> /P 223 0 R /Rect [ 212.4252 153.6898 222.4252 163.6898 ] /Subtype /Widget /T (c_134) 
+  /TU (Non-disclosure agreement \(NDA\) before sharing drawings, CAD or images: We will send you our NDA) /Type /Annot /V /Off
+>>
+endobj
+221 0 obj
+<<
+/AP <<
+/D <<
+/Off 28 0 R /Yes 27 0 R
+>> /N <<
+/Off 26 0 R /Yes 25 0 R
+>> /R <<
+/Off 30 0 R /Yes 29 0 R
+>>
+>> /AS /Off /BS <<
+/S /S /W .6
+>> /F 4 /FT /Btn /Ff 0 
+  /H /N /MK <<
+/BC [ .372549 .4 .439216 ] /BG [ 1 1 1 ] /CA (4)
+>> /P 223 0 R /Rect [ 382.8504 153.6898 392.8504 163.6898 ] /Subtype /Widget /T (c_135) 
+  /TU (Non-disclosure agreement \(NDA\) before sharing drawings, CAD or images: We use the IUNA AI NDA template) /Type /Annot /V /Off
+>>
+endobj
+222 0 obj
 <<
 /A <<
 /S /URI /Type /Action /URI (https://www.iuna.ai/documents/IUNA_AI_Mutual_NDA_EN.docx)
 >> /Border [ 0 0 0 ] /Rect [ 138.464 132.6898 340.752 144.6898 ] /Subtype /Link /Type /Annot
 >>
 endobj
-220 0 obj
+223 0 obj
 <<
-/Annots [ 171 0 R 172 0 R 173 0 R 174 0 R 175 0 R 176 0 R 177 0 R 178 0 R 179 0 R 182 0 R 
-  185 0 R 186 0 R 187 0 R 188 0 R 189 0 R 192 0 R 193 0 R 194 0 R 195 0 R 196 0 R 
-  197 0 R 200 0 R 203 0 R 206 0 R 207 0 R 208 0 R 209 0 R 210 0 R 211 0 R 212 0 R 
-  213 0 R 214 0 R 215 0 R 216 0 R 217 0 R 218 0 R 219 0 R ] /Contents 226 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 223 0 R /Resources <<
+/Annots [ 171 0 R 172 0 R 173 0 R 174 0 R 175 0 R 178 0 R 179 0 R 180 0 R 181 0 R 182 0 R 
+  185 0 R 188 0 R 189 0 R 190 0 R 191 0 R 192 0 R 195 0 R 196 0 R 197 0 R 198 0 R 
+  199 0 R 200 0 R 203 0 R 206 0 R 209 0 R 210 0 R 211 0 R 212 0 R 213 0 R 214 0 R 
+  215 0 R 216 0 R 217 0 R 218 0 R 219 0 R 220 0 R 221 0 R 222 0 R ] /Contents 229 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 226 0 R /Resources <<
 /ExtGState <<
 /gRLs0 <<
 /ca .3
@@ -2899,44 +2924,44 @@ endobj
 >> /Type /Page
 >>
 endobj
-221 0 obj
+224 0 obj
 <<
-/AcroForm 227 0 R /PageMode /UseNone /Pages 223 0 R /Type /Catalog
+/AcroForm 230 0 R /PageMode /UseNone /Pages 226 0 R /Type /Catalog
 >>
 endobj
-222 0 obj
+225 0 obj
 <<
-/Author (IUNA AI Systems GmbH) /CreationDate (D:20261215181649+00'00') /Creator (anonymous) /Keywords () /ModDate (D:20261215181649+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+/Author (IUNA AI Systems GmbH) /CreationDate (D:20261216112337+00'00') /Creator (anonymous) /Keywords () /ModDate (D:20261216112337+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
   /Subject (Pre-qualification questionnaire for a budget quote) /Title (IUNA AI - Weld Inspection Project Questionnaire) /Trapped /False
 >>
 endobj
-223 0 obj
+226 0 obj
 <<
-/Count 3 /Kids [ 75 0 R 170 0 R 220 0 R ] /Type /Pages
+/Count 3 /Kids [ 75 0 R 170 0 R 223 0 R ] /Type /Pages
 >>
 endobj
-224 0 obj
+227 0 obj
 <<
 /Filter [ /ASCII85Decode /FlateDecode ] /Length 3734
 >>
 stream
 Gau`W=`YN@&q9#I^t[Ql/NgQ*a@fR"UVp/-,25_$[n8=3&/6L`K:YFc\+[j\2s(/jfqP:1E`*WL#`.oPd9dsq`/"Zu1Afrg,NSMDH$.C<j5b5TR&#mM^*>jL/uTT_4A^]WO^p!gPVEbh7EXpb%U\lR7`-neM2E"$Gs5ZZ,GcRL*u6[=V-q`/kbj3P_0"@)rk)X1Z;X1_UJM*pOdlQJB]mFhimi<OB)aKL1h+Zf.Z.8YF.pJ$HE@8j03:Uof:'mM]I=Wb(Ou\g"h>Bd-eop+rdYEs=_@l%,ZQAZ1*\IO1?j\/c)[t'l_MVD79TNt+3FE"<&g!*UbjaHjko.iLMePV4D'R#..<-3$H45]BIEsY7I\c]ItCEG=$#P&8H759>LHJ]>FMYulY*S?<nF2qT:;PZ@hg<C'hq8A;\tk)c&1:%<MNK5MeXVlg@VP&+]VQ3Dc#sh&'rY`4@rIRNmsPo6E(i*-.b_jdr\*_?<k-'LTT#U;dR-_T[IjN2EG2BntBa"2ZsSDb#JQfXHVF9nn7qN05gBRa?-/8$qY3>9Qg@!Nh6.i97G\+TCs!)[')f/lSlEkn7QsKJ%BF<W&%t/UkXs/L9$u3e.\C)5MqiKGIZ2]/$4T0bgtjUMSP<#CNE-4R2oGr\?:8`=GD>neL1&hhIK8XP%%-8UU-s@N-B8V#j`OU?,!U3/$jta/,643k?>^@,hQdPE0M8_W=*fa9&?`@-g1^`1aq$VV?I!!J-[*]H^iM(;AGkgG#QmZ7@"-_e.<nF3[q+u`8IRA?mtf3IuR)m4s_Hid@fAD]t2U:gmYJKorW@&,>2DAV)Iij:LFGZ>jEZ;E'%hX'Q+4P=R%Am/!h54P**ckNA.:bq!!,:@b]NBneF.!6Ba`P%@)NA*X,mW`=$&,&8\7Wpm^_teFQ$%8L4a)Icsgb+?b+4(Q-$V(@Z<;L;T?h33F/Qlu.igJ137$9gK!IQQ891Ma?\`Ai8qhm:mRn!7,(m5MS&-A!EY7-61lk+#etc7XZtrHo#I4dJhQ)Ukf"N>a'sN^NV>q-6Y<5RZJ`Qb]cCn,Gl!3#RU_T2S;uP5JX)f@3iT82*=a#cRDqdW/HsukjiAaD^H+u^(^!2`2_=r8UfK-Q"#Z;f'0FZ@Bq3!UR8prT_m0YQXQt>I-+'MB7q7-_,So[)7[SK!gJ/tc=."do`L5h4(B9QL4oi?%,r7%%8)Vd7P+L1GL/L=?VCW&.)GUk^o(ZZ7#bMA8&/mfN.2A,1"C($P3jpOAh?\`IB&]g#GX8FE.*j[.AnO/jO+O\Meu<WV-04tfcJ<q/g2Ann(X8p)u[a-#HV-;jPDTA;hk/mANWp:X10hZ.0K=[As>g2&-i^4YL="A<,fi<_Y!.&S/R&@bSsM"B8oIYL$i>q/G$Bt./-'B:CJruo6B3f.QRV`LVa5\RI@sTY'Rbk\/2'S9\)9r$jK><,0B.c&lOYi?2!q+nlUWB/Bh[5'a(DClF"kY</TA64G<2tQ*984GpiaE/MQa7)!guB^nIN"37XaRjO-a?GUS(p9En6u'Yp[GL&(h*)9u@)T4+FE@tQarM1\^dX:\+?dN*FjAYSZ/omFuj/lC\O9GF2PX*?iB2^\Or4fBe,?EljIU.3di>&Tt3*#ur.6sSt[g]!FFK8$FIKh^IC&m[CJ#M)7;m,Gh!iZrb]e;88#E[]j%;puU8.Qm"nSNpj*9O#TM"o#q:\OTf[/iS$*Q0ob3I;Y]t=rlGm6M2e<Vk+m^A.WkkN1k)*)u<`o&>9B#_Ar\R5@k+;'&nu8EORf[(q%+T5N&ulj&d+ZL4tAT22H<?gRsce.lpr"%_B]82@63R`3>JG,EJ9G[)l/<.QRXV'Bnbr?Ze%#?7@h7]h\,5E1o?T>&#UE-VF615W>q#6_bi4-Y6mj'?bC5R<+GqiaT6rl#@YYc^eSXG"4TP[>4VVX&f;hF?.W.F@^A9en$i6n%&o1&+l=\3/<U%,-Q,ogQ9sVL#-nIh-0,h@tCr"j-41F[ak3!=nqT_TA/4t/7A!P6lg:K"q*Rr(*Zi$!spR0LL2)^_P;]Rfq"&<-GfEY+'Nc$01fLMY^$1I,[?%&iaR7Z>*@jL,K*o*\%bOMo-;'e2K#P+a@t9U1t?kGY$T%<]fQ6:C%Ajj?+lcO&u]\UeK(_'8IAbR,f[W:jak%GXm^(#=maU^L>D7c=!7%\+Q/IA@1YD,c9A0;"]Po6n30+(F_:2j/mKg\8*N1D#ZUOuTI.K%4BPkliBFcD1S(=_!CDp2'fj<H8a+,U000)TYpj]LS*,>n@7;6B7JCBZUMiCc`(!GI"ROa!?NG<$@Xr)^#T[oh7r)+[H-ne0n3j)r=c're/3!-*]sopFds6Ri:JGPX)mj*!ha=Vm'XVa9(Gl0GfP^pQ!'fnOg11ceCNEeH\gS^mA3/Qm3E.h0P-.K(pH&"./tmY?iIDr,E^t51228ddX%e;)jo"cAl6WDf7?^%oV*>hk3I#t,rtEY;M<XMV-fj=PjU&@`0F]D3mn[UqCffqVd[SJhV3@;(rqZF?3IQ6@IPj^./;sF^XRm&((-oLN_Ith=%,Yg,!r+_Pm2qVLP:6ep';1IQo&6<W$4g&LMW\A*4<Tp3<e,hcpB"\2`5r@TRGH]RMW^+o48GP!6j&1USh)I<o;)V/Y=)&_Clk=cleW/RPAA5FeHBau4Ut0EZXMhfk,B*R+?DHm8sW$U"[-CHY3R=e%5bK=a!;cA0]gF00Sp&bR9"iBo,@L>a$-cD*kc.JeVat$mjCa/4IRi*E;'@n*@>=4&XtU'3lRFd41rGN:+QW7SC$fgJi#ID*j?0P/rOjMj"hLB'D!NL/?dL_QjWV%c^P<li->R#YZsI2/u6YP^.HTnGi2-)5TdebfG\L%[,\SG<__@pqo:oRTTja+<E+g+C8Ht_:=&-<\a"K_L,Uk;S>Pi:%'sB@p6!+@6rbC(o;+Nr?d<g7"$0<*C+p#\&Ooa)JF*I*Si)`n^G`<_adUj0POfg&TGjM(j4bt(3X"LpGg%>h0`="eJ=I#1`<d\(8-_8[_D`'<U@5X_IL>a1[tm<^\^&p8Pq"DMD+?ZTY:2Z3_uciQCqk3]ij,NP/ug0iUU(W.^SFAB,L<#-$bO2%n7i*-1s)^#m"L31GAZmIn:D@$@WJ6[jSLn(e"Qpb"QJYH1;N4NXqRF:0OHiB=MANX6a921gMNCtqV\+J3Q2,bd9OWn;pJ./i_/g9:2Z`F0A8JHFu)i+ee\p>5oGQ94[:+`GW'!`0Gf\ACtOA[[MKu-Ln($LSubh$6I+^u_KSpZ[P`;g'UQDb=<piAeP%A\^N-TL62sk0'p9R]oosn_'9(>Bp0\S[9+FWih<CL?@Bj,cP6ETt?gr*^%:7dR%RBF+5I7)$=f6AGR:(s`k(<D2)j=aC4m^LZ:,WcMdE,WAJ)K3m9R9s^4E"L(\%=NQF1aB;r!WE?]J[(?K;F>44s<WA(\jn2':dfL8JOG1SI5JJqNP1bpY`R4l&EuPs%\,u95l,'fJjZ[N_bS7!#Nakg13dH1_XCG!S)aVDjTTQ+FJu;<l"]@kTiq5PR8/naomZR,"1?>OL]=$Hk9uq\2\q1^>/IAje4n2oE/_8)g,ugAcHH/a4[W')+G'BFS:jFUV?]u<cQ_`5mnf]9N*CrM]U='P#UM/D##S)s!-RCcO'EdPaTg@G.>uY#6.;a>Z73GOk\VpgASa(fc`WNLak&g]uUS0D91QU5^gO8$4LVFFlAOC-mdTu*e$c(`s#WD+-#NRfD~>endstream
 endobj
-225 0 obj
+228 0 obj
 <<
 /Filter [ /ASCII85Decode /FlateDecode ] /Length 3069
 >>
 stream
 Gau`W>BAOW'7JK9fZ,8$dKBj4qNBRCc_O-9WQk1q(Pm_q,ePP<=B27`r`amc#puY;fK_M>b7[M^H[rH7#J1ZN++K)qbt<ME'qDr[5U`]l5a]T"o`h"k(7uBTeL+5ZKmjjm?n(VZ*(CL;TpI$=K%D[$?IV^F^O#:DRlCq+7e/+-$"[hn@ck"MCdOb*WM&a^?Mq)gNg?W[;D1(kjTR@J=UI-ua+BP=#b!8d/iain-mX6q%([qI_$<iun@E@Y,3rcF_>C,/Li;7=?F8u_`FU88_WiAI*iT2.5&;3oe$*b8F+j_3N]5dTn-8lB&,?#//g$>>j[3OjcO2LtjopdU?[-RRcl`H%Z)!WD?Q-84^ooC-?HQ.fO/*pn)8X(M+"'aM;kXq4!-&j%7+jjtlieq6JOF0q,N.S/h<1%m.?9?GS&&?q]I<b#k@9SmBZ7AmGQHF/OhBs_=5[fZHW43/:-_.ZR&9C4-3.3.Kpp&,d:j*g,XU(6kMs6I!ZiM"<kbie5rq`VHUJ?H?0+uUMg*Nb"iuO?]385U:.R#-6sf!%ehpdM/,\d=!?5A'CEjNFgY6]-l_VId6,1>[K*@JKPE=dLkr72nNpr<4;hG*H$\:h_XLpRKhf_WAP(hDRrKJKBL&h\smpmS^3.n8$nC@Z"+:1/^iQN0u+H=$E(r1[lX@H?n)phR=eSQhgKs3uo5BTFD]P*1mZKhjk:fR,G.d07BV=kbJD\5*LcS.k>-AIqmQ?=Wa?1@3E$W%Mo*.aRRAqG=Tq"6r5Gs!4#Z>R;60ED&@<rHe*H!lV.2bZDlo@'@.k+^nABRb,h2[E:QNfmq?36$>!;VHg-`q8(@99lrU*E,9qNm`^ZlJg&5AJPXZe#%S:3h+D6Qh-T;E0c73U19KIh1e30)Qk.^BW9Gf?FEo,9GA=!l>9n2EAd$@?KY`2f\mF-pmoQq#hM?q$je+2p#EiFSA@:]<lLQQ:bK5"dj[;Pn2]'7b(<#c0ET0OBp(5%!0M9BeL7!kHrF*Jrt7M,5bJR*Jr^(l(SOXMnZ<9_RA&3]p^0l(F^*I\)sp2(*OgQE0@^r;nU+OcX"2g[FXC9")+=@*Lk=;WNXle5R=7>LH%1_YNP1G#aI1S3@433%0Pu;V_=g`Z\?^Ms+Z%m1n.nCbIc-4i'Ze?PL_FDL!_fK=0Rt%;GGq.8JJb5I1Ctqu1]qaFn3=&-c_A>c,'UcEn@lWN^DUZs:2ijK(Imc+;KlP;DGkZoJho3IlV_;dm][AUi\GhdX11i_XR\[nKc#3\6@<Ch$U\/B=4WQhn`VYlCrWuU,lj1'it<W'.f_CmM*DDV!4_5S>>#Oc2T(SpX5F=N&7HV!"u$TNXdeUCB.Q#-8A'KLTed*.$9`kU^qd2@A=%-f5fp#>:"/PlOae8>mM@VUBH$8>n[Y!GaPh3d$eZOs]3^E4;Y3f9GXp/6V/ue/HMJ&W"GmBDiPM<_EWom98N-ZqC/JNO!]#XlRt*W-7B"jA3b!(k2kTk/3m6Ue?M((qA:LY^h!KCK#g("8'@5.AmHRTmSp/M1L:6,Bc5R^BI\`;T4;5D%4E")Pk@,Yd$sX%bID6t:R)/eI7EA4u,$0Y`"\*Y&GM1-He<.H$kecdb62R-hOY&eo^,&!ML>G'HMBe^.WETk:C$H>r^2%:tU&Qh71L1#"pR*g>\n"%`g<)MoQ"ip-d:&`LEFbYXD69!D3a3t1ALo\S,h].CX-T[&i2V[E:o`[*>!U]7HHTr0p7JAB5nn`Com8h"51OR.?p_ju2>6Wjn0->AbRPN]Y`koSk'dj[D3(UT]n'O#XQ#]>8.NOu0-AuLQ[=e1GRtjcJOD!a-_[(p57,#*h/%gJ27\Kgs$?.o=U-#Lpj-a(ciR5=-S_#V>AiQbLb7cpQ%/R;pp_."PI'PaWr?d<S3U)5,t@m%g,B1IlP<?lpeX(i<@h(<O.B4Pde"C8LtYc4G$4kk`E7ukRN_W[+p+P5[dK(/oZ)uA'!Nm2-D$lKb,P9<Wp#j!MT<Lk\C8pILX-%>aDo58o/qf1+9W<%OE$S<0^pJX^p@bOV^SXh$/Z>Ka4'JjKkY)YQOr)CfVlhm'WY'NiS1t7h`LD#18E"%P1_4rUA;p6/P<1/GC$*$37PVH/,Xl?1&5\OU8[f<N8(3crAG"^rrX,[h:\h.n't,fN_5n\R^Z`q2"b6P/&\F'htG;!8`s6u68W(@K%'-Y'dbESi[8Q/%to/g%0[,^Hri8$I15t?"6AuI<2+08f3^_kBXU66D/hT>7k7"W._J@-B3X:GLd+jGC$>8VW5o>MXK&Zppt4b2#^Up7]:bhQFfOV:#9ZIpT)]q1cBqk_P2N'`N#pqGE)@_G2ti,>gT($(p<5++?!UkU\#qM4YGWl&cs/^iH`S!,Yc_An44kE%?)c`3mI9K!)2<eGS[q/9XjKEcZ&PR/(#):%^&V)M2Qc1BCfA_O$[[H]C6<bDi/GUDK/s3fXMHTf@N=od)^V/>E3A,XKU]f'Y-oYoKJEF=6lHWCp=(IHSHUnaVdHWb:,.QUqBWLQQu`FA,+/c#*TkAjZL$XIBLJ)UiCdjNClVmtA2@ZmI]UPZ'YpSaLTN#sM*9!Mm\3orGg:5-/t/kC:Jus3+_UR:m8D4AOGS!)S9NSZ.JOBo:6"^#W&ll@a=c9g6(7"L6FuA"V0SQA^J[j5Ku?TV*_=<+`AM7Pb^"O`;=-7sK?_mRf3g.nbn6V*CaQ4u/rD,9f/9r#)]Ql06@D-g!M^o"_\Xg`BHj#mGSBU@GY?iCi*N5$&5QgmZj#ka>@;39h68&&em##>,6S\)9H5Q[Wk)>6(NnU`=V06m!>DRT_3nsOI&X%<18!rPDV<\e,W'!/^Y7?bKFF&d6YG^[S+AI5OQ,J+B9V"l/3OF!A5YK!o`Y?g<%@0n;O)fRIWtqWeH%j6otCLX__(cVGTjHb:[uBjj5W03U!]6fL=r6\le.)Lj\3Fic89?rIsZMPkHA<>BKLqCA\!6nn/&kj+cCJA=4Lf*.@O.79%;gc(S^k"p(d>3e4960]m'B:kLg\)W-VK-+f?L@F,\o(CsUlj59\>0Z0;<9KW;8T-36=GY[#!'s(oU=D#~>endstream
 endobj
-226 0 obj
+229 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 4554
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 4620
 >>
 stream
-Gb!;gD0+/s')q<+dGGH-Ln]0[ZsW6'??Y"S&4g]LWo],$X`5PH,pUO!<:,a]ma9cK+i2h%'bhg37Qo5L1Ykhk4d$]XplF+cZN\,tkA^?`!TS,_#:;S?kKi,/q;gR(F">2>VgKd9aG>+(:`=pVH!qPDfRIr>ZmZaj.AgE.%hdhoQHTCOEZ%;$OM2.V>krCU)%M^cafA"6/L4niVd!Gu#e6$0TQ3hcLbfM%"j+&nZB@T=Malt,!q*`V=TZq?C2%:&>3'X+(@Uc<]NU_\)Y,j>c$_R$&*H/["b*CilJVK#A1RkE0iCSHEZ.&:X[S,T2KBm3"7r-3?4]`FUn,R9EB2,!'&pZ<g;cuL0],fP8U56O@uuibBJp^'!R7Ug72aSHSXHs^L$`9^a1F4@h5&;L$Ucu<3A&M2PbgsE1A,AgDsse;`+Ztu]Nec/?(a']@^.V4!_%"`hKKbjP*+),M\J[HGh#!\9tr);OGt=$d4c>*TYbkh5#)<o]a-!e:jVW)05U[S?a7e#ntuKe?gO/A$LAhn%Oi=gD";5fmO>M,d,6?)"!=_XR?.u1>H'm_+PKt+@mD*<E%'PO8Iarg'<8PhG,P@.1c<senKOKa%)<NSq.QGaj2=nb-IJK%2!fGaruQN]Tckt;#nS(3&.Cr0g#Qu/UW?_%-hoXoUeBc'?Rd&s$g]5tdAMQcpM>FnKTVG7[Riti@X#Bm\e/>sMe_OZl#&F&[Y0ZKB`$4M9phZC0C2\\l=Khn+bM>01_a^1V`*\Y1?q[0EML+Ep9MF"hqHJ<M/CCt<D@s));K7;^'.f=hoYK`"$/!Y*IlB^4DK6'?T]6;nMBm:qrfH182#n(6e`:4rI.FT'8(+rhbN=o`7'kSkcRFi(MN2/FRAMMh@YWoaSjjYnhe6[emS]!2/W!U`Tu]P%i5sAMai2'd-?h,B(Y&\q/eX-gI(?NX;U(i_NB@VE9o5%01H9gEVq+eYuc->5Tk4[J^CkL&@NaTe^blTEZ5()l.nC26O;Vc2?\VN#_BbtQ_8?Y_"$bt<)[]BJUTk#iIde'h0NAZL-XsU5j3kdfS2ZTKL"aS5hLfVk_)4bKL"1E5j3kdk_)4bL4Bc&&AW)MeliS-JBM^q5`6cgZkG('F^a[IFYAY*8_ZTUd#Ub8JKl*n+b6_FCCgpK2#EEPi0BML)?tnXNXgJA$>VX&,tJQ58"ofWdYg5%s5U>ur%ubE>fML8$,'?)hka,@M%Sg2JbU6A3&A_pfnY-#TN*e3A["qqbNjgl5ICitO_WDn-:qjK2M##D0P(Z(0eM\"pSt?p#7F_HYn[:J(e7+n`ARk;65;hO7Mf1R71&UmZ_g;k)cGb*m3;\`&[Q(YUC=onUSH,0U[JH?0b`tMD$%"8[aZW,0"7]95soM+)q64/E?gh&1gJ&Z2*o,qe.#`ZW3:5eNG;j3i&*gHCNRa8[)5n._eWf+CUh8t\0K1$?Gded_Aur->@+'E?DANDm=;e?C$c]0g<2u,C!h*@.9Qu5OVVc^Ni],WFJ!<YFq22:\,AnO0IAib5KGbZm::*EgIV@D9I*U?gQhjU/,TU^`q\'8g,(/5l]O=S/IRZ4=ZlJ>d$BBc"fVsTXg-ZN[E/(B&:eOuQDQE>$7=eAm\&?(hWYc^BY,S;$D2TI&7O8sBEaYt1>q$iZkTqaBto>$kgV\e.b?8PieRO]W]Cg6=oXj&&,[M`ijV2eVGft2KJ#;N'+aUk]+.OJ\]Ju)&u_1WKM3(FOU[uP#akg!f0o9JOD1uBlL_#dB&/;@?Ao+`K6A'")@j:MfooebB)c7#>`r"E,dHXe^nofVRVnWc9#l2k-H;P#UMi1h&7GXQ-?pooU199jq,Z/;/P]7jUP+Rj>Oa<5>J>fXJOW'1h[1=:V$F`2*C8NN/a^n54n,SXiEK1*[noXLB_?OrbOVWd]lpc:M1NF'=nYD/n+d@Ao7O.%nhHb3I(FX=PN;lglc8&q2=4pY51f9U8Sbf>f1pei?uJXMQCS(lo,SF87-HfC,/XZ?T?,nZ#72?enbsM""[\nq@_j%iLae:6mb6M`rt%9-2!\P<r?)8#7X8C:r&XsU.9-a=/pKQpn.H,mqU315A4`4s5Z*OHRtG#`2D=)Qa[js)<k$\KKa@*OmTlGYcp<3ZAE)_!jDYONbf#baSjJD4-q&.6H%pED^iYiR8VL@NM]taUWN#6MdCI:^``bT6*Gk\%4dbj-h^8rniA8^(or?5#Qn)sk7M=OfT^pihl9M5N:pfnPCXC7)$.W$URg#VTUTodig<gf["YC$BO>VW4AWgiR)ZrY4Bar%]XA&?0<+G]iC*E+4VP)KUAmA80MAd*`9,!N)Q)S\rg($o&<TkiU:%/>8'&h%U"QKFT@JTRr$c7u5Zn1iH(SsbG8B#9,mXB\CZ)["mRqBM8d,S<`UPbPAq2ONVNMo3sD&@Qpr"5TQJ=r)PdoD*QCV1#cc;K;)=!89L^4,nMfu]HLD.7`KUH)p<AnT[6*YEJe^L[+GaK(PX]FU2OV=We.6Ob,=Bh9)lUBC^:U,X"J.cG]Q=Vp0)go&ROitSbu[a4C/Gr[-a[ERX2&`N"OB(^,N@GKnQNaYuLH2Ak[0&X^41Gh#+)cOu-@r2unj?mc"GM]M_V5(H0N+X5g+2,A^l8@:)NI2>iAbp\24?76.JW(MUau/Qp<LLf__gHrJAfh:K/rRqQ%j560pj8='b6gAXgG!UXV"PhbB?PO3aA49j>KkNo02!rNCMITn**WcgmLn,Z&XOTJ#kC.J>LN,sju"4;e+=R)#)mut/KcM8\%DmoMsp6QOJL?YDE.fLo-0$pr`2$TiC7CoP$VhceGWFLmCPSgQ-sHe`*UnT`o=dshVU:dPY7kXKDnEB'daY7#V`rD@VIB/*$M_/gd)Y5#IB,*FO`j3A'o(f#fQkFGd4W@h(d,S2,oQJN*qr:lHPPH%q_,`0M!)cN`j[_K9U&.Ghc3pOW7(`GFo?2j(Q0E@+ks;XL\)NFf>*HcK/4q7)"`W0-l;lau6LmKMEk=BgEg9JZ7ZdX+!5Hc80),3=)*sP-P19Ys2)5S!8Pd-`b3#N@O)H.NsrT64-\Yl+G#()_[Ohn_#uD6#W8sZqeH%p3[bCEN0X&EAS-5@IafMifI3katsudWfh*408WKKj34+=d$qI3/;gHVJ48jA7I7_H^=R)=\CCr333k@.(.:^Xq)nG\/2)DH/Qoe(h^?STk(I"Gn@2c3$M,mOMcH&Cq%=InEG]lsBfe@=%mq-ILqM!;]$K[VP:7)moE`NtTn7c#PRt`SQ!B[p5-BdsG]8]@@8W7W+ttmB#F83=#&=i49j.YA=!!kia*X)VQ#B.TD$=N1r:&$SQ,d4$dU?C'8[K`aKs,NMMZ.-E.FrcF`!Na!r.?q+dc$XAl7bebC[(B'L:Jl#U*;RkosHF\ciHJZhF>^VLGGjT6Q:dYJ^.;<G0O'!M6>Hse&Sgs,F"Z\dlEY04k&)gmErhlFLH!@7+/F5-`:GgRZ5q@i*]k=UVVK$A\9APBob-mc[\o%3iBI\2QN%TSaJ`Y%8Q*?p#IoKC=C,MeIp+mX>=q?D.>W]JSZ6pc*ce]HrXR"cp\S\]m1iMp9,W"%gSA4FqlSI<GccDQc@r]/ddF%EApj24k=lj3Qn,/T".s=mBJi^)Y=I(pnPC?i:7+.B5i.JW(1if)7fNqE!n?!ea?S&B-SBp%M!t2M["r\/NP>LdMTk]re,Da4@NW4l^>\O/;$C:XQ[dV]NF8ePJJ14a23Y&#QLghcBIH(nJ+J`ZPB<"3fDV[eH>,`'[-2T%Ir&&V\i[F<E0i;H6.2GgtsLIeNYn0mT>J95pTaZE+``pfs7QV'\E*\`)E*Fo7ugK_kf/+C!Z]4o-qsHHXW5Z<Aj9bL+#ek?(97]'r%'b,6oU<O-6l=AOX!N>'Y\o7-#:Co#]pIDsu]pk!W7,Fj`l/9ub'`LQXU!HFenc`d(nRd8uWe(EE^rQr:*;Fn]u(+X!p@Oi/KD\ekI*Hi,ph0g0u&R.LT>DMgI!<Y$$+2S%`]NX0!I18ou3lNXJkk5;W6I#mDTD%P.h.KnR(&<=Voc%>U,0Eg5HAb,QoceuNR[oipI:[1C48M)k+?*Djd>J(u#`rX^F)>*@UZZe''od\8DU"4E`:-?2hg"#^P",-<[5[C\ti3f8F*2os?dYf(cgd7'EE=Cr_Xc(d&?t,BG[ZHH+044N!X(%kSd),lMT^Oi_kf)X+f:<:'lRZL<BA&tO+8mAZU`>]AXg9Sq/1=0B9``#=;06_tpigr)gg8d(Eo_R6d*fJP?(+Qg=Z:U\c"Xa`)PoUa,Cf:jU=oO5a:2a[rl`RVV86%Ofe<jm:J4BoaRV+t*hjQsBH2#q'lZj@mgs6eRadj;TMsF/-1,oHS<K6)C4r+d:S,MXC>k#RgOS1D*hL;K>`q(egfGIu%YJJc<rUL1Qgbg(O)lsm7J[+U^YnRj-qp<9,sk<Zo)&Y$."(9e2`p'`>E3^a``l2Np>io=?Ph2K!7eo(-I&E!OlOZ827TjcQ#5A?>,%<e-e9pYO$)NZXAaD%.20WH4PkC3fmJoJg=K=@TJ2j;!5ZG6lO5KC+52d\L&~>endstream
+Gb!;gD0+/s')q<+dGGH-Ln]0[ZsW7,]^2p/+ctK"<Qc+'>N8*o91G(!WS/GDh4qH!6@olo=&=RkO]p5_1Ykhkh3&ZNplF+cZN\,tB5mX)!TS,W#:;S?B.r3-g#UUMF">2>VgKd9aG>+(:`=pVH!qPDGlQjo=]$gN;bXl<*[JUh/=?Z(j>)U'+FP-5\ani51)ul"PLl"!>=cm\:Udnt&TB$@5inRO&SE$)F-:,%A0m#X(QHkL"[%$FZ36c^e^D\,[)h4%/3_u^GeGjIS]Kiu1_8R3".]=#(&4KBWIsA(P-GQ\`^hCia_C60[2(4Bg;n[j%Es<jGX3_]PBJ/%`8r+s98NV:BcfP!^jJr2-0;h.N^69(T\3_7"uN59k@I?9G@o]l(:Jkk*q.\HAs5+h/eI!7kG0qU;jJb]b1*I<]R-k@&>KCFnT&m]Fb/,fMT*Hn#o'pqpX!3a84GcJ02`cii_fT_2Z9B65W3p*8&JFGJI:/>q(ruUp*-$26Ku=A^9[]UI`5OBP<T6?s5K"EWPI7Ug`]+=Skf9$c?fo#%lAN'bJ;/nDC-V3i)V<=5)=@tGVUBP=#cH4cUeT2asg;07I4(TM.gY0=5u_/*uTSVV"2nucc:mALeOO/f4`h*q#:HQM2$bh!%'sMa?VEj&S.*SM2rjil($\hGUFLUO82]<#ZtJ!TntrBN5'!=1a@sD'_\&=A0p)-QU*P3%!kcFGAFeD%>\X`7kh=EdRm6$U7!\$;0;)7qZ.jm/<_n)CBpbYb`QIY5@)<hlDE:YqY'p>Ncn)YV]8jigi"Qm>E6n9TVM-@H/=!8LW-gan(E@amG7ORNs8bbN;(eDFHfh%QUTN"m0W9.5:2p7K5@=?:?L$Ddujt"Xp;ZWB^JH7mI&V5&W2%YrS'U.1rE,?@0CI*D=lf_Rhq>#k7p%97XndllBAhlo\lJ=F>:>^6gZ"t)<='"JUh-Im&qTd7LC,Sr$>RPf=+78+RU6OTl3:@CdUIgX[=5l2?`Nr]622L&AWj6#R')t!eD";60#t9j4V,EVRn8[q>p*p*sA_2f'C12"@=I=672oQ2?Z>o"@=I=_DVN`-Nla`"N!&"672n&-Nlap"E`"D!$6Krep7T&>[A?N=puRIST)uY$Z!ebHWbG^g)^TPIS;d=33n)K!pKJ>#/P7QZQCV)?9>^!@8Ig*kg28bYa,r!K(O#-'Y5A4]uZE257[S6:BN2cASd0bcs()WqqTY5@K^se+F_?>:<bO`p0f'aB[t=;)6D<`i[Q,)9s$`sUft0_8^\KV9je_i9Gp3#9T/c'K5,2e_1ItjCdgT+`Xrh_Ymg`=:k]IWd01;-:]gU^ZoOuH*)bkkga<6+"(ofrP;9e_7n9+?8)Fi]@j\iQ[0ao(fi":N\D3P,":_aFY>LdF`f454dr61[f)uPd;:g&PU3i0KCK(B\"0W#W?DC_2UE-M3**sjo?Gddi_];n:nf$q8(%1Q0g%$'Cn/C]8C'W7b:M[GDa'Lsp8;jol9?BfiNjR_)mDs%RT<;*Ef?U(Vjn=.$2N3J&ljpC]IQNsefJ_0-.MGD(^p[g)`<s@LXt`-5Q#diWmo@JV,:s:bT34;ONmO)GWWf@2bcS/*S$g?3#S;N%=I,g>=:-D8@IBfD7Gd8TZtR&tcjHCj=qG,r#&"1*:bpsQ!*T_6MmQhY<HRMQTISPFWoAg6-`T3@a'&G0'+b!_C#V';';e\td"F#45SF[u1:mlf'"Q+aA.ki.NJ't>5`lMKmg,<a>1Z18=-..$b3JVlAS,5g-niSmVEqg%9aq?_]([J;LY4oE%[WuU3(^242K7oX]VZY2Oj\4jKo,?2oB>Mc'1A2fY6`uW\#9aV?bR75I#AXQaXA=mcW5FOqj)0Z@A$KF^ph18Ds;gkBh(uYHqQOX8e6;"D"q&\o.<qi$X14ahm.WE@?2FG@:J.JA<q((q)s5$H@CtK><_1Ja/?!44'=c:Z$oC':t&1Jj`:mgP-fB?HgKgK&,)_C@G**&F1rmYP6bHL6"KaumjI\8EJ&q(iHX6M;Lq[.R92.u/7JrrTKBS`cp,H3@%)3lc$k`U)P]F!;>qSeVj+38*Z$p\2gC/_FF@S*D6bG3c_2c-K?Z]c$_%rPSn+Y^.]_='B-Dk2Qi"Km-E%O75+-Z'1cZPm1,Eo]L8PU7fBfZdNeF&0(;$=/kne)TQj!!1@VSL`jt.%G0Z0`.pm;l`Hm8gNY_YR^Ee25b4t<JojFL9h<q=h3'afn,]*>9<?;54Y`75%Jl-YRS^@TS8U4DJXc&rE>&Jdfuc;RYE(Ss=A5K<71?gZ*FHp*kgr85ObE:b,oX'V(e7rrCHfOi1<>sS7'!P'RV(iFe$O1>J.>*Voi<jc'qg-,l!J;ehY_kWkNSU7Y3Yc]O!Xa+\).3Pad=I#/n5+?9qs&*\@fTRb_[=qW4PiJKm`6?X4dGiU(]-@qXV@"=ID[<LS=sA@K`[C2(+-q6U+Gs/fI=.IepHt!WBj3CF=7_I7EK-naK5DHNo&;BsJUjDW-.<UFXRXS!3)'kAI"fpso&eK/kJpBEp4p4!ZS]!ElOAoR;XhG5peJo2P_6V=8Wlt94jHmAVc?o``UtV[6(9:r#.R:8?>A%[q%<A#1s7jIXK(["$MO8q,\a[1il_qmC0tTGE4'-0PIQW]<oeQ'jJ+?cjjR-b2Sfc"A0bZ%(1uWUD&.?P-TRl$@U7![O2M:\4a?o0D6ZREN9`7t1.IiT[VAT-%9qq_G#VIR1!ME0?^TM:_NBa#1Y!^\E]*ifAa-K%cgs%gg]=C&8,)7'Sf.*_$J-'"2!W94o8B&42)1,($H2?Ff3f2W+1DOH*Um:]oBGDF-/[0>-T>H">AlYrWUKE/;_Pl.>>LEn-f&eI!,"_5?iI0JSiVo.nrojc3')2s'l3]L;cf7W=u!;61lnn$Yb_"np(QPNWPP5ldV=J-`<HB;0;2Jdb8NlA/KAsG7JP_Ui>c.2;;bRK"t;mDJ1=kVD'aN7ZW.H7iu')/-'3F/jib?*,pEb\7Y,(#$d9_>)C(i\'RqAu'@H3\OBijNG8O$.d26Ze]lWRVre#:&<Y1D^,Q948iL7&H/.nS>$!pbr7t+k236eIqpP&3tfmO@IAt>aaJGr`Mi*P)2-jLiTqc68"8r+aCO93s$3j19c`lhprI.?p_(9tl:eg[!7ShEGo:/ullNi'WN9R_h$*7CijR3i#4<Dq*$-1Qh;SCpXO]ie%IU8[?I=ObVs`82I$H^/3%>HQhB,<Oq'6%kJoc\&i@H/ZrYAGKPZQRjeW'6YP7PBPJ+be()3<`oLb93>06[CJLr];O-L0Q]U3aP.]8qn,ZYR1eIKO+?"&.er0q#r,+TagnD0e#K@+#A;+"(.Ce?!`P;.A-mrQ@80(d8S^Teb(GnTSQQh7q.A,p.knToLOZ2%4SId!RW6j]d?8_g^<.$;qG)-1XRiNL'4e*<7rP3!__q2<IZb2mdc5`bF&CFU7;tZ\CL<*p#"$Ym7a+6s19&Se)i"<Bc;o%1buSD4Y1K#hLU:,-Paahbfp?P=e(Ltmn^/$8/Xm02o^qM7aV]_Dj)m-0S(Gbq0]5M?YDIPY[KcOF:b#0%oTnKKFgA@&mE)*=l!1ilIN_I'RWuDKU,e$PAkomR9P<+D9nTd_2SFo"$S2h"8><RnYD(<j2'hADT^pU8U.(iW9b-dC(gP3P!O6Kc6^?54oo$mop>ttk`EI&<p%d%/B3<1rbrl8thig'QbI^5,NcWFc`Fjj.GkJ7`c\ah(ThRO,r15GX*8\*e\7eKE%-.+=efF8pI;u/t'),oS/95>k:Tij!.SlKAf"aKc7cZ],=&jI97$#8>.70K*-uJ9$?H8CnXQr_7gV+TcY6WB-\7VeA0!Ot1kV0N]:>Dn"8;t#f27<ULF=kD$Q(;L0U8h*rj$sYVBm.]B_P7R,cEsG8q.8]0S9O\D/;pQDi/8%AS=7#IV)Kkl0o\X4:6H\EBf4(kC.5N#*:\m,2eM.2-V*VHiXFs;<f(tI8g[9P_\.`f2m.J<LsO+e?K]^;["K7_#Jld*Y17[hF<r(QXtPmT,H3^G!K)7%g6XNWIVkJE(5Zpd3R(S8(cO@`i"h=Y?i)UWLTd`_XfA8ug-*/?F.bDsBfd&]DC>c\iN$S,H4:\mDi6Arp[Dg7?S:+bKA@pJ,4q[sRtIlqCTf>H%_HmLF[u_M5C3>.jf2Y+fmD6Frop\Cf>"ha^A5'loY!LqYl`jCTpHatXK9kA*$*g$O*,FNjb9gpf(<?ZPp<`!N/K@Hpu8GcUaj_YK-8OM1^JDI3QQ>k!G7lkD!<MF\>>8c&:IFd9B=[WQ4"Im-0qFY?X,+m[qYitShdbkGGZAUSe/8NDKM6-F)'9#?;,F/DNdP(:]&5jCdBo4*tu3$%+Tiq42*CNl6@7FU#p'GM&0<Dk.qY0EJMOGG?P$f,l5f^QE<_Q*s8(>`[ki=e)b[PZHEi#hCa'dB<-_6_JTI)7s]D":N8tc*-5J,?o\XmEE`1Y:LCqFn0-)j]G9ZM2LiR#ED`)i"\OH:?KCni*)QFaCOUHHd9YHcEoSaL;qlT$i7Gs?2aDNTRn9r#=l_R6?OcF=IVDSr[[-.$N>(WEKh%a*6e85!_3>78'-;(.?T)9HOS8A&"XqSA(-q@BqYCCirWgH,k["~>endstream
 endobj
-227 0 obj
+230 0 obj
 <<
 /DA (/Helv 0 Tf 0 g) /DR << /Encoding
 <<
@@ -2954,14 +2979,14 @@ endobj
   128 0 R 129 0 R 130 0 R 133 0 R 136 0 R 139 0 R 142 0 R 145 0 R 146 0 R 147 0 R 
   148 0 R 149 0 R 150 0 R 151 0 R 152 0 R 153 0 R 154 0 R 155 0 R 156 0 R 157 0 R 
   158 0 R 159 0 R 160 0 R 161 0 R 162 0 R 163 0 R 166 0 R 169 0 R 171 0 R 172 0 R 
-  173 0 R 174 0 R 175 0 R 176 0 R 177 0 R 178 0 R 179 0 R 182 0 R 185 0 R 186 0 R 
-  187 0 R 188 0 R 189 0 R 192 0 R 193 0 R 194 0 R 195 0 R 196 0 R 197 0 R 200 0 R 
-  203 0 R 206 0 R 207 0 R 208 0 R 209 0 R 210 0 R 211 0 R 212 0 R 213 0 R 214 0 R 
-  215 0 R 216 0 R 217 0 R 218 0 R ]
+  173 0 R 174 0 R 175 0 R 178 0 R 179 0 R 180 0 R 181 0 R 182 0 R 185 0 R 188 0 R 
+  189 0 R 190 0 R 191 0 R 192 0 R 195 0 R 196 0 R 197 0 R 198 0 R 199 0 R 200 0 R 
+  203 0 R 206 0 R 209 0 R 210 0 R 211 0 R 212 0 R 213 0 R 214 0 R 215 0 R 216 0 R 
+  217 0 R 218 0 R 219 0 R 220 0 R 221 0 R ]
 >>
 endobj
 xref
-0 228
+0 231
 0000000000 65535 f 
 0000000061 00000 n 
 0000000102 00000 n 
@@ -3139,67 +3164,70 @@ xref
 0000125210 00000 n 
 0000125633 00000 n 
 0000126028 00000 n 
-0000126441 00000 n 
-0000126863 00000 n 
-0000127282 00000 n 
-0000127698 00000 n 
-0000127798 00000 n 
-0000128170 00000 n 
-0000128512 00000 n 
-0000128612 00000 n 
-0000128986 00000 n 
-0000129350 00000 n 
-0000129766 00000 n 
-0000130191 00000 n 
-0000130605 00000 n 
-0000131039 00000 n 
-0000131139 00000 n 
-0000131512 00000 n 
-0000131876 00000 n 
-0000132292 00000 n 
-0000132725 00000 n 
-0000133145 00000 n 
-0000133549 00000 n 
-0000133965 00000 n 
-0000134065 00000 n 
-0000134438 00000 n 
-0000134796 00000 n 
-0000134896 00000 n 
-0000135268 00000 n 
-0000135624 00000 n 
-0000135724 00000 n 
-0000136095 00000 n 
-0000136483 00000 n 
-0000136870 00000 n 
-0000137272 00000 n 
-0000137657 00000 n 
-0000138043 00000 n 
-0000138437 00000 n 
-0000138829 00000 n 
-0000139254 00000 n 
-0000139688 00000 n 
-0000140121 00000 n 
-0000140575 00000 n 
-0000141039 00000 n 
-0000141510 00000 n 
-0000141718 00000 n 
-0000142364 00000 n 
-0000142454 00000 n 
-0000142806 00000 n 
-0000142884 00000 n 
-0000146711 00000 n 
-0000149873 00000 n 
-0000154520 00000 n 
+0000126128 00000 n 
+0000126478 00000 n 
+0000126837 00000 n 
+0000127250 00000 n 
+0000127672 00000 n 
+0000128091 00000 n 
+0000128507 00000 n 
+0000128607 00000 n 
+0000128979 00000 n 
+0000129321 00000 n 
+0000129421 00000 n 
+0000129795 00000 n 
+0000130159 00000 n 
+0000130575 00000 n 
+0000131000 00000 n 
+0000131414 00000 n 
+0000131848 00000 n 
+0000131948 00000 n 
+0000132321 00000 n 
+0000132685 00000 n 
+0000133101 00000 n 
+0000133534 00000 n 
+0000133954 00000 n 
+0000134358 00000 n 
+0000134774 00000 n 
+0000134874 00000 n 
+0000135247 00000 n 
+0000135605 00000 n 
+0000135705 00000 n 
+0000136077 00000 n 
+0000136433 00000 n 
+0000136533 00000 n 
+0000136904 00000 n 
+0000137292 00000 n 
+0000137679 00000 n 
+0000138081 00000 n 
+0000138466 00000 n 
+0000138852 00000 n 
+0000139246 00000 n 
+0000139638 00000 n 
+0000140063 00000 n 
+0000140497 00000 n 
+0000140930 00000 n 
+0000141384 00000 n 
+0000141848 00000 n 
+0000142319 00000 n 
+0000142527 00000 n 
+0000143181 00000 n 
+0000143271 00000 n 
+0000143623 00000 n 
+0000143701 00000 n 
+0000147528 00000 n 
+0000150690 00000 n 
+0000155403 00000 n 
 trailer
 <<
 /ID 
-[<898fc3bcd01d143ef16fa8188c8edcde><898fc3bcd01d143ef16fa8188c8edcde>]
+[<4f6541f725e55cdf83f24ecb1f056442><4f6541f725e55cdf83f24ecb1f056442>]
 % ReportLab generated PDF document -- digest (opensource)
 
-/Info 222 0 R
-/Root 221 0 R
-/Size 228
+/Info 225 0 R
+/Root 224 0 R
+/Size 231
 >>
 startxref
-155707
+156598
 %%EOF

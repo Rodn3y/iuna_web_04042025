@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     locale: "en",
     title: "Automated Weld Inspection System | IUNA Weld Inspector",
     description:
-      "Automated weld inspection with AI: the IUNA Weld Inspector is a turnkey camera-based weld inspection system with hardware and software, evaluating welds inline according to ISO 5817.",
+      "Automated weld inspection with AI: the IUNA Weld Inspector is a complete inline system with cameras, software and pre-trained AI models from one source, commissioned by IUNA or integration partners. ISO 5817.",
   }),
   keywords: [
     "automated weld inspection",

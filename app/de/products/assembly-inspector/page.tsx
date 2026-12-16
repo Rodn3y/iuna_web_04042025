@@ -6,8 +6,6 @@ import {
   Zap,
   Shield,
   Cpu,
-  DollarSign,
-  Target,
   Gauge,
   Camera,
   Eye,
@@ -22,6 +20,7 @@ import { Button } from "@/components/ui/button"
 import Link from "next/link"
 import { useState } from "react"
 import { UseCaseLinks } from "@/components/use-case-links"
+import { ProductFaq } from "@/components/product-faq"
 
 const integrationOptions = [
   {
@@ -61,7 +60,7 @@ export default function AssemblyInspectorPage() {
   return (
     <main className="flex min-h-screen flex-col">
       {/* Hero Section */}
-      <section className="relative h-[60vh] w-full">
+      <section className="relative min-h-[60vh] w-full">
         <div className="absolute inset-0 z-0">
           <Image
             src="/images/header-ai-scanner.jpeg"
@@ -71,34 +70,121 @@ export default function AssemblyInspectorPage() {
             priority
           />
         </div>
-        <div className="container relative z-10 flex h-full flex-col justify-center px-4 sm:px-6 lg:px-8">
+        <div className="container relative z-10 flex min-h-[60vh] flex-col justify-center px-4 pb-12 pt-32 sm:px-6 lg:px-8">
           <h1 className="max-w-4xl text-4xl font-bold tracking-tight text-white sm:text-5xl md:text-6xl">
-            IUNA Assembly Inspector
+            Automatisierte Montagekontrolle mit KI: der IUNA Assembly Inspector
           </h1>
           <div className="mt-4 h-1 w-32 bg-primary md:mt-6 md:w-48"></div>
           <p className="mt-6 max-w-2xl text-xl text-gray-200 sm:text-2xl">
-            Automatisierte visuelle Inspektion für Ihre Produktion
+            Komplettsystem für die Montage- und Anwesenheitskontrolle: Kameras, Beleuchtung, Software und KI-Modelle
+            aus einer Hand, in Betrieb genommen durch uns oder unsere Integrationspartner.
           </p>
+          <div className="mt-8">
+            <Link href="/de/contact#contact-form">
+              <Button size="lg" className="bg-primary text-white hover:bg-primary/90">
+                Vertrieb kontaktieren
+              </Button>
+            </Link>
+          </div>
         </div>
       </section>
 
-      {/* Overview Section */}
+      {/* System, not a toolkit */}
+      <section className="bg-gray-50 py-20">
+        <div className="container px-4 sm:px-6 lg:px-8">
+          <div className="mx-auto max-w-3xl text-center mb-12">
+            <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">Komplettsystem statt Baukasten</h2>
+            <p className="mt-4 text-lg text-gray-600">Viele KI-Angebote für die visuelle Prüfung sind Software-Frameworks oder Smart-Kameras: Sie bekommen die Werkzeuge, konfigurieren, labeln und trainieren aber selbst, und ob die Prüfung zuverlässig funktioniert, zeigt sich erst im eigenen Projekt. Von IUNA bekommen Sie eine Montagekontrolle, die in Ihrer Produktion läuft.</p>
+          </div>
+          <div className="mx-auto grid max-w-5xl gap-8 md:grid-cols-2">
+            <div className="rounded-2xl border border-gray-200 bg-white p-8">
+              <h3 className="text-xl font-bold text-gray-900">Software-Framework oder Smart-Kamera</h3>
+              <p className="mt-1 text-sm text-gray-500">Sie konfigurieren und trainieren selbst</p>
+              <ul className="mt-6 space-y-3">
+                  <li className="flex items-start gap-3">
+                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-gray-400"></span>
+                    <span className="text-gray-600">Kameras und Beleuchtung auswählen und das System selbst einrichten</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-gray-400"></span>
+                    <span className="text-gray-600">Bilddaten sammeln, labeln und die Modelle selbst trainieren</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-gray-400"></span>
+                    <span className="text-gray-600">Begrenzte Rechenleistung einer Smart-Kamera beschränkt die Größe der KI-Modelle</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-gray-400"></span>
+                    <span className="text-gray-600">Anbindung an SPS und Linie, Inbetriebnahme und Ergebnis bleiben bei Ihnen</span>
+                  </li>
+              </ul>
+            </div>
+            <div className="rounded-2xl border-2 border-primary bg-primary/5 p-8 shadow-lg">
+              <h3 className="text-xl font-bold text-gray-900">IUNA Assembly Inspector</h3>
+              <p className="mt-1 text-sm font-medium text-primary">Komplettsystem aus einer Hand</p>
+              <ul className="mt-6 space-y-3">
+                  <li className="flex items-start gap-3">
+                    <Check className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
+                    <span className="text-gray-800">Kameras, Beleuchtung, KI-Server und SPS: Hardware von uns ausgewählt und geliefert</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <Check className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
+                    <span className="text-gray-800">Wir labeln die Bilder und trainieren die KI-Modelle für Ihre Teile, Sie müssen nichts selbst trainieren</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <Check className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
+                    <span className="text-gray-800">IUNA AI Server mit NVIDIA-GPU führt weit größere neuronale Netze aus als eine Smart-Kamera</span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <Check className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
+                    <span className="text-gray-800">Inbetriebnahme durch uns oder unsere Integrationspartner, bis die Prüfung in Ihrer Linie läuft</span>
+                  </li>
+              </ul>
+            </div>
+          </div>
+          <p className="mx-auto mt-10 max-w-3xl text-center text-lg font-medium text-gray-900">Ob durch uns oder einen unserer Integrationspartner: Die Inbetriebnahme endet erst, wenn die automatisierte Prüfung in Ihrer Produktion läuft.</p>
+        </div>
+      </section>
+
+      {/* Advantages Section */}
       <section className="bg-white py-20">
         <div className="container px-4 sm:px-6 lg:px-8">
-          <h2 className="text-3xl font-bold tracking-tight text-gray-900">
-            Das intelligente Kamerasystem für Ihre Qualitätssicherung
-          </h2>
-          <div className="mt-6 prose prose-lg max-w-none text-gray-600">
-            <p>
-              Mit dem IUNA Assembly Inspector bieten wir Ihnen ein System, das flexibel in der Qualitätssicherung
-              eingesetzt werden kann. Jeder Assembly Inspector wird individuell für Ihren Fertigungsprozess
-              konfiguriert. Durch die optimale Abstimmung von Software und Hardware maximieren wir die Zuverlässigkeit
-              der Inspektion.
-            </p>
-            <p>
-              Für unseren Assembly Inspector kombinieren wir hochauflösende Industriekameras und maßgeschneiderte
-              KI-Modelle. So können wir Ihnen automatisierte Prüfungen mit maximaler Präzision anbieten.
-            </p>
+          <div className="mx-auto max-w-3xl text-center mb-12">
+            <h2 className="text-3xl font-bold tracking-tight text-gray-900">Vorteile des IUNA Assembly Inspector</h2>
+          </div>
+
+          <div className="mx-auto grid max-w-5xl gap-8 md:grid-cols-2">
+            <div className="bg-white p-6 rounded-lg shadow-md">
+              <div className="h-12 w-12 rounded-lg bg-gray-100 flex items-center justify-center mb-4">
+                <Shield className="h-6 w-6 text-primary" />
+              </div>
+              <h3 className="text-lg font-bold text-gray-900 mb-2">Jedes Teil geprüft statt Stichprobe</h3>
+              <p className="text-gray-600">Der Assembly Inspector prüft jedes Teil direkt in der Linie, immer nach denselben Kriterien und unabhängig von Schicht und Prüfer.</p>
+            </div>
+
+            <div className="bg-white p-6 rounded-lg shadow-md">
+              <div className="h-12 w-12 rounded-lg bg-gray-100 flex items-center justify-center mb-4">
+                <Eye className="h-6 w-6 text-primary" />
+              </div>
+              <h3 className="text-lg font-bold text-gray-900 mb-2">Viele Merkmale in einer Aufnahme</h3>
+              <p className="text-gray-600">Anwesenheit, Position, Maße, Schrift und Codes werden in einem Zyklus geprüft. Sie brauchen dafür kein eigenes System je Prüfaufgabe.</p>
+            </div>
+
+            <div className="bg-white p-6 rounded-lg shadow-md">
+              <div className="h-12 w-12 rounded-lg bg-gray-100 flex items-center justify-center mb-4">
+                <Gauge className="h-6 w-6 text-primary" />
+              </div>
+              <h3 className="text-lg font-bold text-gray-900 mb-2">Auf Ihre Taktzeit ausgelegt</h3>
+              <p className="text-gray-600">Sie nennen uns Ihre Taktzeit, und wir legen das System so aus, dass es sie einhält.</p>
+            </div>
+
+            <div className="bg-white p-6 rounded-lg shadow-md">
+              <div className="h-12 w-12 rounded-lg bg-gray-100 flex items-center justify-center mb-4">
+                <Zap className="h-6 w-6 text-primary" />
+              </div>
+              <h3 className="text-lg font-bold text-gray-900 mb-2">Passt in Ihre bestehende Linie</h3>
+              <p className="text-gray-600">Die SPS liefern wir mit. Das System spricht PROFINET und EtherNet/IP und arbeitet mit Kamera am Roboter oder als statischer Mehrkamera-Aufbau.</p>
+            </div>
           </div>
         </div>
       </section>
@@ -319,8 +405,8 @@ export default function AssemblyInspectorPage() {
               Modulares Design für maximale Flexibilität
             </h2>
             <p className="mt-4 text-lg text-gray-600 max-w-2xl mx-auto">
-              Unser komplettes schlüsselfertiges System enthält alle Hardware- und Softwarekomponenten für zuverlässige
-              visuelle Inspektion
+              Das Komplettsystem enthält alle Hardware- und Softwarekomponenten für eine zuverlässige visuelle
+              Inspektion, alles aus einer Hand
             </p>
           </div>
 
@@ -356,7 +442,7 @@ export default function AssemblyInspectorPage() {
               </div>
               <h3 className="text-2xl font-bold text-gray-900 mb-4">Intuitive Benutzeroberfläche</h3>
               <p className="text-gray-600 mb-6">
-                Die Benutzeroberfläche wird direkt auf dem IUNA Assembly Server gehostet und kann über jeden Webbrowser
+                Die Benutzeroberfläche wird direkt auf dem IUNA AI Server gehostet und kann über jeden Webbrowser
                 von jedem PC mit Netzwerkverbindung zum Server aufgerufen werden. Keine zusätzliche Softwareinstallation
                 erforderlich.
               </p>
@@ -434,13 +520,13 @@ export default function AssemblyInspectorPage() {
               </div>
             </div>
 
-            {/* IUNA Assembly Server */}
+            {/* IUNA AI Server */}
             <div className="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-100 hover:shadow-xl transition-shadow">
               <div className="flex items-center gap-6 p-6">
                 <div className="relative w-28 h-28 flex-shrink-0">
                   <Image
                     src="/images/ai-station.png"
-                    alt="IUNA Assembly Server für visuelle Inspektion"
+                    alt="IUNA AI Server für visuelle Inspektion"
                     fill
                     className="object-contain"
                   />
@@ -450,7 +536,7 @@ export default function AssemblyInspectorPage() {
                     <Server className="h-4 w-4" />
                     <span className="text-sm">Verarbeitungseinheit</span>
                   </div>
-                  <h3 className="text-lg font-bold text-gray-900 mb-2">IUNA Assembly Server</h3>
+                  <h3 className="text-lg font-bold text-gray-900 mb-2">IUNA AI Server</h3>
                   <ul className="space-y-1 text-sm text-gray-600">
                     <li className="flex items-center gap-2">
                       <Check className="h-4 w-4 text-green-500 flex-shrink-0" />
@@ -531,7 +617,7 @@ export default function AssemblyInspectorPage() {
       </section>
 
       {/* Flexible System Integration Options Section */}
-      <section className="bg-gradient-to-b from-white to-gray-50 py-24">
+      <section className="bg-gray-50 py-24">
         <div className="container px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-4xl text-center mb-12">
             <h2 className="text-3xl font-bold tracking-tight text-gray-900">Flexible Systemintegrationsoptionen</h2>
@@ -637,104 +723,15 @@ export default function AssemblyInspectorPage() {
                   <Check className="h-5 w-5 text-primary mr-2" />
                   <span className="text-gray-600">Yaskawa</span>
                 </li>
+                <li className="flex items-center">
+                  <Check className="h-5 w-5 text-primary mr-2" />
+                  <span className="text-gray-600">Universal Robots (UR)</span>
+                </li>
+                <li className="flex items-center">
+                  <Check className="h-5 w-5 text-primary mr-2" />
+                  <span className="text-gray-600">Dobot</span>
+                </li>
               </ul>
-            </div>
-          </div>
-
-          {/* Turnkey Solution */}
-          <div className="mt-12 max-w-4xl mx-auto bg-primary/10 p-8 rounded-lg">
-            <h3 className="text-xl font-bold text-gray-900 mb-4 text-center">Komplette Schlüsselfertige Lösung</h3>
-            <p className="text-gray-600 text-center mb-6">
-              Wir liefern das komplette Hardware-Paket inklusive Industriekamera-Technologie und Zubehör wie Objektive
-              und Stative, Lichtquellen, SPS und bei Bedarf das Gehäuse (Prüfzelle). Wir übernehmen auch die
-              Inbetriebnahme vor Ort, sodass Sie das komplette einsatzbereite System ohne Vorkenntnisse in Ihre
-              Produktion integrieren können.
-            </p>
-            <div className="flex flex-wrap justify-center gap-4">
-              <span className="bg-white px-4 py-2 rounded-full text-sm text-gray-700 shadow-sm">Industriekameras</span>
-              <span className="bg-white px-4 py-2 rounded-full text-sm text-gray-700 shadow-sm">
-                Objektive & Stative
-              </span>
-              <span className="bg-white px-4 py-2 rounded-full text-sm text-gray-700 shadow-sm">Lichtquellen</span>
-              <span className="bg-white px-4 py-2 rounded-full text-sm text-gray-700 shadow-sm">SPS-Integration</span>
-              <span className="bg-white px-4 py-2 rounded-full text-sm text-gray-700 shadow-sm">Prüfzelle</span>
-              <span className="bg-white px-4 py-2 rounded-full text-sm text-gray-700 shadow-sm">
-                Inbetriebnahme vor Ort
-              </span>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Advantages Section */}
-      <section className="bg-gray-50 py-20">
-        <div className="container px-4 sm:px-6 lg:px-8">
-          <div className="mx-auto max-w-3xl text-center mb-16">
-            <h2 className="text-3xl font-bold tracking-tight text-gray-900">Vorteile des IUNA Assembly Inspector</h2>
-            <p className="mt-4 text-lg text-gray-600">
-              Der IUNA Assembly Inspector bietet zahlreiche Vorteile für Ihre Produktion
-            </p>
-          </div>
-
-          <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
-            <div className="bg-white p-6 rounded-lg shadow-md">
-              <div className="h-12 w-12 rounded-lg bg-gray-100 flex items-center justify-center mb-4">
-                <Target className="h-6 w-6 text-primary" />
-              </div>
-              <h3 className="text-lg font-bold text-gray-900 mb-2">Maximale Präzision</h3>
-              <p className="text-gray-600">
-                Unsere KI-Modelle sind für höchste Präzision trainiert und liefern zuverlässige Inspektionsergebnisse.
-              </p>
-            </div>
-
-            <div className="bg-white p-6 rounded-lg shadow-md">
-              <div className="h-12 w-12 rounded-lg bg-gray-100 flex items-center justify-center mb-4">
-                <Zap className="h-6 w-6 text-primary" />
-              </div>
-              <h3 className="text-lg font-bold text-gray-900 mb-2">Schnelle Integration</h3>
-              <p className="text-gray-600">
-                Unsere Systeme können nahtlos in bestehende Produktionslinien integriert werden.
-              </p>
-            </div>
-
-            <div className="bg-white p-6 rounded-lg shadow-md">
-              <div className="h-12 w-12 rounded-lg bg-gray-100 flex items-center justify-center mb-4">
-                <Shield className="h-6 w-6 text-primary" />
-              </div>
-              <h3 className="text-lg font-bold text-gray-900 mb-2">Zuverlässige Ergebnisse</h3>
-              <p className="text-gray-600">Konsistente Qualitätskontrolle durch objektive KI-basierte Inspektion.</p>
-            </div>
-
-            <div className="bg-white p-6 rounded-lg shadow-md">
-              <div className="h-12 w-12 rounded-lg bg-gray-100 flex items-center justify-center mb-4">
-                <DollarSign className="h-6 w-6 text-primary" />
-              </div>
-              <h3 className="text-lg font-bold text-gray-900 mb-2">Kosteneffizienz</h3>
-              <p className="text-gray-600">
-                Mit dem Assembly Inspector sparen Sie Arbeitszeit und Geld. Gleichzeitig sind die Kosten kalkulierbar
-                und transparent.
-              </p>
-            </div>
-
-            <div className="bg-white p-6 rounded-lg shadow-md">
-              <div className="h-12 w-12 rounded-lg bg-gray-100 flex items-center justify-center mb-4">
-                <Gauge className="h-6 w-6 text-primary" />
-              </div>
-              <h3 className="text-lg font-bold text-gray-900 mb-2">Schnelle Taktzeiten</h3>
-              <p className="text-gray-600">
-                Durch Multi-GPU-Verarbeitung kann der Assembly Inspector große Datenmengen sehr schnell verarbeiten und
-                kurze Taktzeiten einhalten.
-              </p>
-            </div>
-
-            <div className="bg-white p-6 rounded-lg shadow-md">
-              <div className="h-12 w-12 rounded-lg bg-gray-100 flex items-center justify-center mb-4">
-                <Cpu className="h-6 w-6 text-primary" />
-              </div>
-              <h3 className="text-lg font-bold text-gray-900 mb-2">Individuelle KI-Modelle</h3>
-              <p className="text-gray-600">
-                Unsere KI-Modelle werden individuell für Ihre spezifischen Anforderungen trainiert und optimiert.
-              </p>
             </div>
           </div>
         </div>
@@ -768,7 +765,7 @@ export default function AssemblyInspectorPage() {
               </div>
               <h3 className="text-lg font-bold text-gray-900 mb-2">Systeminstallation</h3>
               <p className="text-gray-600">
-                Wir installieren die komplette Hardware inkl. Industriekamera, IUNA Assembly Server, SPS, Lichttechnik
+                Wir installieren die komplette Hardware inkl. Industriekamera, IUNA AI Server, SPS, Lichttechnik
                 und bei Bedarf Prüfzelle vor Ort.
               </p>
             </div>
@@ -796,6 +793,8 @@ export default function AssemblyInspectorPage() {
           </div>
         </div>
       </section>
+
+      <ProductFaq locale="de" product="assembly-inspector" />
 
       <UseCaseLinks locale="de" product="assembly-inspector" />
 

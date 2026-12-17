@@ -210,21 +210,46 @@ export default function WeldSeamScannerPage() {
             <div className="grid md:grid-cols-2 gap-8 mb-12">
               {/* vs Laser */}
               <div className="bg-white rounded-xl shadow-lg border border-gray-100 overflow-hidden">
-                <div className="bg-gray-900 text-white px-6 py-4 flex items-center gap-2">
-                  <div className="flex gap-1.5">
-                    <div className="w-3 h-3 rounded-full bg-red-500"></div>
-                    <div className="w-3 h-3 rounded-full bg-yellow-500"></div>
-                    <div className="w-3 h-3 rounded-full bg-green-500"></div>
-                  </div>
-                  <span className="text-gray-400 text-sm ml-2">IUNA Control Center</span>
+                <div className="bg-gray-900 text-white px-6 py-4">
+                  <h3 className="text-xl font-bold flex items-center gap-2">
+                    <CheckCircle className="h-5 w-5 text-green-400" />
+                    vs. laserbasierte Systeme
+                  </h3>
                 </div>
-                <div className="relative aspect-[16/10]">
-                  <Image
-                    src="/images/iuna-ai-weld-inspector-user-interface-3d-viewer.png"
-                    alt="IUNA AI Weld Inspector Benutzeroberfläche mit 3D-Viewer für Schweißnahtprüfungsergebnisse"
-                    fill
-                    className="object-cover"
-                  />
+                <div className="p-6 space-y-4">
+                  <div className="flex items-start gap-3">
+                    <div className="mt-1 h-5 w-5 rounded-full bg-green-100 flex items-center justify-center flex-shrink-0">
+                      <CheckCircle className="h-3 w-3 text-green-600" />
+                    </div>
+                    <div>
+                      <p className="font-medium text-gray-900">Deutlich kostengünstiger</p>
+                      <p className="text-sm text-gray-600">
+                        Keine teuren 3D-Laserprofilsensoren erforderlich - hochauflösende Industriekameras genügen
+                      </p>
+                    </div>
+                  </div>
+                  <div className="flex items-start gap-3">
+                    <div className="mt-1 h-5 w-5 rounded-full bg-green-100 flex items-center justify-center flex-shrink-0">
+                      <CheckCircle className="h-3 w-3 text-green-600" />
+                    </div>
+                    <div>
+                      <p className="font-medium text-gray-900">Deutlich schnellere Prüfung</p>
+                      <p className="text-sm text-gray-600">
+                        Extrem kurze Prüfzeiten, die Ihre Produktion nicht ausbremsen
+                      </p>
+                    </div>
+                  </div>
+                  <div className="flex items-start gap-3">
+                    <div className="mt-1 h-5 w-5 rounded-full bg-green-100 flex items-center justify-center flex-shrink-0">
+                      <CheckCircle className="h-3 w-3 text-green-600" />
+                    </div>
+                    <div>
+                      <p className="font-medium text-gray-900">Bessere Erkennung bei flachen Nähten</p>
+                      <p className="text-sm text-gray-600">
+                        Erkennt feine Details dort, wo Lasersysteme an ihre Grenzen stoßen
+                      </p>
+                    </div>
+                  </div>
                 </div>
               </div>
 

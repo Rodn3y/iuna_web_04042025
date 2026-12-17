@@ -180,6 +180,13 @@ export default function WeldSeamScannerPage() {
         </div>
       </section>
 
+      {/* Interactive weld examples */}
+      <div className="bg-white py-16 lg:py-20">
+        <div className="container px-4 sm:px-6 lg:px-8">
+          <WeldExamples />
+        </div>
+      </div>
+
       {/* Advantages of automated visual weld seam inspection */}
       <section className="bg-gray-50 py-24">
         <div className="container px-4 sm:px-6 lg:px-8">
@@ -407,12 +414,6 @@ export default function WeldSeamScannerPage() {
           </div>
         </div>
       </section>
-
-      <div className="bg-white py-16 lg:py-20">
-        <div className="container px-4 sm:px-6 lg:px-8">
-          <WeldExamples />
-        </div>
-      </div>
 
       {/* Overview Section - ISO standards with expandable descriptions */}
       <section className="bg-gray-50 py-20">

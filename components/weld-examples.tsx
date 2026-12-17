@@ -258,7 +258,6 @@ export function WeldExamples({ locale = "en" }: { locale?: Locale }) {
     <div id="weld-examples" lang={locale}>
       <section className="iw-part" aria-label={t.sectionLabel}>
         <div className="iw-intro">
-          <div className="iw-kicker">IUNA Weld Inspector</div>
           <h2>{t.heading}</h2>
           <p>{t.intro}</p>
         </div>

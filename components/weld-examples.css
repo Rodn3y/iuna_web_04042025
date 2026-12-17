@@ -20,12 +20,6 @@
 }
 #weld-examples :is(h2,h3,h4,p) { margin: 0; color: inherit; font-family: inherit }
 #weld-examples .iw-intro { grid-column: 1/-1; margin: 0 0 clamp(20px,3cqw,38px); text-align: center }
-#weld-examples .iw-kicker {
-  display: flex; align-items: center; justify-content: center; gap: 10px;
-  margin-bottom: 12px; text-transform: uppercase; letter-spacing: 1.55px;
-  font-size: 11px; font-weight: 700; line-height: 1.45;
-}
-#weld-examples .iw-kicker::before { content: ""; height: 3px; width: 28px; background: var(--iw-red) }
 #weld-examples h2 { font-size: clamp(24px,4.35cqw,40px); line-height: 1.15; letter-spacing: -.035em; font-weight: 730 }
 #weld-examples .iw-intro p { margin: 12px auto 0; color: var(--iw-muted); max-width: 74ch; font-size: clamp(14px,1.9cqw,17px); line-height: 1.55; text-wrap: pretty }
 #weld-examples .iw-choice { position: absolute; width: 1px; height: 1px; opacity: 0; clip-path: inset(50%); margin: 0; padding: 0; overflow: hidden }
@@ -113,7 +107,6 @@
 }
 @container(max-width: 579px) {
   #weld-examples .iw-intro { text-align: left; margin-bottom: 16px }
-  #weld-examples .iw-kicker { justify-content: flex-start; margin-bottom: 9px }
   #weld-examples .iw-intro p { margin-top: 8px; line-height: 1.4 }
   #weld-examples .iw-types { gap: 6px }
   #weld-examples .iw-types label { padding: 3px; border-radius: 7px; font-size: 11.5px }

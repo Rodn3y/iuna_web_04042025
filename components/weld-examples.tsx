@@ -44,7 +44,7 @@ const en = {
       description: "The joint is exposed between two weld segments.",
     },
     crack: {
-      name: "Suspected crack", title: "Suspected crack in the weld", feature: "Crack-like line",
+      name: "Crack", title: "Crack in the weld", feature: "Crack",
       description: "The close-up shows a thin dark line near the lower end of the weld.",
     },
     "burn-through": {
@@ -119,7 +119,7 @@ const de: typeof en = {
       description: "Zwischen zwei Nahtabschnitten liegt der Fügespalt offen.",
     },
     crack: {
-      name: "Rissverdacht", title: "Verdacht auf Riss in der Naht", feature: "Rissähnliche Linie",
+      name: "Riss", title: "Riss in der Naht", feature: "Riss",
       description: "Die Nahaufnahme zeigt eine dünne dunkle Linie nahe dem unteren Nahtende.",
     },
     "burn-through": {

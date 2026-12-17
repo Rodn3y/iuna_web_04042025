@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server"
 import { SITE_URL } from "@/lib/site"
 import { useCaseBases, useCasePath } from "@/lib/use-cases/routes"
+import { QUOTE_PATHS } from "@/lib/quote-form"
 
 export const dynamic = "force-static"
 
@@ -58,6 +59,17 @@ function buildEntries(): Entry[] {
     entries.push({ loc: enUrl, alternates })
     entries.push({ loc: deUrl, alternates })
   }
+
+  // The quote request page has a translated slug as well.
+  const quoteEn = `${BASE_URL}${QUOTE_PATHS.en}`
+  const quoteDe = `${BASE_URL}${QUOTE_PATHS.de}`
+  const quoteAlternates = [
+    { hreflang: "en", href: quoteEn },
+    { hreflang: "de", href: quoteDe },
+    { hreflang: "x-default", href: quoteEn },
+  ]
+  entries.push({ loc: quoteEn, alternates: quoteAlternates })
+  entries.push({ loc: quoteDe, alternates: quoteAlternates })
 
   return entries
 }

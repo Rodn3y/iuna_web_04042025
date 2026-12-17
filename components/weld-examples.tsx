@@ -16,10 +16,10 @@ type ExampleText = { name: string; title: string; description: string; feature?:
 type Sample = Example & ExampleText
 
 const examples: Example[] = [
-  { id: "spatter", method: "detection", frame: [572, 504, 1196, 638] },
-  { id: "porosity", method: "detection", frame: [755, 218, 516, 1220], detail: [756, 386, 513, 422] },
-  { id: "interruption", method: "tolerance", frame: [557, 554, 1041, 506] },
-  { id: "crack", method: "detection", frame: [831, 219, 523, 1220], detail: [970, 1058, 212, 175] },
+  { id: "spatter", method: "detection", frame: [572, 504, 1196, 638], fail: true },
+  { id: "porosity", method: "detection", frame: [755, 218, 516, 1220], detail: [756, 386, 513, 422], fail: true },
+  { id: "interruption", method: "tolerance", frame: [557, 554, 1041, 506], fail: true },
+  { id: "crack", method: "detection", frame: [831, 219, 523, 1220], detail: [970, 1058, 212, 175], fail: true },
   { id: "burn-through", method: "detection", frame: [0, 0, 1017, 565], crop: [74, 20, 844, 490], fail: true },
   { id: "missing-weld", method: "tolerance", fail: true },
   { id: "short-weld", method: "dimensions", frame: [0, 0, 1501, 484], crop: [75, 0, 1330, 484], fail: true },
@@ -45,7 +45,7 @@ const en = {
     },
     crack: {
       name: "Crack", title: "Crack in the weld", feature: "Crack",
-      description: "The close-up shows a thin dark line near the lower end of the weld.",
+      description: "The close-up shows a crack in the weld surface near the lower end of the seam. Cracks are not permitted.",
     },
     "burn-through": {
       name: "Burn-through", title: "Burn-through at the weld edge", feature: "Burn-through",
@@ -81,7 +81,7 @@ const en = {
   },
   sectionLabel: "IUNA Weld Inspector inspection examples",
   heading: "Intelligent Weld Seam Analysis",
-  intro: "Choose a weld defect example and compare the camera image with the AI annotation. See how IUNA detects defects, measures welds and checks tolerances.",
+  intro: "Choose a weld defect example and compare the camera image with the AI annotation. See how our automated weld inspection system detects defects, measures welds and checks tolerances.",
   exampleGroup: "Inspection example",
   viewGroup: "Image view",
   camera: "Camera image",
@@ -120,7 +120,7 @@ const de: typeof en = {
     },
     crack: {
       name: "Riss", title: "Riss in der Naht", feature: "Riss",
-      description: "Die Nahaufnahme zeigt eine dünne dunkle Linie nahe dem unteren Nahtende.",
+      description: "Die Nahaufnahme zeigt einen Riss in der Nahtoberfläche nahe dem unteren Nahtende. Risse sind nicht zulässig.",
     },
     "burn-through": {
       name: "Durchbrand", title: "Durchbrand an der Nahtkante", feature: "Durchbrand",
@@ -155,7 +155,7 @@ const de: typeof en = {
   },
   sectionLabel: "Prüfbeispiele des IUNA Weld Inspector",
   heading: "Intelligente Schweißnahtanalyse",
-  intro: "Wählen Sie ein Fehlerbeispiel und vergleichen Sie das Kamerabild mit der KI-Annotation. So erkennt IUNA Fehler, vermisst Schweißnähte und prüft Toleranzen.",
+  intro: "Wählen Sie ein Fehlerbeispiel und vergleichen Sie das Kamerabild mit der KI-Annotation. So erkennt unsere automatisierte Schweißnahtkontrolle Fehler, vermisst Schweißnähte und prüft Toleranzen.",
   exampleGroup: "Prüfbeispiel",
   viewGroup: "Bildansicht",
   camera: "Kamerabild",

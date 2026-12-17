@@ -14,6 +14,20 @@
   padding: 4px 10px; border-radius: 999px; background: #111827; color: #fff;
   font-size: 12px; font-weight: 600; animation: sh-done 3s linear infinite;
 }
+.sh-cam { position: absolute; right: 0; top: -30px; width: 112px; height: 160px; pointer-events: none }
+.sh-cone { opacity: 0; animation: sh-flash 3s linear infinite }
+.sh-led { fill: #d1d5db; animation: sh-led 3s linear infinite }
+@keyframes sh-flash {
+  0% { opacity: 0 }
+  1.5%, 16.667% { opacity: 1 }
+  21%, 100% { opacity: 0 }
+}
+@keyframes sh-led {
+  0% { fill: #d1d5db }
+  1.5%, 16.667% { fill: #CC0000 }
+  21%, 100% { fill: #d1d5db }
+}
+@media (max-width: 767px) { .sh-cam { top: -14px; width: 84px; height: 120px } }
 @keyframes sh-fill {
   0% { transform: scaleX(0); opacity: 1 }
   16.667% { transform: scaleX(1); opacity: 1 }
@@ -26,5 +40,5 @@
   96%, 100% { opacity: 0 }
 }
 @media (prefers-reduced-motion: reduce) {
-  .sh-fill, .sh-done { animation: none }
+  .sh-fill, .sh-done, .sh-cone, .sh-led { animation: none }
 }

@@ -60,7 +60,6 @@
   padding: clamp(22px,2.7cqw,36px); gap: 20px; min-width: 0;
 }
 #weld-examples .iw-status { height: 25px; display: flex; align-items: center; text-transform: uppercase; font-size: 11px; font-weight: 700; letter-spacing: 1.2px; color: var(--iw-muted) }
-#weld-examples .iw-flag { color: var(--iw-bright); background: var(--iw-red); padding: 5px 9px; border-radius: 5px; line-height: 1.2 }
 #weld-examples h3 { margin: 11px 0; font-size: clamp(22px,2.38cqw,30px); line-height: 1.14; letter-spacing: -.03em; font-weight: 700; text-wrap: balance }
 #weld-examples .iw-finding p { color: var(--iw-muted); font-size: clamp(15px,1.46cqw,17px); line-height: 1.5 }
 #weld-examples .iw-method { border-top: 1px solid var(--iw-border); padding-top: clamp(16px,2cqw,26px) }
@@ -123,7 +122,6 @@
   #weld-examples .iw-method p { font-size: 13px }
   #weld-examples .iw-method h4 { margin-bottom: 6px; font-size: 14px }
   #weld-examples .iw-status { display: none }
-  #weld-examples .iw-status:has(.iw-flag) { display: flex; float: right; margin: 0 0 2px 6px }
   #weld-examples h3 { font-size: 19px; margin: 0 0 6px }
   #weld-examples .iw-joint span { padding: 5px 6px }
   #weld-examples .iw-length span { padding: 0 .45em }

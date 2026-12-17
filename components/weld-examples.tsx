@@ -8,7 +8,6 @@ type Example = {
   frame?: Region
   crop?: Region
   detail?: Region
-  fail?: boolean
   method: MethodId
 }
 type MethodId = "detection" | "tolerance" | "dimensions"
@@ -16,16 +15,16 @@ type ExampleText = { name: string; title: string; description: string; feature?:
 type Sample = Example & ExampleText
 
 const examples: Example[] = [
-  { id: "spatter", method: "detection", frame: [572, 504, 1196, 638], fail: true },
-  { id: "porosity", method: "detection", frame: [755, 218, 516, 1220], detail: [756, 386, 513, 422], fail: true },
-  { id: "interruption", method: "tolerance", frame: [557, 554, 1041, 506], fail: true },
-  { id: "crack", method: "detection", frame: [831, 219, 523, 1220], detail: [970, 1058, 212, 175], fail: true },
-  { id: "burn-through", method: "detection", frame: [0, 0, 1017, 565], crop: [74, 20, 844, 490], fail: true },
-  { id: "missing-weld", method: "tolerance", fail: true },
-  { id: "short-weld", method: "dimensions", frame: [0, 0, 1501, 484], crop: [75, 0, 1330, 484], fail: true },
+  { id: "spatter", method: "detection", frame: [572, 504, 1196, 638] },
+  { id: "porosity", method: "detection", frame: [755, 218, 516, 1220], detail: [756, 386, 513, 422] },
+  { id: "interruption", method: "tolerance", frame: [557, 554, 1041, 506] },
+  { id: "crack", method: "detection", frame: [831, 219, 523, 1220], detail: [970, 1058, 212, 175] },
+  { id: "burn-through", method: "detection", frame: [0, 0, 1017, 565], crop: [74, 20, 844, 490] },
+  { id: "missing-weld", method: "tolerance" },
+  { id: "short-weld", method: "dimensions", frame: [0, 0, 1501, 484], crop: [75, 0, 1330, 484] },
   {
     id: "asymmetry", method: "tolerance", frame: [0, 0, 490, 1839], crop: [31, 238, 440, 1190],
-    detail: [74, 317, 374, 342], fail: true,
+    detail: [74, 317, 374, 342],
   },
 ]
 
@@ -82,14 +81,13 @@ const en = {
   sectionLabel: "IUNA Weld Inspector inspection examples",
   heading: "Intelligent Weld Seam Analysis",
   intro: "Choose a weld defect example and compare the camera image with the AI annotation. See how our automated weld inspection system detects defects, measures welds and checks tolerances.",
-  exampleGroup: "Inspection example",
+  exampleGroup: "Defect example",
   viewGroup: "Image view",
   camera: "Camera image",
   annotation: "AI annotation",
   detail: " detail",
   overview: " overview",
-  fail: "× Fail",
-  example: "Inspection example",
+  example: "Defect example",
   weldOutline: "Weld outline",
   weldCenterline: "Weld centerline",
   weldPresent: "Weld present",
@@ -156,14 +154,13 @@ const de: typeof en = {
   sectionLabel: "Prüfbeispiele des IUNA Weld Inspector",
   heading: "Intelligente Schweißnahtanalyse",
   intro: "Wählen Sie ein Fehlerbeispiel und vergleichen Sie das Kamerabild mit der KI-Annotation. So erkennt unsere automatisierte Schweißnahtkontrolle Fehler, vermisst Schweißnähte und prüft Toleranzen.",
-  exampleGroup: "Prüfbeispiel",
+  exampleGroup: "Fehlerbeispiel",
   viewGroup: "Bildansicht",
   camera: "Kamerabild",
   annotation: "KI-Annotation",
   detail: " Detail",
   overview: " Übersicht",
-  fail: "× n. i. O.",
-  example: "Prüfbeispiel",
+  example: "Fehlerbeispiel",
   weldOutline: "Nahtkontur",
   weldCenterline: "Nahtmitte",
   weldPresent: "Naht vorhanden",
@@ -237,7 +234,7 @@ function Finding({ sample, t }: { sample: Sample; t: Text }) {
     <div className="iw-finding">
       <div className="iw-fact">
         <div className="iw-status">
-          {sample.fail ? <span className="iw-flag">{t.fail}</span> : <span>{t.example}</span>}
+          <span>{t.example}</span>
         </div>
         <h3>{sample.title}</h3>
         <p>{sample.description}</p>

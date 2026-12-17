@@ -7,6 +7,7 @@ import { BudgetQuoteHeroButtons } from "@/components/budget-quote"
 import { CapabilityRequest } from "@/components/capability-request"
 import { WeldScope } from "@/components/weld-scope"
 import { WeldExamples } from "@/components/weld-examples"
+import { SpeedHighlight } from "@/components/speed-highlight"
 import {
   Check,
   ChevronLeft,
@@ -201,32 +202,7 @@ export default function WeldSeamScannerPage() {
             </div>
 
             {/* Speed Highlight */}
-            <div className="bg-primary rounded-2xl p-8 md:p-12 text-white mb-12">
-              <div className="grid md:grid-cols-2 gap-8 items-center">
-                <div>
-                  <div className="inline-flex items-center gap-2 bg-white/20 rounded-full px-4 py-2 text-sm font-medium mb-4">
-                    <Zap className="h-4 w-4" />
-                    Lightning Fast
-                  </div>
-                  <h3 className="text-2xl md:text-3xl font-bold mb-4">Image Capture in Less Than 0.5 Seconds</h3>
-                  <p className="text-white/90 text-lg">
-                    The AI Weld Inspector flies over the seam (or the part moves past the camera), and the result is
-                    available immediately. We don't slow down your production line - we keep pace with it.
-                  </p>
-                </div>
-                <div className="flex justify-center">
-                  <div className="relative">
-                    <div className="text-8xl md:text-9xl font-bold text-white/20">&lt;0.5s</div>
-                    <div className="absolute inset-0 flex items-center justify-center">
-                      <div className="text-center">
-                        <div className="text-5xl md:text-6xl font-bold">100%</div>
-                        <div className="text-lg font-medium">Inline Inspection</div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
+            <SpeedHighlight />
 
             {/* Comparison Cards */}
             <div className="grid md:grid-cols-2 gap-8 mb-12">

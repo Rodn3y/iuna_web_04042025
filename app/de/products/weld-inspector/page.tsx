@@ -6,6 +6,8 @@ import { Button } from "@/components/ui/button"
 import { BudgetQuoteHeroButtons } from "@/components/budget-quote"
 import { CapabilityRequest } from "@/components/capability-request"
 import { WeldScope } from "@/components/weld-scope"
+import { WeldExamples } from "@/components/weld-examples"
+import { SpeedHighlight } from "@/components/speed-highlight"
 import {
   Check,
   ChevronLeft,
@@ -23,7 +25,6 @@ import {
   Settings,
   Cpu,
   Lightbulb,
-  Ruler,
   Focus,
   Flame,
   ListChecks,
@@ -181,6 +182,13 @@ export default function WeldSeamScannerPage() {
         </div>
       </section>
 
+      {/* Interactive weld examples */}
+      <div className="bg-white py-16 lg:py-20">
+        <div className="container px-4 sm:px-6 lg:px-8">
+          <WeldExamples locale="de" />
+        </div>
+      </div>
+
       {/* Advantages Section */}
       <section className="bg-gray-50 py-24">
         <div className="container px-4 sm:px-6 lg:px-8">
@@ -196,32 +204,7 @@ export default function WeldSeamScannerPage() {
             </div>
 
             {/* Speed Highlight */}
-            <div className="bg-primary rounded-2xl p-8 md:p-12 text-white mb-12">
-              <div className="grid md:grid-cols-2 gap-8 items-center">
-                <div>
-                  <div className="inline-flex items-center gap-2 bg-white/20 rounded-full px-4 py-2 text-sm font-medium mb-4">
-                    <Zap className="h-4 w-4" />
-                    Blitzschnell
-                  </div>
-                  <h3 className="text-2xl md:text-3xl font-bold mb-4">Bildaufnahme in weniger als 0,5 Sekunden</h3>
-                  <p className="text-white/90 text-lg">
-                    Der AI Weld Inspector fliegt über die Naht (oder das Bauteil bewegt sich an der Kamera vorbei), und
-                    das Ergebnis liegt sofort vor. Wir bremsen Ihre Produktionslinie nicht - wir halten mit ihr Schritt.
-                  </p>
-                </div>
-                <div className="flex justify-center">
-                  <div className="relative">
-                    <div className="text-8xl md:text-9xl font-bold text-white/20">&lt;0,5s</div>
-                    <div className="absolute inset-0 flex items-center justify-center">
-                      <div className="text-center">
-                        <div className="text-5xl md:text-6xl font-bold">100%</div>
-                        <div className="text-lg font-medium">Inline-Prüfung</div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
+            <SpeedHighlight locale="de" />
 
             {/* Comparison Cards */}
             <div className="grid md:grid-cols-2 gap-8 mb-12">
@@ -381,128 +364,6 @@ export default function WeldSeamScannerPage() {
                 <p className="text-sm text-gray-600">
                   Eliminiert menschliche Fehler durch objektive, wiederholbare Prüfungen
                 </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section className="bg-white py-20">
-        <div className="container px-4 sm:px-6 lg:px-8">
-          {/* Section Header */}
-          <div className="text-center mb-16">
-            <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
-              Intelligente Schweißnahtanalyse
-            </h2>
-            <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-              Für die automatisierte Schweißnahtkontrolle kombiniert unsere Software Deep-Learning-basierte KI-Modelle
-              mit regelbasierten Algorithmen und ermöglicht so eine präzise Fehlererkennung sowie eine genaue Messung
-              der Schweißnahtabmessungen in Millimetern.
-            </p>
-          </div>
-
-          {/* Main Feature Grid */}
-          <div className="grid gap-8 lg:grid-cols-2 mb-16">
-            {/* Left Column - I.O./N.I.O. Comparison */}
-            <div className="bg-white rounded-2xl shadow-lg overflow-hidden">
-              <div className="relative aspect-[3/2]">
-                <Image
-                  src="/images/weld-seam-comparison-new.png"
-                  alt="IUNA Weld Inspector - Vergleich von OK (I.O.) und fehlerhaften (N.I.O.) Schweißnähten"
-                  fill
-                  className="object-cover"
-                />
-              </div>
-              <div className="p-6">
-                <h3 className="text-xl font-semibold text-gray-900 mb-3">Automatische Fehlererkennung</h3>
-                <p className="text-gray-600 mb-4">
-                  Automatische Klassifizierung von Schweißnähten als OK (I.O.) oder NICHT OK (N.I.O.) basierend auf
-                  trainierten KI-Modellen, die erkennen:
-                </p>
-                <ul className="space-y-2">
-                  <li className="flex items-center text-gray-600">
-                    <Check className="h-4 w-4 text-primary mr-2 flex-shrink-0" />
-                    <span>Risse, Poren und Blasenlöcher</span>
-                  </li>
-                  <li className="flex items-center text-gray-600">
-                    <Check className="h-4 w-4 text-primary mr-2 flex-shrink-0" />
-                    <span>Durchbrand und Spritzer</span>
-                  </li>
-                  <li className="flex items-center text-gray-600">
-                    <Check className="h-4 w-4 text-primary mr-2 flex-shrink-0" />
-                    <span>Asymmetrie und geometrische Abweichungen</span>
-                  </li>
-                </ul>
-              </div>
-            </div>
-
-            {/* Right Column - Tolerance & Segmentation */}
-            <div className="bg-white rounded-2xl shadow-lg overflow-hidden">
-              <div className="relative aspect-[3/2]">
-                <Image
-                  src="/images/weld-seam-tolerance.png"
-                  alt="IUNA Weld Inspector - Toleranz- und Segmentierungsanalyse"
-                  fill
-                  className="object-cover"
-                />
-              </div>
-              <div className="p-6">
-                <h3 className="text-xl font-semibold text-gray-900 mb-3">Toleranz- & Segmentierungsanalyse</h3>
-                <p className="text-gray-600 mb-4">
-                  Regelbasierte Algorithmen verifizieren Position und Abmessungen der Schweißnaht gegen vordefinierte
-                  Toleranzbereiche:
-                </p>
-                <ul className="space-y-2">
-                  <li className="flex items-center text-gray-600">
-                    <Check className="h-4 w-4 text-primary mr-2 flex-shrink-0" />
-                    <span>Präzise Positionsverifizierung</span>
-                  </li>
-                  <li className="flex items-center text-gray-600">
-                    <Check className="h-4 w-4 text-primary mr-2 flex-shrink-0" />
-                    <span>Automatische Toleranzbereichsprüfung</span>
-                  </li>
-                  <li className="flex items-center text-gray-600">
-                    <Check className="h-4 w-4 text-primary mr-2 flex-shrink-0" />
-                    <span>KI-gestützte Segmentierung</span>
-                  </li>
-                </ul>
-              </div>
-            </div>
-          </div>
-
-          {/* Precision Measurement Highlight */}
-          <div className="bg-white rounded-2xl shadow-lg overflow-hidden">
-            <div className="grid lg:grid-cols-2 items-center">
-              <div className="relative aspect-[3/2] lg:aspect-auto lg:h-full">
-                <Image
-                  src="/images/weld-seam-measure-mm.jpg"
-                  alt="IUNA Weld Inspector - Präzise Schweißnahtmessung in Millimetern"
-                  fill
-                  className="object-cover"
-                />
-              </div>
-              <div className="p-8 lg:p-12">
-                <div className="inline-flex items-center px-3 py-1 rounded-full bg-primary/10 text-primary text-sm font-medium mb-4">
-                  <Ruler className="h-4 w-4 mr-2" />
-                  Präzisionsmessung
-                </div>
-                <h3 className="text-2xl font-bold text-gray-900 mb-4">Schweißnahtabmessungen in Millimetern</h3>
-                <p className="text-gray-600 mb-6">
-                  Der hybride Ansatz aus Deep Learning und regelbasierten Algorithmen ermöglicht die präzise Messung von
-                  Schweißnahtlänge und -breite direkt in Millimetern. Wir können auch direkt an der Bauteilkante messen,
-                  um sicherzustellen, dass die Naht symmetrisch zur Kante liegt und die tatsächliche Anbindung
-                  gewährleistet ist. Dies liefert genaue Maßdaten für die Qualitätsdokumentation und Prozessoptimierung.
-                </p>
-                <div className="grid grid-cols-2 gap-4">
-                  <div className="bg-gray-50 rounded-lg p-4">
-                    <div className="text-2xl font-bold text-primary mb-1">{`<0,5mm`}</div>
-                    <div className="text-sm text-gray-600">Messgenauigkeit</div>
-                  </div>
-                  <div className="bg-gray-50 rounded-lg p-4">
-                    <div className="text-2xl font-bold text-primary mb-1">100%</div>
-                    <div className="text-sm text-gray-600">Dokumentierte Ergebnisse</div>
-                  </div>
-                </div>
               </div>
             </div>
           </div>

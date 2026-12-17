@@ -1,0 +1,153 @@
+/* One image area and one finding per view. Inactive views still size the shared grid. */
+#weld-examples {
+  container-type: inline-size;
+  color-scheme: light;
+  --iw-red: #CC0000;
+  --iw-bg: light-dark(#fff,#10141b);
+  --iw-text: light-dark(#101828,#f6f7fa);
+  --iw-muted: light-dark(#475569,#c3cdd8);
+  --iw-soft: light-dark(#f6f7f9,#1b222d);
+  --iw-border: light-dark(#dce1e8,#3c4552);
+  --iw-stage: light-dark(#10171f,#080d12);
+  --iw-bright: light-dark(#f6f9fc,#f6f9fc);
+  width: 100%; max-width: 1200px; margin: 0 auto; scroll-margin-top: 7rem;
+}
+#weld-examples * { box-sizing: border-box }
+#weld-examples .iw-part {
+  --columns: minmax(0, 1.94fr) minmax(316px, 1fr);
+  display: grid; grid-template-columns: var(--columns);
+  color: var(--iw-text); font-family: inherit; text-align: left;
+}
+#weld-examples :is(h2,h3,h4,p) { margin: 0; color: inherit; font-family: inherit }
+#weld-examples .iw-intro { grid-column: 1/-1; margin: 0 0 clamp(20px,3cqw,38px); text-align: center }
+#weld-examples h2 { font-size: clamp(24px,4.35cqw,40px); line-height: 1.15; letter-spacing: -.035em; font-weight: 730 }
+#weld-examples .iw-intro p { margin: 12px auto 0; color: var(--iw-muted); max-width: 74ch; font-size: clamp(14px,1.9cqw,17px); line-height: 1.55; text-wrap: pretty }
+#weld-examples .iw-choice { position: absolute; width: 1px; height: 1px; opacity: 0; clip-path: inset(50%); margin: 0; padding: 0; overflow: hidden }
+#weld-examples label { display: flex; cursor: pointer; min-width: 0; align-items: center; justify-content: center; font-weight: 600; user-select: none; text-align: center }
+#weld-examples .iw-types { grid-column: 1/-1; display: grid; grid-template-columns: repeat(8,minmax(0,1fr)); gap: clamp(6px,1cqw,14px); margin-bottom: clamp(12px,1.8cqw,22px) }
+#weld-examples .iw-types label { border-radius: 10px; padding: 4px; background: var(--iw-bg); color: var(--iw-muted); flex-direction: column; font-size: clamp(11px,1.14cqw,14px); line-height: 1.2; box-shadow: inset 0 0 0 1px var(--iw-border) }
+#weld-examples .iw-types img { display: block; width: 100%; height: clamp(48px,5.25cqw,68px); object-fit: cover; border-radius: 7px }
+#weld-examples .iw-types span { display: flex; align-items: center; padding: 5px 1px 3px; min-height: 32px; flex: 1 }
+@media (hover:hover) { #weld-examples .iw-types label:hover { background: var(--iw-soft); color: var(--iw-text); box-shadow: inset 0 0 0 1px var(--iw-muted) } }
+#weld-examples .iw-output { grid-area: 3 / 1 / 4 / -1; display: grid; grid-template-columns: minmax(0,1fr); overflow: hidden; border-radius: 16px; background: var(--iw-stage); box-shadow: 0 12px 32px #0716280d }
+#weld-examples .iw-content { grid-area: 1 / 1; visibility: hidden; display: grid; grid-template-columns: var(--columns); grid-template-rows: 60px minmax(clamp(328px,34cqw,408px),1fr) 46px; min-width: 0 }
+#weld-examples .iw-position { grid-area: 1 / 1; display: flex; align-items: center; gap: 6px; padding-left: 20px; font: 500 13px ui-monospace,monospace; color: #a7b3bd }
+#weld-examples .iw-position span { font-weight: 700; color: var(--iw-bright) }
+#weld-examples .iw-switch {
+  grid-area: 3 / 1; justify-self: end; align-self: start; z-index: 1;
+  display: grid; grid-template-columns: 1fr 1fr; background: #28323e;
+  padding: 3px; margin: 11px 16px 0 0; border-radius: 8px; width: min(72%,266px);
+}
+#weld-examples .iw-switch label { font-size: 13px; border-radius: 6px; color: #d3dae2; min-height: 32px; line-height: 1.2; padding: 2px }
+#weld-examples .iw-switch label:has(:checked) { background: var(--iw-bright); color: #10171f; font-weight: 650 }
+#weld-examples .iw-frame {
+  grid-area: 2 / 1; position: relative; display: flex; align-items: center; justify-content: center;
+  overflow: hidden; background: light-dark(#080d12,#06090d); min-width: 0;
+  min-height: clamp(328px,34cqw,408px); width: 100%; contain: size;
+}
+#weld-examples .iw-frame > svg { display: block; width: 100%; min-width: 0; height: 100%; overflow: hidden }
+#weld-examples .iw-split { display: grid; grid-template-columns: 28fr 72fr; gap: 5px }
+#weld-examples .iw-legend { grid-area: 3 / 1; display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 5px 22px; color: #f0f4fa; font-size: 13px; line-height: 1.35; font-weight: 500 }
+#weld-examples .iw-key { display: inline-flex; gap: 7px; align-items: center }
+#weld-examples .iw-key::before { content: ""; width: 19px; border-top: 3px solid #65e2d9 }
+#weld-examples .iw-key[data-kind=gold]::before { border-color: #ffd598 }
+#weld-examples .iw-key[data-kind=dash]::before { border-color: #ffd598; border-top-style: dashed }
+#weld-examples .iw-key:is([data-kind=spot],[data-kind=present])::before { width: 11px; height: 11px; border: 0; border-radius: 50%; background: var(--iw-red) }
+#weld-examples .iw-key[data-kind=present]::before { background: #65e2d9 }
+#weld-examples .iw-finding {
+  grid-area: 1 / 2 / 4 / 3; background: var(--iw-bg); border: 1px solid var(--iw-border); border-left: none;
+  border-radius: 0 16px 16px 0; display: flex; flex-direction: column; justify-content: space-between;
+  padding: clamp(22px,2.7cqw,36px); gap: 20px; min-width: 0;
+}
+#weld-examples .iw-status { height: 25px; display: flex; align-items: center; text-transform: uppercase; font-size: 11px; font-weight: 700; letter-spacing: 1.2px; color: var(--iw-muted) }
+#weld-examples h3 { margin: 11px 0; font-size: clamp(22px,2.38cqw,30px); line-height: 1.14; letter-spacing: -.03em; font-weight: 700; text-wrap: balance }
+#weld-examples .iw-finding p { color: var(--iw-muted); font-size: clamp(15px,1.46cqw,17px); line-height: 1.5 }
+#weld-examples .iw-method { border-top: 1px solid var(--iw-border); padding-top: clamp(16px,2cqw,26px) }
+#weld-examples h4 { display: flex; gap: 9px; align-items: center; font-size: clamp(15px,1.44cqw,17px); line-height: 1.28; font-weight: 650; letter-spacing: -.012em; margin-bottom: 9px }
+#weld-examples h4 svg { flex: none; color: var(--iw-red) }
+#weld-examples .iw-method p { font-size: clamp(14px,1.24cqw,15px); line-height: 1.52 }
+
+#weld-examples .iw-switch:has(#iw-m0:checked) ~ .iw-output :is(.iw-legend,.iw-overlay),
+#weld-examples .iw-switch:has(#iw-m2:checked) ~ .iw-output .iw-original,
+#weld-examples .iw-no-key .iw-legend { visibility: hidden }
+#weld-examples .iw-joints { gap: 4px }
+#weld-examples .iw-joint { position: relative; min-width: 0; height: 100%; aspect-ratio: 492 / 630 }
+#weld-examples .iw-joint img { display: block; width: 100%; height: 100%; object-fit: contain }
+#weld-examples .iw-joint span {
+  position: absolute; top: 5%; left: 50%; transform: translateX(-50%); white-space: nowrap;
+  font-size: clamp(11px,2.1cqw,16px); line-height: 1.25; padding: .44em .64em;
+  font-weight: 650; color: light-dark(#fff,#fff); background: #101a25ed; border-radius: .4em;
+}
+#weld-examples .iw-joint:first-child .iw-overlay { background: #125951 }
+#weld-examples .iw-joint:last-child .iw-overlay { background: var(--iw-red) }
+#weld-examples .iw-length {
+  position: absolute; top: 4%; left: 50%; transform: translateX(-50%);
+  display: flex; align-items: center; font-size: clamp(11px,2cqw,17px);
+  font-variant-numeric: tabular-nums; line-height: 1.24; white-space: nowrap;
+  background: #0b141df2; color: #e2e8ef; border-radius: .48em; padding: .45em 0;
+}
+#weld-examples .iw-length span { padding: 0 .82em }
+#weld-examples .iw-length span + span { border-left: 1px solid #ffffff47 }
+#weld-examples .iw-length strong { font-size: 1.21em; font-weight: 650; color: #f8fbff }
+#weld-examples .iw-length span:first-child strong { color: #ffd38d }
+@container (max-width: 899px) {
+  #weld-examples .iw-part { --columns: minmax(0,1fr) }
+  #weld-examples .iw-types { grid-template-columns: repeat(4,minmax(0,1fr)) }
+  #weld-examples .iw-types label { font-size: 13px }
+  #weld-examples .iw-types img { height: clamp(36px,7cqw,56px) }
+  #weld-examples .iw-content { grid-template-rows: 56px clamp(184px,52cqw,435px) 42px auto }
+  #weld-examples .iw-frame { min-height: 0 }
+  #weld-examples .iw-finding { grid-area: 4 / 1; display: grid; grid-template-columns: 1fr 1fr; border: 1px solid var(--iw-border); border-top: 0; border-radius: 0 0 16px 16px; padding: 21px; gap: 20px }
+  #weld-examples .iw-status { height: 22px; font-size: 10px }
+  #weld-examples .iw-method { border: none; border-left: 1px solid var(--iw-border); padding: 3px 0 0 20px }
+  #weld-examples .iw-finding p { font-size: 14px; line-height: 1.45 }
+  #weld-examples .iw-switch { margin-top: 9px }
+  #weld-examples h3 { margin: 8px 0; font-size: 21px }
+}
+@container(max-width: 579px) {
+  #weld-examples .iw-intro { text-align: left; margin-bottom: 16px }
+  #weld-examples .iw-intro p { margin-top: 8px; line-height: 1.4 }
+  #weld-examples .iw-types { gap: 6px }
+  #weld-examples .iw-types label { padding: 3px; border-radius: 7px; font-size: 11.5px }
+  #weld-examples .iw-types label span { min-height: 32px; padding: 2px 0 1px; overflow-wrap: anywhere }
+  #weld-examples .iw-types img { border-radius: 5px }
+  #weld-examples .iw-position { padding-left: 10px; font-size: 11px; gap: 4px }
+  #weld-examples .iw-switch { width: min(74%,246px); margin-right: 9px }
+  #weld-examples .iw-switch label { font-size: 11.5px }
+  #weld-examples .iw-legend { gap: 2px 13px; font-size: 11.5px }
+  #weld-examples .iw-key { gap: 4px }
+  #weld-examples .iw-key::before { width: 14px }
+  #weld-examples .iw-finding { grid-template-columns: 1fr; grid-template-rows: 1fr auto; padding: 16px; gap: 14px }
+  #weld-examples .iw-method { border: 0; border-top: 1px solid var(--iw-border); padding: 13px 0 0 }
+  #weld-examples .iw-method p { font-size: 13px }
+  #weld-examples .iw-method h4 { margin-bottom: 6px; font-size: 14px }
+  #weld-examples .iw-status { display: none }
+  #weld-examples h3 { font-size: 19px; margin: 0 0 6px }
+  #weld-examples .iw-joint span { padding: 5px 6px }
+  #weld-examples .iw-length span { padding: 0 .45em }
+}
+@container (max-width: 339px) {
+  #weld-examples .iw-types { grid-template-columns: repeat(2,minmax(0,1fr)) }
+  #weld-examples .iw-types label { min-height: 44px; flex-direction: row; gap: 5px; text-align: left }
+  #weld-examples .iw-types img { width: 13cqw; height: 36px }
+  #weld-examples .iw-types label span { min-width: 0; padding: 0 }
+  #weld-examples .iw-legend { gap: 2px 8px; font-size: 11px }
+}
+@media (pointer:coarse) {
+  #weld-examples .iw-switch label { min-height: 44px }
+  #weld-examples .iw-switch { margin-top: 4px }
+}
+
+#weld-examples .iw-types:has(#iw-s0:checked) ~ .iw-output [data-i="0"],
+#weld-examples .iw-types:has(#iw-s1:checked) ~ .iw-output [data-i="1"],
+#weld-examples .iw-types:has(#iw-s2:checked) ~ .iw-output [data-i="2"],
+#weld-examples .iw-types:has(#iw-s3:checked) ~ .iw-output [data-i="3"],
+#weld-examples .iw-types:has(#iw-s4:checked) ~ .iw-output [data-i="4"],
+#weld-examples .iw-types:has(#iw-s5:checked) ~ .iw-output [data-i="5"],
+#weld-examples .iw-types:has(#iw-s6:checked) ~ .iw-output [data-i="6"],
+#weld-examples .iw-types:has(#iw-s7:checked) ~ .iw-output [data-i="7"] { visibility: visible }
+/* Keep focus at the clicked label even when the heading is outside the viewport. */
+#weld-examples label { position: relative; scroll-margin-top: 7rem }
+#weld-examples .iw-choice { left: 50%; top: 50%; scroll-margin-top: 7rem }
+#weld-examples .iw-types label:has(:checked) { box-shadow: inset 0 0 0 2px var(--iw-red); color: var(--iw-text); background: var(--iw-bg) }
+#weld-examples label:has(:focus-visible) { outline: 2px solid currentColor; outline-offset: -2px }

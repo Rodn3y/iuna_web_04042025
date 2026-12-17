@@ -1,0 +1,30 @@
+/* One loop lasts 3 s: the fill reaches the 0.5 s mark after a real 0.5 s, holds, then resets. */
+.sh-timeline { position: relative; margin-top: 28px; padding-top: 34px }
+.sh-track { position: relative; height: 8px; border-radius: 4px; background: #e5e7eb }
+.sh-fill {
+  position: absolute; inset: 0 auto 0 0; width: 50%; border-radius: 4px; background: #CC0000;
+  transform-origin: left center; animation: sh-fill 3s linear infinite;
+}
+.sh-mark { position: absolute; left: 50%; top: -5px; width: 2px; height: 18px; margin-left: -1px; background: #111827 }
+.sh-ticks { display: flex; justify-content: space-between; margin-top: 10px; font-size: 13px; color: #6b7280; font-variant-numeric: tabular-nums }
+.sh-ticks span:nth-child(2) { font-weight: 600; color: #111827 }
+.sh-done {
+  position: absolute; top: 0; left: 50%; transform: translateX(-50%);
+  display: inline-flex; align-items: center; gap: 6px; white-space: nowrap;
+  padding: 4px 10px; border-radius: 999px; background: #111827; color: #fff;
+  font-size: 12px; font-weight: 600; animation: sh-done 3s linear infinite;
+}
+@keyframes sh-fill {
+  0% { transform: scaleX(0); opacity: 1 }
+  16.667% { transform: scaleX(1); opacity: 1 }
+  88% { transform: scaleX(1); opacity: 1 }
+  96%, 100% { transform: scaleX(1); opacity: 0 }
+}
+@keyframes sh-done {
+  0%, 16.6% { opacity: 0 }
+  18%, 88% { opacity: 1 }
+  96%, 100% { opacity: 0 }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sh-fill, .sh-done { animation: none }
+}

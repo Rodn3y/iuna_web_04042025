@@ -8,6 +8,7 @@ import { Button } from "@/components/ui/button"
 import { usePathname } from "next/navigation"
 import LanguageSelector from "./language-selector"
 import { translateUseCasePath, useCaseBases, useCasePath } from "@/lib/use-cases/routes"
+import { translateQuotePath } from "@/lib/quote-form"
 
 export default function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
@@ -184,6 +185,7 @@ export default function Navbar() {
                 <Link
                   href={
                     translateUseCasePath(pathname) ??
+                    translateQuotePath(pathname) ??
                     (isGerman ? pathname.replace(/^\/de/, "") || "/" : `/de${pathname === "/" ? "" : pathname}`)
                   }
                   className="flex items-center gap-2"

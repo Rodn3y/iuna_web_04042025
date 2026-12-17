@@ -5,6 +5,7 @@ import Link from "next/link"
 import { usePathname } from "next/navigation"
 import { ChevronDown, Globe } from "lucide-react"
 import { translateUseCasePath } from "@/lib/use-cases/routes"
+import { translateQuotePath } from "@/lib/quote-form"
 
 export default function LanguageSelector() {
   const [isOpen, setIsOpen] = useState(false)
@@ -22,7 +23,7 @@ export default function LanguageSelector() {
   }
 
   // Use case pages have translated slugs
-  targetPath = translateUseCasePath(pathname) ?? targetPath
+  targetPath = translateUseCasePath(pathname) ?? translateQuotePath(pathname) ?? targetPath
 
   return (
     <div className="relative">

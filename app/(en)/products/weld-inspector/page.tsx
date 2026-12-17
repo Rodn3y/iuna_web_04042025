@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/button"
 import { BudgetQuoteHeroButtons } from "@/components/budget-quote"
 import { CapabilityRequest } from "@/components/capability-request"
 import { WeldScope } from "@/components/weld-scope"
+import { WeldExamples } from "@/components/weld-examples"
 import {
   Check,
   ChevronLeft,
@@ -23,7 +24,6 @@ import {
   Settings,
   Cpu,
   Lightbulb,
-  Ruler,
   Focus,
   Flame,
   ListChecks,
@@ -408,125 +408,11 @@ export default function WeldSeamScannerPage() {
         </div>
       </section>
 
-      <section className="bg-white py-20">
+      <div className="bg-white py-16 lg:py-20">
         <div className="container px-4 sm:px-6 lg:px-8">
-          {/* Section Header */}
-          <div className="text-center mb-16">
-            <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
-              Intelligent Weld Seam Analysis
-            </h2>
-            <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-              As an automated weld inspection system, our software combines deep learning-based AI models with
-              rule-based algorithms, enabling precise detection of defects and accurate measurement of weld seam
-              dimensions in millimeters.
-            </p>
-          </div>
-
-          {/* Main Feature Grid */}
-          <div className="grid gap-8 lg:grid-cols-2 mb-16">
-            {/* Left Column - OK/NOT OK Comparison */}
-            <div className="bg-white rounded-2xl shadow-lg overflow-hidden">
-              <div className="relative aspect-[3/2]">
-                <Image
-                  src="/images/weld-seam-comparison-new.png"
-                  alt="IUNA Weld Inspector - Comparison of OK and defective (NOT OK) weld seams"
-                  fill
-                  className="object-cover"
-                />
-              </div>
-              <div className="p-6">
-                <h3 className="text-xl font-semibold text-gray-900 mb-3">Automated Defect Detection</h3>
-                <p className="text-gray-600 mb-4">
-                  Automatic classification of weld seams as OK or NOT OK based on trained AI models that detect:
-                </p>
-                <ul className="space-y-2">
-                  <li className="flex items-center text-gray-600">
-                    <Check className="h-4 w-4 text-primary mr-2 flex-shrink-0" />
-                    <span>Cracks, pores and blowholes</span>
-                  </li>
-                  <li className="flex items-center text-gray-600">
-                    <Check className="h-4 w-4 text-primary mr-2 flex-shrink-0" />
-                    <span>Burn-through and spatter</span>
-                  </li>
-                  <li className="flex items-center text-gray-600">
-                    <Check className="h-4 w-4 text-primary mr-2 flex-shrink-0" />
-                    <span>Asymmetry and geometric deviations</span>
-                  </li>
-                </ul>
-              </div>
-            </div>
-
-            {/* Right Column - Tolerance & Segmentation */}
-            <div className="bg-white rounded-2xl shadow-lg overflow-hidden">
-              <div className="relative aspect-[3/2]">
-                <Image
-                  src="/images/weld-seam-tolerance.png"
-                  alt="IUNA Weld Inspector - Tolerance and segmentation analysis"
-                  fill
-                  className="object-cover"
-                />
-              </div>
-              <div className="p-6">
-                <h3 className="text-xl font-semibold text-gray-900 mb-3">Tolerance & Segmentation Analysis</h3>
-                <p className="text-gray-600 mb-4">
-                  Rule-based algorithms verify weld seam position and dimensions against predefined tolerance ranges:
-                </p>
-                <ul className="space-y-2">
-                  <li className="flex items-center text-gray-600">
-                    <Check className="h-4 w-4 text-primary mr-2 flex-shrink-0" />
-                    <span>Precise position verification</span>
-                  </li>
-                  <li className="flex items-center text-gray-600">
-                    <Check className="h-4 w-4 text-primary mr-2 flex-shrink-0" />
-                    <span>Automatic tolerance range checking</span>
-                  </li>
-                  <li className="flex items-center text-gray-600">
-                    <Check className="h-4 w-4 text-primary mr-2 flex-shrink-0" />
-                    <span>AI-powered segmentation</span>
-                  </li>
-                </ul>
-              </div>
-            </div>
-          </div>
-
-          {/* Precision Measurement Highlight */}
-          <div className="bg-white rounded-2xl shadow-lg overflow-hidden">
-            <div className="grid lg:grid-cols-2 items-center">
-              <div className="relative aspect-[3/2] lg:aspect-auto lg:h-full">
-                <Image
-                  src="/images/weld-seam-measure-mm.jpg"
-                  alt="IUNA Weld Inspector - Precise weld seam measurement in millimeters"
-                  fill
-                  className="object-cover"
-                />
-              </div>
-              <div className="p-8 lg:p-12">
-                <div className="inline-flex items-center px-3 py-1 rounded-full bg-primary/10 text-primary text-sm font-medium mb-4">
-                  <Ruler className="h-4 w-4 mr-2" />
-                  Precision Measurement
-                </div>
-                <h3 className="text-2xl font-bold text-gray-900 mb-4">Weld Seam Dimensions in Millimeters</h3>
-                <p className="text-gray-600 mb-6">
-                  The hybrid approach of deep learning and rule-based algorithms enables precise measurement of weld
-                  seam length and width directly in millimeters. We can also measure directly at the component edge,
-                  ensuring the seam is symmetrical to the edge and verifying proper bonding. This provides accurate
-                  dimensional data for quality documentation and process optimization.
-                </p>
-                <div className="grid grid-cols-2 gap-4">
-                  <div className="bg-gray-50 rounded-lg p-4">
-                    <div className="text-2xl font-bold text-primary mb-1">{`<0.5mm`}</div>
-                    <div className="text-sm text-gray-600">Measurement Accuracy</div>
-                  </div>
-                  <div className="bg-gray-50 rounded-lg p-4">
-                    <div className="text-2xl font-bold text-primary mb-1">100%</div>
-                    <div className="text-sm text-gray-600">Documented Results</div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
+          <WeldExamples />
         </div>
-      </section>
+      </div>
 
       {/* Overview Section - ISO standards with expandable descriptions */}
       <section className="bg-gray-50 py-20">

@@ -25,6 +25,11 @@ export const productFaq: Record<
             "With a software framework or a smart camera you configure the inspection yourself: select cameras and lighting, collect and label images, train models and integrate them into your line. A smart camera also has limited computing power for large AI models. The IUNA AI Server uses an NVIDIA GPU. With the IUNA Weld Inspector you get hardware, software and pre-trained foundation models from one source, and commissioning by us or our integration partners until the inspection is running in your production.",
         },
         {
+          question: "How does automated visual weld inspection differ from manual visual inspection (VT)?",
+          answer:
+            "In manual visual weld inspection, a trained inspector looks at the weld, often only on samples, and the result depends on the person, the lighting and the time available. Automated visual weld inspection with the IUNA Weld Inspector checks every weld inline with a camera and AI. The image is captured in less than 0.5 seconds, each weld is evaluated against the same criteria based on ISO 5817, and the result goes directly to the line control.",
+        },
+        {
           question: "Which welding processes and standards does the weld inspection system cover?",
           answer:
             "Arc welds such as MAG and MIG are evaluated according to ISO 5817 for steel and ISO 10042 for aluminium, laser and beam welds according to ISO 13919, resistance spot welds according to ISO 14373 and ISO 18595, and brazed joints according to ISO 18279. Defects are named according to ISO 6520-1.",
@@ -68,6 +73,11 @@ export const productFaq: Record<
           question: "Was ist der Unterschied zu einem KI-Software-Framework oder einer Smart-Kamera?",
           answer:
             "Mit einem Software-Framework oder einer Smart-Kamera richten Sie die Prüfung selbst ein: Kameras und Beleuchtung auswählen, Bilder sammeln und labeln, Modelle trainieren und in die Linie integrieren. Eine Smart-Kamera hat zudem nur begrenzte Rechenleistung für große KI-Modelle, der IUNA AI Server nutzt eine NVIDIA-GPU. Mit dem IUNA Weld Inspector bekommen Sie Hardware, Software und vortrainierte Foundation-Modelle aus einer Hand, dazu die Inbetriebnahme durch uns oder unsere Integrationspartner bis zur laufenden Prüfung in Ihrer Produktion.",
+        },
+        {
+          question: "Worin unterscheidet sich die automatisierte Sichtprüfung von der manuellen Sichtprüfung (VT)?",
+          answer:
+            "Bei der manuellen Sichtprüfung beurteilt ein geschulter Prüfer die Schweißnaht, oft nur in Stichproben, und das Ergebnis hängt von Person, Licht und verfügbarer Zeit ab. Die automatisierte Sichtprüfung mit dem IUNA Weld Inspector prüft jede Naht inline mit Kamera und KI. Die Aufnahme dauert weniger als 0,5 Sekunden, jede Naht wird nach denselben Kriterien auf Basis der DIN EN ISO 5817 bewertet, und das Ergebnis geht direkt an die Anlagensteuerung.",
         },
         {
           question: "Welche Schweißverfahren und Normen deckt die Schweißnahtkontrolle ab?",

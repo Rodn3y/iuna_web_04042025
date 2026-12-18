@@ -188,13 +188,13 @@ export default function WeldSeamScannerPage() {
         </div>
       </div>
 
-      {/* Advantages of automated visual weld seam inspection */}
+      {/* Advantages of automated visual weld inspection */}
       <section className="bg-gray-50 py-24">
         <div className="container px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-6xl">
             <div className="text-center mb-16">
               <h2 className="text-3xl md:text-4xl font-bold tracking-tight text-gray-900">
-                Advantages of Automated Visual Weld Seam Inspection
+                Advantages of Automated Visual Weld Inspection
               </h2>
               <p className="mt-4 text-lg text-gray-600 max-w-3xl mx-auto">
                 See why leading manufacturers choose the IUNA AI Weld Inspector over laser-based and ultrasound systems

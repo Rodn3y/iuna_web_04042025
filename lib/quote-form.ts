@@ -407,6 +407,22 @@ export const quoteSteps: QuoteStep[] = [
             ],
           },
           {
+            id: "imageStorage",
+            type: "single",
+            label: { en: "Which inspection images should be stored?", de: "Welche Prüfbilder sollen gespeichert werden?" },
+            options: [
+              o("all", "All images", "Alle Bilder"),
+              o("nok", "NOK images only", "Nur n. i. O.-Bilder"),
+              o("open", "Not decided yet", "Noch offen"),
+            ],
+          },
+          {
+            id: "imageRetention",
+            type: "text",
+            label: { en: "How long should the images be kept?", de: "Wie lange sollen die Bilder aufbewahrt werden?" },
+            placeholder: { en: "e.g. 3 months, 1 year, 10 years", de: "z. B. 3 Monate, 1 Jahr, 10 Jahre" },
+          },
+          {
             id: "remarks",
             type: "textarea",
             span: 6,
